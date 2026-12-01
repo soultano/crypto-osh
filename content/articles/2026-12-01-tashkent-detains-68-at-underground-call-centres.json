@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-01-tashkent-detains-68-at-underground-call-centres",
+  "date": "2026-12-01T10:41:02+05:00",
+  "tags": [
+    "uzbekistan",
+    "arrests",
+    "call-centres",
+    "illegal-crypto"
+  ],
+  "sources": [
+    {
+      "name": "Gazeta.uz",
+      "url": "https://www.gazeta.uz/ru/2026/11/30/call-centr/"
+    }
+  ],
+  "uz": {
+    "title": "Toshkentda yashirin call-markazlarda 68 kishi ushlandi",
+    "summary": "Toshkent shahar IIBB va DXX xodimlari poytaxtdagi ikki manzilda yashirin call-markazlarni aniqladi. Kriptoaktivlarning noqonuniy aylanmasi bo'yicha jinoyat ishi qo'zg'atildi.",
+    "body": [
+      "Toshkentda yana yashirin call-markazlar yopildi. Bu safar Toshkent shahar Ichki ishlar bosh boshqarmasi va Davlat xavfsizlik xizmati poytaxtdagi ikki manzilda tekshiruv o'tkazdi.",
+      "Mirzo Ulug'bek tumanida 41 kishi, Sergeli tumanida esa 27 kishi ushlandi. Jami 68 kishi.",
+      "Kriptoaktivlarning noqonuniy aylanmasi bo'yicha jinoyat ishi qo'zg'atildi. Aylanma summasi va boshqa tafsilotlar hozircha ma'lum qilinmagan."
+    ],
+    "take": "Yaqinda biz Toshkentdagi shunga o'xshash ishlar haqida yozgan edik, bu esa tasodif emasligini ko'rsatadi: litsenziyasiz kripto aylanmasiga qarshi kurash davom etyapti. Kriptoni faqat NAPP litsenziyasiga ega provayderlar orqali sotib oling va soting. Agar sizga «oson pul» yoki noma'lum ofisda kripto bilan ish taklif qilishsa, ehtiyot bo'ling: bu jinoyat ishiga olib kelishi mumkin."
+  },
+  "ru": {
+    "title": "В Ташкенте задержали 68 человек в подпольных колл-центрах",
+    "summary": "ГУВД Ташкента и СГБ нашли подпольные колл-центры по двум адресам в столице. Возбуждено уголовное дело о незаконном обороте криптоактивов.",
+    "body": [
+      "В Ташкенте снова закрыли подпольные колл-центры. На этот раз ГУВД столицы вместе с СГБ проверили два адреса.",
+      "В Мирзо-Улугбекском районе задержали 41 человека, в Сергелийском — 27. Всего 68 человек.",
+      "Возбуждено уголовное дело о незаконном обороте криптоактивов. Сумму оборота и другие подробности пока не сообщают."
+    ],
+    "take": "Мы недавно писали о похожих делах в Ташкенте, и это уже не разовая история: с нелицензированным оборотом крипты борются всерьёз. Покупайте и продавайте крипту только через провайдеров с лицензией НАПП. Если вам предлагают «лёгкую работу» с криптой в непонятном офисе, будьте осторожны: это может закончиться уголовным делом."
+  },
+  "en": {
+    "title": "Tashkent detains 68 people at underground call centres",
+    "summary": "Tashkent police and the State Security Service found underground call centres at two addresses in the capital. A criminal case over illegal crypto-asset trading has been opened.",
+    "body": [
+      "Another set of underground call centres has been shut down in Tashkent. This time the city's police department and the State Security Service raided two addresses in the capital.",
+      "In Mirzo-Ulugbek district 41 people were detained, and in Sergeli district another 27. That makes 68 in total.",
+      "A criminal case has been opened over illegal circulation of crypto-assets. The turnover amount and other details have not been disclosed yet."
+    ],
+    "take": "We recently covered similar cases in Tashkent, so this is clearly an ongoing crackdown on unlicensed crypto activity. Buy and sell crypto only through NAPP-licensed providers. If someone offers you easy work with crypto in an unclear office, be careful: it can end in a criminal case."
+  }
+}
