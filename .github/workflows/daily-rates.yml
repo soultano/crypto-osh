@@ -2,7 +2,10 @@
 # (10:30 and 12:30 pick up Unexpay's post in its Telegram channel)
 # from each exchanger's own API, commits content/usdt-rates.json to main so
 # Vercel redeploys the home page, saves a crypto price snapshot
-# (content/prices-snapshot.json) as the site's fallback, then (morning only) posts the table to Telegram.
+# (content/prices-snapshot.json) as the site's fallback, then posts the table
+# to Telegram once a day: from the first run that has Unexpay's rate for the
+# day (it posts it around 10:00), or from the first run after 12:00 without it
+# (scripts/rates/telegram.mts decides; content/telegram-posted.json remembers).
 # Secrets (repo → Settings → Secrets and variables → Actions):
 #   ASTERIUM_API_USER       login for shop-rates.asterium.dev
 #   ASTERIUM_API_PASS       password for shop-rates.asterium.dev
@@ -61,9 +64,20 @@ jobs:
           git push
 
       - name: Post to Telegram
-        # Once a day, from the 08:00 run: the later runs only refresh the site.
-        if: github.event_name == 'schedule' && github.event.schedule == '0 3 * * *' || github.event_name == 'workflow_dispatch' && inputs.post
+        # Every scheduled run asks; the script posts once a day (see above).
+        # A manual run with "post" ticked posts right away.
+        if: github.event_name == 'schedule' || inputs.post
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_NEWS_CHAT_ID: ${{ secrets.TELEGRAM_NEWS_CHAT_ID }}
+          FORCE_POST: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: node scripts/rates/telegram.mts
+
+      - name: Remember today's post
+        if: github.event_name == 'schedule' || inputs.post
+        run: |
+          git add content/telegram-posted.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Telegram rates post for $(TZ=Asia/Tashkent date +%F)"
+          git pull --rebase origin main
+          git push
