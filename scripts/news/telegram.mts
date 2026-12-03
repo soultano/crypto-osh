@@ -9,8 +9,9 @@
 // Links carry utm_source=telegram&utm_medium=social&utm_campaign=<channel>,
 // so GA4 shows channel visits under Traffic acquisition.
 //
-// The link preview is the small one (thumbnail at the side, below the
-// text), and the summary and take are cut to about 80% of their length.
+// Posts are plain text with no link preview (the site card is turned off so
+// the channel feed doesn't fill up with it); the link to the article stays.
+// The summary and take are cut to about 80% of their length.
 //
 // Env: TELEGRAM_BOT_TOKEN, TELEGRAM_NEWS_CHAT_ID (e.g. @soulweb or -100…),
 // TELEGRAM_NEWS_LANG (uz | ru | en, default uz), SITE_URL (default
@@ -138,7 +139,7 @@ async function post(slug: string, wait: boolean) {
   const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({ chat_id: chat, text, parse_mode: "HTML", link_preview_options: { url: link, prefer_small_media: true, show_above_text: false } }),
+    body: JSON.stringify({ chat_id: chat, text, parse_mode: "HTML", link_preview_options: { is_disabled: true } }),
   });
   const reply = (await res.json()) as { ok: boolean; description?: string };
   if (!reply.ok) throw new Error(`Telegram: ${reply.description}`);

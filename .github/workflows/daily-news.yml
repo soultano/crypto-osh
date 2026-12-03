@@ -1,8 +1,10 @@
-# Writes up to 3 crypto news stories about Uzbekistan (sometimes Central
-# Asia, never world news) every morning (07:00 Tashkent; GitHub
-# can start scheduled runs late, so this leaves room), commits
-# them to main so Vercel redeploys the site, then posts them to Telegram one
-# at a time, 2.5 hours apart (the job stays alive for about 5 hours).
+# Writes one crypto news story a day (Uzbekistan first, then Central Asia,
+# else the day's biggest world crypto story), commits it to main so Vercel
+# redeploys the site, then posts it to the Telegram channel as plain text
+# with a link to the site and no link preview.
+# Two schedules, 06:17 and 09:41 Tashkent: GitHub often starts scheduled runs
+# hours late or drops them, so the second is a backup. The script does nothing
+# when today's story is already published, so the channel never gets two.
 # Secrets (repo → Settings → Secrets and variables → Actions):
 #   ANTHROPIC_API_KEY       required
 #   TELEGRAM_BOT_TOKEN      optional, for posting to the channel
@@ -13,11 +15,12 @@ name: Daily news
 
 on:
   schedule:
-    - cron: "0 2 * * *"
+    - cron: "17 1 * * *"
+    - cron: "41 4 * * *"
   workflow_dispatch:
     inputs:
       count:
-        description: "How many stories (1–10); empty = 1–3, as many as the day has"
+        description: "How many stories (1–10); empty = 1, skipped if today's is already out. A number always writes."
         required: false
         default: ""
 
@@ -45,6 +48,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           NEWS_MIN: ${{ inputs.count }}
           NEWS_MAX: ${{ inputs.count }}
+          NEWS_FORCE: ${{ inputs.count != '' && '1' || '' }}
         run: node scripts/news/generate.mts
 
       - name: Commit and push
