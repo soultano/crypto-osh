@@ -1,8 +1,9 @@
 // Daily crypto news for the «Yangiliklar» tab.
 //
-// Editorial policy (Nov 2026): Uzbekistan first, sometimes Central Asia
-// (Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan). No world news: our
-// readers don't read it.
+// Editorial policy (Dec 2026): one story a day. Uzbekistan first, then
+// Central Asia (Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan). On a day
+// with nothing from the region, the biggest world crypto story of the day,
+// told for readers in Uzbekistan, so the site and channel get a post daily.
 //
 // 1. Reads RSS of Uzbek and Central Asian news sites and keeps only crypto
 //    stories. International crypto outlets are read too, but only items
@@ -10,15 +11,17 @@
 // 2. Groups stories that several outlets covered: the more outlets wrote
 //    about it in the last day and a half, the more popular we consider it
 //    (feeds don't publish view counts, so coverage is the proxy).
-// 3. Asks Claude to pick up to 3 real stories, Uzbekistan first, and write
-//    them in Uzbek, Russian and English in our tone of voice
-//    (scripts/news/tone.md). On a quiet day it writes fewer or none: no
-//    filler from the rest of the world.
+// 3. Asks Claude to pick the day's story (Uzbekistan, else Central Asia,
+//    else the world's most covered crypto story) and write it in Uzbek,
+//    Russian and English in our tone of voice (scripts/news/tone.md).
+//    If a story dated today (Tashkent) already exists, does nothing, so a
+//    second, backup schedule never doubles the post. NEWS_FORCE=1 skips
+//    that check.
 // 4. Writes content/articles/<slug>.json and lists the new slugs in
 //    news-new.json for the Telegram step.
 //
 // Run: ANTHROPIC_API_KEY=... node scripts/news/generate.mts
-// Env: NEWS_MIN (default 1), NEWS_MAX (default 3), NEWS_DRY_RUN=1 to only
+// Env: NEWS_MIN (default 1), NEWS_MAX (default 1), NEWS_FORCE=1, NEWS_DRY_RUN=1 to only
 // print the ranked candidates without calling Claude.
 
 import Anthropic from "@anthropic-ai/sdk";
@@ -31,7 +34,7 @@ const tonePath = path.join(root, "scripts", "news", "tone.md");
 const outList = path.join(root, "news-new.json");
 
 const MIN = clampInt(process.env.NEWS_MIN, 1, 1, 10);
-const MAX = clampInt(process.env.NEWS_MAX, 3, MIN, 10);
+const MAX = clampInt(process.env.NEWS_MAX, 1, MIN, 10);
 const WINDOW_HOURS = 36;
 const MODEL = "claude-opus-5-5";
 
@@ -296,18 +299,18 @@ function describe(candidates: Cluster[]): string {
     .join("\n\n");
 }
 
-async function write(local: Cluster[], region: Cluster[], recentTitles: string[], tone: string): Promise<Out> {
+async function write(local: Cluster[], region: Cluster[], world: Cluster[], recentTitles: string[], tone: string): Promise<Out> {
   const client = new Anthropic();
 
-  const system = `You write the daily crypto news for Crypto Osh (cryptoosh.uz), a community of crypto people in Uzbekistan. Our readers want news about Uzbekistan, and sometimes about our Central Asian neighbours. World crypto news is not our topic. Follow this tone of voice guide exactly; it is written in Russian by the founder:\n\n${tone}`;
+  const system = `You write the daily crypto news for Crypto Osh (cryptoosh.uz), a community of crypto people in Uzbekistan. Our readers want news about Uzbekistan first, then about our Central Asian neighbours. World crypto news is written only on a day without a regional story, and always explains what it means for people in Uzbekistan. Follow this tone of voice guide exactly; it is written in Russian by the founder:\n\n${tone}`;
 
-  const user = `Today is ${new Date().toISOString().slice(0, 10)}. Below are today's candidate stories, grouped by story, in two lists: Uzbekistan, and Central Asia (Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan). "outlets" is how many different outlets covered it: that is our measure of popularity.
+  const user = `Today is ${new Date().toISOString().slice(0, 10)}. Below are today's candidate stories, grouped by story, in three lists: Uzbekistan; Central Asia (Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan); and world crypto media. "outlets" is how many different outlets covered it: that is our measure of popularity.
 
-Pick up to ${MAX} real crypto, blockchain or web3 stories, at least ${MIN} if there are that many worth writing:
-- Uzbekistan first: regulation, NAPP, licences, exchanges, P2P, mining, scams and arrests, taxes, banks and cards, big local deals.
-- Add a Central Asia story only if it is genuinely newsworthy, or useful for people in Uzbekistan to know (what neighbours allow, ban or build).
-- Never write about world crypto news, prices or companies unless the story itself is about Uzbekistan or Central Asia.
-- Skip items that only mention crypto in passing, ads, paid press releases and repeats. On a quiet day write fewer stories rather than filler.
+We publish ${MAX === 1 ? "exactly one story a day" : `${MIN}–${MAX} stories today`}. Choose in this order:
+1. A real Uzbekistan crypto, blockchain or web3 story: regulation, NAPP, licences, exchanges, P2P, mining, scams and arrests, taxes, banks and cards, big local deals.
+2. If there is none, a Central Asia story that is newsworthy or useful for people in Uzbekistan (what neighbours allow, ban or build).
+3. If there is none, the most important world crypto story of the day, preferring the one most outlets covered (big price moves, major exchanges, ETFs, hacks, regulation in the US or EU, stablecoins). Its "take" explains plainly what it means for people in Uzbekistan who hold or buy crypto.
+Skip items that only mention crypto in passing, ads, paid press releases and repeats. Write ${MAX === 1 ? "exactly one article" : `at least ${MIN} articles`} whenever any list has a real crypto story; return an empty list only if none of the candidates is about crypto at all.
 Write each one in Uzbek (Latin script), Russian and English, using only facts from the candidate texts.
 
 Do not repeat these stories we already published recently:
@@ -319,7 +322,11 @@ ${describe(local) || "(none today)"}
 
 Central Asia candidates:
 
-${describe(region) || "(none today)"}`;
+${describe(region) || "(none today)"}
+
+World candidates:
+
+${describe(world) || "(none today)"}`;
 
   const stream = client.beta.messages.stream({
     model: MODEL,
@@ -359,6 +366,12 @@ function tashkentDate(d = new Date()): { day: string; iso: string } {
 
 async function main() {
   const old = existing();
+  const today = tashkentDate().day;
+  if (process.env.NEWS_FORCE !== "1" && old.some((a) => a.slug.startsWith(`${today}-`))) {
+    console.log(`A story for ${today} is already published; nothing to do.`);
+    fs.writeFileSync(outList, "[]");
+    return;
+  }
   const usedLinks = new Set(old.flatMap((a) => a.sources.map((s) => s.url)));
   const recentTitles = old
     .sort((a, b) => Date.parse(b.date) - Date.parse(a.date))
@@ -368,7 +381,8 @@ async function main() {
   const since = Date.now() - WINDOW_HOURS * 3.6e6;
   const fresh = (it: FeedItem) => it.date >= since && it.date <= Date.now() + 3.6e6 && !usedLinks.has(it.link);
   // World crypto media: only what they write about Uzbekistan / Central Asia.
-  const worldItems = (await Promise.all(feeds.map(readFeed))).flat().filter((it) => fresh(it) && aboutRegion(it));
+  const worldFeed = (await Promise.all(feeds.map(readFeed))).flat().filter(fresh);
+  const worldItems = worldFeed.filter(aboutRegion);
   const uzSites = (await Promise.all(localFeeds.map(readFeed))).flat().filter((it) => fresh(it) && isCrypto(it));
   const caSites = (await Promise.all(regionFeeds.map(readFeed))).flat().filter((it) => fresh(it) && isCrypto(it));
   const all = [...uzSites, ...caSites, ...worldItems];
@@ -380,26 +394,32 @@ async function main() {
   const region = cluster(regionItems)
     .slice(0, 8)
     .map((c) => ({ ...c, id: c.id + 1000 }));
+  // Fallback for a day without regional news: the world's most covered stories.
+  const world = cluster(worldFeed.filter((it) => !aboutRegion(it)))
+    .slice(0, 8)
+    .map((c) => ({ ...c, id: c.id + 2000 }));
   console.log(`\nUzbekistan: ${localItems.length} crypto items`);
   for (const c of local) console.log(`  #${c.id} [${c.sources.size} outlets] ${c.items[0].title}`);
   console.log(`\nCentral Asia: ${regionItems.length} crypto items`);
   for (const c of region) console.log(`  #${c.id} [${c.sources.size} outlets] ${c.items[0].title}`);
-  if (local.length + region.length === 0) {
-    console.log("No Uzbekistan or Central Asia crypto stories today; nothing published.");
+  console.log(`\nWorld: ${world.length} stories`);
+  for (const c of world) console.log(`  #${c.id} [${c.sources.size} outlets] ${c.items[0].title}`);
+  if (local.length + region.length + world.length === 0) {
+    console.log("No crypto stories at all today; nothing published.");
     fs.writeFileSync(outList, "[]");
     return;
   }
   if (process.env.NEWS_DRY_RUN === "1") return;
 
   const tone = fs.readFileSync(tonePath, "utf8");
-  const out = await write(local, region, recentTitles, tone);
+  const out = await write(local, region, world, recentTitles, tone);
   const { day, iso } = tashkentDate();
   fs.mkdirSync(articlesDir, { recursive: true });
   const taken = new Set(old.map((a) => a.slug));
   const created: string[] = [];
 
   for (const a of out.articles.slice(0, MAX)) {
-    const c = [...local, ...region].find((x) => x.id === a.cluster_id);
+    const c = [...local, ...region, ...world].find((x) => x.id === a.cluster_id);
     if (!c || !validText(a.uz) || !validText(a.ru) || !validText(a.en)) {
       console.warn(`skipped malformed article for #${a.cluster_id}`);
       continue;
