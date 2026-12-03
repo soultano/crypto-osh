@@ -1,0 +1,60 @@
+{
+  "slug": "2026-12-03-nsa-urges-faster-post-quantum-encryption-shift",
+  "date": "2026-12-03T12:20:05+05:00",
+  "tags": [
+    "bitcoin",
+    "security",
+    "quantum"
+  ],
+  "sources": [
+    {
+      "name": "The Defiant",
+      "url": "https://thedefiant.io/frontier/technology/apple-google-and-openai-back-faster-post-quantum-shift"
+    },
+    {
+      "name": "BeInCrypto",
+      "url": "https://beincrypto.com/adam-back-nsa-advisory-bitcoin-quantum/"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries"
+    },
+    {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs"
+    }
+  ],
+  "uz": {
+    "title": "AQSh NXA kvantga chidamli shifrlashga tezroq o'tishga chaqirdi, bitcoin 57 000 dollardan tushdi",
+    "summary": "AQSh Milliy xavfsizlik agentligi (NXA) sun'iy intellekt kompaniyalari shifrlash bo'yicha yangi topilmalarini yopiq tarzda ma'lum qilganidan keyin postkvant kriptografiyaga darhol o'tishga chaqirdi. Agentlik ro'yxatida Bitcoin imzolarida ishlatiladigan egri chiziq ham bor, lekin Bitcoin nomi tilga olinmagan.",
+    "body": [
+      "NXA tashkilotlarni postkvant kriptografiyaga o'tishni tezlashtirishga chaqirmoqda. Bu kuchli kvant kompyuterlar hujumiga bardosh beradigan algoritmlar. Decrypt yozishicha, bunga sun'iy intellekt kompaniyalari agentlikka kriptografiyadagi yangi topilmalari haqida yopiq xabar bergani sabab bo'lgan. Rasmiylar hozirgi shifrlashga sun'iy intellekt tomonidan zudlik bilan keng ko'lamli xavf yo'qligini aytmoqda.",
+      "PP-26-4956 raqamli hujjat yangi algoritmlarga o'tish uchun nazorat ro'yxati. Unda P-384 va P-521 dan boshqa elliptik egri chiziqlardan voz kechish tavsiya qilingan. Bu guruhga secp256k1 ham kiradi: Bitcoin tranzaksiyalarni aynan shu egri chiziq bilan imzolaydi. Ammo hujjatda Bitcoin ham, biror yangi hujum ham tilga olinmagan. Blockstream rahbari Adam Bekning aytishicha, ko'pchilik hujjatni noto'g'ri o'qigan: undagi egri chiziqlar jadvali 2016-yil oktabrida tuzilgan va so'nggi sun'iy intellekt tadqiqotlariga aloqasi yo'q.",
+      "Apple, Google va OpenAI tezroq o'tishni qo'llab-quvvatlagan sakkiz kompaniya qatorida. Ular hukumat va tashkilotlarga NIST standartlarini joriy qilishda yordam berishini aytdi, lekin muddat belgilamadi.",
+      "Bozor baribir asabiylashdi. 3-dekabr kuni bitcoin 57 000 dollardan, ether esa 1 600 dollardan pastga tushdi, ikkalasi ham bir sutkada 5 foizdan ko'proq arzonladi. CoinDesk pasayishni kvant xavotirlari va AQSh Federal zaxira tizimi stavkani 0,5 foiz bandga oshirishi mumkinligi haqidagi gaplar bilan bog'ladi. CoinGlass hisobiga ko'ra, bir soatda taxminan 389 million dollarlik pozitsiya majburan yopilgan, deyarli hammasi narx o'sishiga tikilgan edi."
+    ],
+    "take": "Hamyoningizdagi tangalarga bu hujjat yangi xavf qo'shmaydi, ularni hech qayerga ko'chirishga hojat yo'q. Firibgarlar esa bu sarlavhalardan foydalanishi kutiladi: Telegramda \"kvantdan himoyalangan hamyon\", tangalarni shoshilinch \"ko'chirish\" haqida yozib, seed-frazangizni so'rashadi. Bunday xabar qanchalik rasmiy ko'rinmasin, bu o'g'irlik."
+  },
+  "ru": {
+    "title": "АНБ США торопит переход на постквантовое шифрование, биткоин упал ниже $57 000",
+    "summary": "Агентство национальной безопасности США призвало немедленно переходить на постквантовую криптографию после того, как ИИ-компании закрыто сообщили ему о находках в шифровании. В списке агентства есть кривая, на которой держатся подписи Bitcoin, хотя сам Bitcoin там не упомянут.",
+    "body": [
+      "АНБ просит организации ускорить переход на постквантовую криптографию, то есть на алгоритмы, которые выдержат атаку мощного квантового компьютера. По данным Decrypt, толчком стали закрытые сообщения ИИ-компаний о новых находках в криптографии. При этом в агентстве говорят, что немедленной и массовой угрозы нынешнему шифрованию со стороны ИИ нет.",
+      "Документ под номером PP-26-4956 — это чек-лист для перехода. В нём рекомендуют уходить от всех эллиптических кривых, кроме P-384 и P-521. В эту группу попадает и secp256k1, кривая, которой Bitcoin подписывает транзакции. Но ни Bitcoin, ни какую-либо новую атаку документ не называет. Глава Blockstream Адам Бэк считает, что многие прочитали его неправильно: таблица кривых в нём составлена ещё в октябре 2016 года и с недавними исследованиями ИИ не связана.",
+      "Apple, Google и OpenAI вошли в число восьми компаний, которые поддержали ускоренный переход и пообещали помогать властям и организациям внедрять стандарты NIST. Сроков они не назвали.",
+      "Рынок всё равно занервничал. 3 декабря биткоин опустился ниже $57 000, эфир ниже $1 600, оба подешевели больше чем на 5% за сутки. CoinDesk связывает падение с квантовыми страхами и разговорами о том, что ФРС может поднять ставку на 0,5 п.п. По подсчётам CoinGlass, за один час принудительно закрыли позиций примерно на $389 млн, почти все это были ставки на рост."
+    ],
+    "take": "Монетам в вашем кошельке этот документ новой угрозы не добавляет, переводить их никуда не нужно. Зато мошенники наверняка подхватят заголовки: в Telegram будут писать про «квантово-защищённые кошельки» и срочный «перенос» монет, а потом попросят сид-фразу. Как бы официально ни выглядело такое сообщение, это кража."
+  },
+  "en": {
+    "title": "NSA urges faster switch to quantum-resistant encryption as bitcoin dips below $57,000",
+    "summary": "The US National Security Agency called for an immediate move to post-quantum cryptography after AI companies privately shared cryptographic discoveries. Its checklist flags the curve Bitcoin uses for signatures, though it never mentions Bitcoin.",
+    "body": [
+      "The NSA wants organisations to speed up the move to post-quantum cryptography, algorithms built to withstand attacks from powerful quantum computers. According to Decrypt, the push followed private disclosures from AI companies about new findings in cryptography. Officials say AI poses no immediate, widespread threat to today's encryption.",
+      "The advisory, numbered PP-26-4956, is a migration checklist. It recommends moving away from elliptic curves other than P-384 and P-521, and that group includes secp256k1, the curve Bitcoin uses to sign transactions. The document names neither Bitcoin nor any new attack. Blockstream CEO Adam Back says many readers misread it: its curve table dates back to October 2016 and has nothing to do with recent AI research.",
+      "Apple, Google and OpenAI are among eight companies that backed a faster transition and said they will help governments and organisations adopt NIST standards. They set no timeline.",
+      "The market got nervous anyway. On December 3 bitcoin fell below $57,000 and ether below $1,600, both down more than 5% in 24 hours. CoinDesk tied the drop to quantum fears and renewed talk of a 50 basis point Fed hike. CoinGlass counted about $389 million in forced liquidations in one hour, almost all of them bets on rising prices."
+    ],
+    "take": "This document adds no new risk to the coins in your wallet, so there is no reason to move them anywhere. Scammers will likely jump on the headlines, writing on Telegram about \"quantum-safe wallets\" and urgent coin \"migrations\" before asking for your seed phrase. However official such a message looks, it is theft."
+  }
+}
