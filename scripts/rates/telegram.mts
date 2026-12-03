@@ -4,8 +4,15 @@
 // to check the rate on the service's site.
 //
 // Env: TELEGRAM_BOT_TOKEN, TELEGRAM_NEWS_CHAT_ID (e.g. @cryptoosh or -100…),
-// SITE_URL (default https://cryptoosh.uz). Without the token or chat id the
-// step does nothing.
+// SITE_URL (default https://cryptoosh.uz), FORCE_POST=1 to post now whatever
+// the time. Without the token or chat id the step does nothing.
+//
+// When to post: once a Tashkent day. Unexpay gives its rate only in its own
+// Telegram channel, around 10:00, so a post sent before that says "check on
+// the site" for it. Every run of the day calls this script; it posts from the
+// first run that already has Unexpay's rate for today, or from the first run
+// after 12:00 if Unexpay has not posted that day. content/telegram-posted.json
+// remembers the day of the last post so the channel gets one post a day.
 
 import fs from "node:fs";
 import path from "node:path";
@@ -70,8 +77,34 @@ export function buildPost(providers: Provider[], file: { updatedAt: string | nul
   return lines.join("\n");
 }
 
+const tashkentDay = (t: number | string) => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tashkent" }).format(new Date(t));
+const tashkentHour = (t: number) => Number(new Intl.DateTimeFormat("en-GB", { hour: "2-digit", hourCycle: "h23", timeZone: "Asia/Tashkent" }).format(t));
+
+// Post now? Not if today's post went out already; yes once Unexpay's rate
+// for today is in, or from 12:00 Tashkent without it.
+export function shouldPost(file: { quotes: Record<string, Quote> }, postedDay: string | null, now = Date.now()): { post: boolean; why: string } {
+  const today = tashkentDay(now);
+  if (postedDay === today) return { post: false, why: `already posted today (${today})` };
+  const unex = file.quotes.unexpay;
+  if (unex && unex.source?.startsWith("t.me/") && tashkentDay(unex.at) === today) return { post: true, why: "Unexpay's rate for today is in" };
+  if (tashkentHour(now) >= 12) return { post: true, why: "past 12:00 Tashkent, posting without Unexpay" };
+  return { post: false, why: "waiting for Unexpay's channel post (until 12:00 Tashkent)" };
+}
+
+const POSTED = path.join(root, "content", "telegram-posted.json");
+
 async function main() {
-  const text = buildPost(read<Provider[]>("usdt-providers.json"), read("usdt-rates.json"));
+  const file = read<{ updatedAt: string | null; quotes: Record<string, Quote> }>("usdt-rates.json");
+  let postedDay: string | null = null;
+  try {
+    postedDay = JSON.parse(fs.readFileSync(POSTED, "utf8")).day ?? null;
+  } catch {}
+  if (process.env.FORCE_POST !== "1") {
+    const { post, why } = shouldPost(file, postedDay);
+    console.log(`Telegram: ${why}.`);
+    if (!post) return;
+  }
+  const text = buildPost(read<Provider[]>("usdt-providers.json"), file);
   if (!text) return console.log("No rates verified today: nothing to post.");
   if (!token || !chat) {
     console.log("TELEGRAM_BOT_TOKEN or TELEGRAM_NEWS_CHAT_ID not set: skipping Telegram.\n\n" + text);
@@ -84,6 +117,7 @@ async function main() {
   });
   const body = (await res.json()) as { ok: boolean; description?: string };
   if (!body.ok) throw new Error(`Telegram: ${body.description}`);
+  fs.writeFileSync(POSTED, JSON.stringify({ day: tashkentDay(Date.now()), at: new Date().toISOString() }, null, 2) + "\n");
   console.log("posted rates");
 }
 
