@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-04-kazakhstan-to-sell-government-bonds-as-tokens-2027",
+  "date": "2026-12-04T18:34:07+05:00",
+  "tags": [
+    "kazakhstan",
+    "tokenization",
+    "bonds"
+  ],
+  "sources": [
+    {
+      "name": "Kursiv",
+      "url": "https://kz.kursiv.media/2026-12-04/svan-kazahstancy-smogut-kupit-gosobligacii-minfina-cherez-tokeny-v-2027-godu/"
+    }
+  ],
+  "uz": {
+    "title": "Qozog'istonda 2027 yildan davlat obligatsiyalarini token orqali sotib olish mumkin bo'ladi",
+    "summary": "Qozog'iston Milliy banki raisi Timur Suleymenov Moliya vazirligi obligatsiyalari tokenlarga aylantirilishini aytdi. Oddiy qozog'istonliklar ularni 2027 yilda sotib ola oladi.",
+    "body": [
+      "Qozog'iston Milliy banki aktivlarni tokenlashtirish bo'yicha ish olib bormoqda. Uning doirasida davlat qimmatli qog'ozlariga tokenlar chiqariladi. Moliya vazirligi obligatsiyalarini token orqali sotib olish imkoniyati 2027 yilda paydo bo'ladi.",
+      "Davlat obligatsiyalaridan tashqari \"Samruk-Qazina\" va \"Bayterek\" obligatsiyalarini ham tokenlashtirish rejalashtirilgan.",
+      "Brifingda Timur Suleymenovdan tokenlashtirish nima ekanini va u oddiy odamlar uchun ochiq bo'ladimi, deb so'rashdi. U tijorat ko'chmas mulki misolini keltirdi. Odam ijaradan daromad olish uchun 50 kvadrat metrlik ofis sotib olmoqchi, lekin bunga puli yetmaydi. Shunda xonani tokenlarga bo'lish mumkin."
+    ],
+    "take": "Tokenlar faqat 2027 yilda chiqadi, shuning uchun hozir kimdir Telegramda \"Qozog'iston davlat obligatsiyasi tokeni\"ni sotishni taklif qilsa, pul o'tkazmang. Chet elliklar, jumladan O'zbekiston fuqarolari, bu tokenlarni ola oladimi, hozircha aytilmagan. Biz uchun bu qo'shnilarimiz kripto texnologiyani davlat qarzini sotishga qanday qo'llashini kuzatish uchun yaxshi misol."
+  },
+  "ru": {
+    "title": "В Казахстане гособлигации Минфина начнут продавать через токены в 2027 году",
+    "summary": "Глава Нацбанка Казахстана Тимур Сулейменов рассказал, что облигации Минфина выпустят в виде токенов. Обычные казахстанцы смогут купить их в 2027 году.",
+    "body": [
+      "Нацбанк Казахстана занимается токенизацией активов, и в её рамках выпустят токены на государственные ценные бумаги. Купить облигации Минфина через токены казахстанцы смогут в 2027 году.",
+      "Кроме гособлигаций, токенизировать планируют облигации «Самрук-Казыны» и «Байтерека».",
+      "На брифинге Тимура Сулейменова спросили, что такое токенизация и будет ли она доступна обычным людям. Он объяснил на примере коммерческой недвижимости. Человек хочет купить офис на 50 квадратных метров и сдавать его в аренду, но денег на такую покупку у него нет. Тогда помещение можно разделить на токены."
+    ],
+    "take": "Токены появятся только в 2027 году, поэтому если вам сейчас в Telegram предлагают «токены казахстанских гособлигаций», денег не переводите. Смогут ли их купить иностранцы, в том числе граждане Узбекистана, пока не говорили. Для нас это удобный пример, как соседи используют блокчейн, чтобы продавать государственный долг обычным людям."
+  },
+  "en": {
+    "title": "Kazakhstan will let citizens buy government bonds as tokens from 2027",
+    "summary": "Kazakhstan's central bank chief Timur Suleimenov said Finance Ministry bonds will be issued as tokens. Ordinary Kazakhstanis will be able to buy them in 2027.",
+    "body": [
+      "Kazakhstan's National Bank is working on tokenizing assets, and as part of that it will issue tokens backed by government securities. Citizens will be able to buy Finance Ministry bonds through tokens in 2027.",
+      "Bonds of the state holding companies Samruk-Kazyna and Baiterek are also set to be tokenized.",
+      "At a briefing, Suleimenov was asked to explain tokenization and whether ordinary people would have access to it. He used commercial property as an example. Someone may want to buy a 50 square metre office to earn rent from it but not have enough money for it. The office can then be split into tokens."
+    ],
+    "take": "The tokens only arrive in 2027, so if anyone on Telegram offers you \"Kazakh government bond tokens\" today, do not send money. Nobody has said yet whether foreigners, including citizens of Uzbekistan, will be allowed to buy them. For us it is a useful case to watch: a neighbour using blockchain to sell state debt to ordinary people."
+  }
+}
