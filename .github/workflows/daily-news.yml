@@ -2,9 +2,9 @@
 # else the day's biggest world crypto story), commits it to main so Vercel
 # redeploys the site, then posts it to the Telegram channel as plain text
 # with a link to the site and no link preview.
-# Started every morning by Vercel Cron (app/api/cron/news, vercel.json),
-# because GitHub's own schedule runs hours late here. The two GitHub
-# schedules, 06:17 and 09:41 Tashkent, stay as a backup. The script does nothing
+# Started every morning at 06:07 Tashkent by a Claude Code scheduled task
+# (workflow_dispatch), because GitHub's own schedule runs hours late here.
+# The two GitHub schedules, 06:17 and 09:41 Tashkent, stay as a backup. The script does nothing
 # when today's story is already published, so the channel never gets two.
 # Secrets (repo → Settings → Secrets and variables → Actions):
 #   ANTHROPIC_API_KEY       required
