@@ -1,0 +1,60 @@
+{
+  "slug": "2026-12-05-bitcoin-crashes-below-42000-lowest-since-2024",
+  "date": "2026-12-05T14:07:00+05:00",
+  "tags": [
+    "bitcoin",
+    "market",
+    "quantum"
+  ],
+  "sources": [
+    {
+      "name": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/crypto-news/bitcoin-price-cvdd-record-fear-greed-index-2-rsi/"
+    },
+    {
+      "name": "The Defiant",
+      "url": "https://thedefiant.io/news/markets/volmex-s-bitcoin-volatility-gauge-hits-record-in-selloff"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low"
+    },
+    {
+      "name": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000"
+    }
+  ],
+  "uz": {
+    "title": "Bitkoin 42 000 dollardan pastga tushdi: 2024-yil fevralidan beri eng past narx",
+    "summary": "4-dekabr kechqurun (AQSh vaqti bilan) bitkoin 42 000 dollardan arzonlashdi. Bozorni sun'iy intellekt shifrlashni buzishi mumkinligidan qo'rquv, AI aksiyalarining tushishi va AQShdagi ish o'rinlari bo'yicha kutilmagan ma'lumotlar bosdi.",
+    "body": [
+      "Juma kuni kechqurun bitkoin narxi 42 000 dollardan pastga tushdi. Bir daqiqa ichida Coinbase'da 41 679, Bitstamp'da 41 666 dollar qayd etildi, bu 2024-yil fevralidan beri eng past daraja. Undan bir necha soat oldin bitkoin 2024-yil avgustidan beri ilk bor 50 000 dollardan arzonlashgan edi.",
+      "Oxirgi tushish taxminan 35 daqiqa davom etdi: Nyu-York vaqti bilan 17:30 da 48 100 dollar atrofida turgan narx 13 foizga yaqin yo'qotdi. Keyin xaridorlar narxni tezda 45 000 va 46 000 dollar oralig'iga qaytardi. Hozir bitkoin 2025-yil oktabrdagi taxminan 126 200 dollarlik rekordidan 60 foizdan ko'proq past, bozor qiymati esa 1 trillion dollardan kamaydi.",
+      "Bitcoin Magazine bosimning uchta sababini sanaydi: sun'iy intellekt kriptoni himoya qiladigan shifrlashni buzishi mumkinligidan qo'rquv, AI kompaniyalari aksiyalarining arzonlashuvi va AQShda ish o'rinlari sonining kutilmaganda kamayishi. 3-dekabr kuni egalar 4 milliard dollarlik zarar bilan sotishdi, oldingi rekord 2022-yil iyunidagi 3,2 milliard dollar edi. Qo'rquv va ochko'zlik indeksi tarixdagi eng past ko'rsatkich 2 ga tushdi, Volmex'ning bitkoin volatillik indeksi esa 146,56 ga yetib, FTX qulagan davrdagi 111,89 lik cho'qqidan oshdi.",
+      "Standard Chartered ham prognozini pasaytirdi. Bankning raqamli aktivlar tadqiqotlari bo'yicha global rahbari Geoff Kendrick hisobotiga ko'ra, bitkoin 2026-yilni avvalgi 100 000 dollar o'rniga 60 000 dollarda yakunlaydi."
+    ],
+    "take": "Narxni asosan kvant va AI qo'rquvi tushirdi, ammo AQSh kiberxavfsizlik idoralari 2-dekabr kuni so'nggi AI yutuqlari bu shifrlashga hozircha keng va darhol tahdid solmasligini aytgan, shuning uchun hamyondagi coinlarni shoshilib ko'chirish shart emas. Telegram'da \"kvantdan himoyalangan hamyon\" yoki \"coinlarni himoyalash\" xizmatini taklif qilganlar chiqsa, ehtiyot bo'ling: seed-frazani so'ragan har kim firibgar. Sotish yoki sotib olishni faqat NAPP litsenziyasiga ega provayderlar orqali qiling, P2P'da esa pul kelganini tekshirmasdan coinni bermang."
+  },
+  "ru": {
+    "title": "Биткоин упал ниже $42 000, это минимум с февраля 2024 года",
+    "summary": "Вечером 4 декабря (по времени США) биткоин опустился ниже $42 000. Рынок давят страх, что ИИ взломает шифрование, падение акций ИИ-компаний и неожиданно слабые данные по рабочим местам в США.",
+    "body": [
+      "В пятницу вечером цена биткоина ушла ниже $42 000. В одну и ту же минуту на Coinbase зафиксировали $41 679, на Bitstamp $41 666. Ниже биткоин не стоил с февраля 2024 года. За несколько часов до этого он впервые с августа 2024-го пробил отметку $50 000.",
+      "Последний рывок вниз занял около 35 минут: в 17:30 по нью-йоркскому времени цена была около $48 100 и потеряла почти 13%. Покупатели быстро вернули её в район $45 000–46 000. Сейчас биткоин дешевле своего рекорда в $126 200 из октября 2025 года больше чем на 60%, а его рыночная стоимость опустилась ниже $1 трлн.",
+      "Bitcoin Magazine называет три причины давления: страх, что ИИ сможет взломать шифрование, на котором держится крипта, падение акций ИИ-компаний и неожиданное сокращение числа рабочих мест в США. 3 декабря держатели продали монеты с рекордным убытком в $4 млрд, прошлый рекорд был $3,2 млрд в июне 2022 года. Индекс страха и жадности упал до исторического минимума 2, а индекс волатильности биткоина от Volmex дошёл до 146,56, выше пика времён краха FTX (111,89).",
+      "Standard Chartered тоже снизил прогноз. По отчёту Джеффа Кендрика, главы исследований цифровых активов банка, биткоин закончит 2026 год на $60 000 вместо прежних $100 000."
+    ],
+    "take": "Главный повод для падения — страх перед квантовыми компьютерами и ИИ, но киберведомства США 2 декабря заявили, что недавние достижения ИИ не несут немедленной и массовой угрозы этому шифрованию, так что срочно перекладывать монеты из кошелька не нужно. Если в Telegram вам предложат «квантово-защищённый кошелёк» или «защиту монет», будьте осторожны: любой, кто просит сид-фразу, мошенник. Покупайте и продавайте только через провайдеров с лицензией НАПП, а на P2P не отпускайте монеты, пока не убедились, что деньги пришли."
+  },
+  "en": {
+    "title": "Bitcoin crashes below $42,000, its lowest level since February 2024",
+    "summary": "On the evening of December 4 (US time) bitcoin fell below $42,000. Fears that AI could break crypto encryption, a slide in AI stocks and a surprise drop in US payrolls drove the selloff.",
+    "body": [
+      "Bitcoin dropped below $42,000 on Friday evening. In the same minute it touched $41,679 on Coinbase and $41,666 on Bitstamp, its lowest price since February 2024. Only hours earlier it had broken below $50,000 for the first time since August 2024.",
+      "The final leg took about 35 minutes: from around $48,100 at 5:30 p.m. ET the price lost roughly 13%. Buyers quickly pushed it back to between $45,000 and $46,000. Bitcoin now sits more than 60% below its record of about $126,200 from October 2025, and its market value has slipped under $1 trillion.",
+      "Bitcoin Magazine points to three pressures: fear that AI could crack the encryption crypto relies on, falling AI stocks and an unexpected drop in US payrolls. On December 3 holders sold at a record $4 billion in realized losses, beating the previous record of $3.2 billion from June 2022. The Fear and Greed Index hit an all-time low of 2, and Volmex's bitcoin volatility gauge reached 146.56, above its FTX-era high of 111.89.",
+      "Standard Chartered also cut its forecast. According to a report by Geoff Kendrick, the bank's global head of digital assets research, bitcoin will end 2026 at $60,000 rather than the earlier $100,000."
+    ],
+    "take": "The quantum and AI scare is the main driver, but US cyber officials said on December 2 that recent AI advances pose no immediate, widespread threat to this cryptography, so there is no need to rush coins out of your wallet. Watch out for Telegram offers of \"quantum-safe wallets\" or \"coin protection\": anyone who asks for your seed phrase is a scammer. Buy and sell only through NAPP-licensed providers, and on P2P never release coins before you have checked that the money arrived."
+  }
+}
