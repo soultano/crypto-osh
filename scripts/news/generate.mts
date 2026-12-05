@@ -37,6 +37,10 @@ const MIN = clampInt(process.env.NEWS_MIN, 1, 1, 10);
 const MAX = clampInt(process.env.NEWS_MAX, 1, MIN, 10);
 const WINDOW_HOURS = 36;
 const MODEL = "claude-opus-5-5";
+// Thinking depth: low | medium | high (default). Lower is cheaper; set the
+// NEWS_EFFORT repo variable to change it without a code change.
+const EFFORTS = ["low", "medium", "high"] as const;
+const EFFORT = EFFORTS.find((e) => e === process.env.NEWS_EFFORT) ?? "high";
 
 // International crypto media: only items about Uzbekistan / Central Asia.
 const feeds: { name: string; url: string }[] = [
@@ -334,7 +338,7 @@ ${describe(world) || "(none today)"}`;
     betas: ["server-side-fallback-2026-07-01"],
     fallbacks: "default",
     thinking: { type: "adaptive" },
-    output_config: { effort: "high", format: { type: "json_schema", schema: outputSchema } },
+    output_config: { effort: EFFORT, format: { type: "json_schema", schema: outputSchema } },
     system,
     messages: [{ role: "user", content: user }],
   });
@@ -342,7 +346,8 @@ ${describe(world) || "(none today)"}`;
   if (msg.stop_reason === "refusal") throw new Error("Claude declined the request");
   if (msg.stop_reason === "max_tokens") throw new Error("Claude ran out of output tokens");
   const text = msg.content.map((b) => (b.type === "text" ? b.text : "")).join("");
-  console.log(`tokens: in ${msg.usage.input_tokens}, out ${msg.usage.output_tokens}`);
+  const cost = (msg.usage.input_tokens * 4 + msg.usage.output_tokens * 20) / 1e6; // Opus 5.5: $4 / $20 per MTok
+  console.log(`tokens: in ${msg.usage.input_tokens}, out ${msg.usage.output_tokens}, effort ${EFFORT}, about $${cost.toFixed(3)}`);
   return JSON.parse(text) as Out;
 }
 
