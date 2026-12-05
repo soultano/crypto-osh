@@ -12,7 +12,7 @@
 #   TELEGRAM_NEWS_CHAT_ID   optional, e.g. @soulweb or -100…
 # Variable (same page, "Variables" tab):
 #   TELEGRAM_NEWS_LANG      optional, uz | ru | en (default uz)
-#   NEWS_EFFORT             optional, low | medium | high (default high)
+#   NEWS_EFFORT             optional, low | medium | high (default medium)
 name: Daily news
 
 on:

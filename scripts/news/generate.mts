@@ -37,10 +37,10 @@ const MIN = clampInt(process.env.NEWS_MIN, 1, 1, 10);
 const MAX = clampInt(process.env.NEWS_MAX, 1, MIN, 10);
 const WINDOW_HOURS = 36;
 const MODEL = "claude-opus-5-5";
-// Thinking depth: low | medium | high (default). Lower is cheaper; set the
+// Thinking depth: low | medium (default) | high. Lower is cheaper; set the
 // NEWS_EFFORT repo variable to change it without a code change.
 const EFFORTS = ["low", "medium", "high"] as const;
-const EFFORT = EFFORTS.find((e) => e === process.env.NEWS_EFFORT) ?? "high";
+const EFFORT = EFFORTS.find((e) => e === process.env.NEWS_EFFORT) ?? "medium";
 
 // International crypto media: only items about Uzbekistan / Central Asia.
 const feeds: { name: string; url: string }[] = [
