@@ -1,0 +1,58 @@
+{
+  "slug": "2026-12-06-openai-anthropic-say-encryption-flaws-no-immediate-threat",
+  "date": "2026-12-06T06:41:59+05:00",
+  "tags": [
+    "bitcoin",
+    "security",
+    "ai",
+    "quantum"
+  ],
+  "sources": [
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+    },
+    {
+      "name": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat"
+    },
+    {
+      "name": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/crypto-news/anthropic-and-openai-say-ai-found-flaws-arent-an-immediate-threat-to-the-public/"
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+    }
+  ],
+  "uz": {
+    "title": "OpenAI va Anthropic: AI topgan shifrlash zaifliklari hozircha xavf tug'dirmaydi",
+    "summary": "OpenAI va Anthropic 5-dekabr kuni qo'shma bayonot berib, ularning AI modellari internet shifrlashida topgan zaifliklar odamlar uchun darhol xavf emasligini aytdi. Shundan keyin bitkoin 44 600 dollargacha ko'tarildi.",
+    "body": [
+      "Claude va ChatGPT ortidagi kompaniyalar shanba kuni ikkala saytda bir vaqtda bayonot e'lon qildi. Ularning tadqiqotchilari hali chiqmagan modellarni sinab ko'rayotganda internetni himoya qiladigan ayrim shifrlash tizimlarida zaifliklarni bir-biridan mustaqil ravishda topgan.",
+      "Kompaniyalar yozishicha, zaifliklar matematikaning o'zida va ular doim bo'lgan. Bu topilmalar AQSh standartlar instituti NIST tasdiqlagan kvantga chidamli standartlarga ta'sir qilmaydi. OpenAI tadqiqotchisi Dan Roberts va bosh tadqiqot direktori Mark Chen ham bu zaifliklar yangi emasligini tasdiqladi.",
+      "Bayonot bir haftalik sotuvdan keyin chiqdi. Shanba kuni soat 13:09 (UTC) da bitkoin Binance'da 40 833 dollargacha tushdi, bu 2024-yil yanvaridan beri eng past narx. Bayonotdan keyin CoinDesk ma'lumotiga ko'ra narx 44 600 dollarga qaytdi."
+    ],
+    "take": "Kvant va AI haqidagi qo'rquv hozir narxni tushirmoqda, lekin kompaniyalarning o'zi darhol xavf yo'qligini aytmoqda, shuning uchun hamyonni shoshib ko'chirish shart emas. Ehtiyot bo'ling: bunday paytda firibgarlar \"kvantdan himoyalangan hamyonga o'tkazish\" bahonasida seed-iborangizni so'rashi mumkin. Seed-iborani hech kimga bermang, kriptoni esa faqat NAPP litsenziyasiga ega provayderlar orqali sotib oling va soting."
+  },
+  "ru": {
+    "title": "OpenAI и Anthropic: найденные ИИ дыры в шифровании пока не опасны",
+    "summary": "OpenAI и Anthropic 5 декабря заявили, что слабые места в интернет-шифровании, которые нашли их ИИ-модели, не угрожают людям прямо сейчас. После этого биткоин отскочил до $44 600.",
+    "body": [
+      "Компании, которые делают Claude и ChatGPT, в субботу опубликовали совместное заявление на обоих сайтах. Их исследователи независимо друг от друга нашли слабые места в части шифрования, на котором держится интернет. Это случилось во время тестов ещё не выпущенных моделей.",
+      "По словам компаний, уязвимости сидят в самой математике и существовали всегда. На постквантовые стандарты американского института NIST находки не влияют. Исследователь OpenAI Дэн Робертс и директор по исследованиям Марк Чен тоже подтвердили, что слабые места не новые.",
+      "Заявление вышло после недели распродаж. В субботу в 13:09 по UTC биткоин на Binance опускался до $40 833, минимума с января 2024 года. После слов OpenAI и Anthropic цена, по данным CoinDesk, вернулась к $44 600."
+    ],
+    "take": "Рынок сейчас падает на страхе перед квантовыми компьютерами и ИИ, но сами разработчики говорят, что срочной угрозы нет, так что переводить монеты в панике незачем. Зато ждите мошенников, которые под видом «перехода на квантово-защищённый кошелёк» будут выманивать сид-фразу. Сид-фразу не отдавайте никому, а крипту покупайте и продавайте только через провайдеров с лицензией НАПП."
+  },
+  "en": {
+    "title": "OpenAI and Anthropic say AI-found encryption flaws pose no immediate threat",
+    "summary": "OpenAI and Anthropic said on December 5 that weaknesses their AI models found in internet encryption are not an immediate danger to the public. Bitcoin bounced back to $44,600 afterwards.",
+    "body": [
+      "The companies behind Claude and ChatGPT posted a joint statement on both of their websites on Saturday. Their researchers found weaknesses in some of the cryptography that protects the internet separately, while testing models that have not been released yet.",
+      "The labs said the weaknesses lie in the underlying mathematics and have always been there. They added that the findings do not affect the post-quantum standards set by the US agency NIST. OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen also confirmed the flaws are not new.",
+      "The statement came after a week of selling. At 13:09 UTC on Saturday bitcoin fell to $40,833 on Binance, its lowest price since January 2024. After the statement it recovered to $44,600, according to CoinDesk."
+    ],
+    "take": "Fear of quantum computers and AI is driving prices down, but the labs themselves say there is no urgent threat, so there is no need to rush your coins to a new wallet. Expect scammers to ask for seed phrases under the pretext of moving you to a \"quantum-safe wallet\". Never share your seed phrase, and buy or sell crypto only through NAPP-licensed providers."
+  }
+}
