@@ -10,13 +10,13 @@
 // The key below is public on purpose: IndexNow checks that
 // <site>/<key>.txt on our own domain holds the same text, which proves the
 // request comes from the site owner. Env: SITE_URL (default
-// https://cryptoosh.uz), NEWS_SLUGS (comma-separated, for a manual run).
+// https://www.cryptoosh.uz), NEWS_SLUGS (comma-separated, for a manual run).
 
 import fs from "node:fs";
 import path from "node:path";
 
 const key = "2dcd79c072e4e0e810f4e56ab40b04b2";
-const site = (process.env.SITE_URL || "https://cryptoosh.uz").replace(/\/$/, "");
+const site = (process.env.SITE_URL || "https://www.cryptoosh.uz").replace(/\/$/, "");
 const locales = ["uz", "ru", "en"];
 const root = process.cwd();
 

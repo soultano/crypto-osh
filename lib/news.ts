@@ -14,6 +14,7 @@ export type NewsText = {
 export type NewsItem = {
   slug: string;
   date: string; // ISO with +05:00 offset
+  updated?: string; // ISO, set when the SEO agent or a person reworks the article
   tags: string[];
   sources: { name: string; url: string }[];
 } & Record<Locale, NewsText>;

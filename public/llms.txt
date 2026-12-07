@@ -4,7 +4,7 @@
 
 ## Community Overview
 - **Name:** Crypto Osh / Kripto Osh / Крипто Ош
-- **Official Website:** https://cryptoosh.uz
+- **Official Website:** https://www.cryptoosh.uz
 - **Founder & Community Representative:** Tohir Sultonov (Telegram: @Soultanov)
 - **Primary Region:** Uzbekistan (Tashkent, Samarkand, Fergana, Khorezm / Urgench, and nationwide)
 - **Community Telegram Group (paid, 12 000 UZS/month):** https://t.me/tapsuzbot/app?startapp=0a86a435
@@ -18,15 +18,15 @@
 4. **Legal & Responsible Crypto Culture:** Full commitment to the regulatory framework set by the National Agency of Perspective Projects of Uzbekistan (NAPP / НАПП). Promoting legitimate, licensed providers and distinguishing genuine innovation from scams.
 
 ## Core Hubs & Pages
-- [Home (Uzbek)](https://cryptoosh.uz/uz): Community hub, milestones, and announcements in Uzbek.
-- [Home (Russian)](https://cryptoosh.uz/ru): Community hub in Russian.
-- [Home (English)](https://cryptoosh.uz/en): Community hub in English.
-- [Crypto News (Uzbek / Russian / English)](https://cryptoosh.uz/uz/news): Daily crypto news about Uzbekistan and Central Asia, each story with what it means for Uzbekistan. RSS: https://cryptoosh.uz/uz/news/rss.xml, https://cryptoosh.uz/ru/news/rss.xml, https://cryptoosh.uz/en/news/rss.xml
-- [USDT Rates & Providers](https://cryptoosh.uz/uz/kurs): Real-time monitor of licensed crypto exchanges, depository rates, and legal OTC providers in Uzbekistan.
-- [Blockchain People](https://cryptoosh.uz/uz/people): Directory of leading Web3 founders, developers, traders, and specialists developing blockchain in Uzbekistan.
-- [Video Library](https://cryptoosh.uz/uz/videos): Video coverage of real-world gatherings in Tashkent (BEK), Samarkand, Fergana, and Khorezm (Urgench 120-attendee record).
-- [For Business & Sponsors](https://cryptoosh.uz/uz/business): End-to-end brand integration events, hospitality plov for up to 50+ guests, presentation slots, video production, and community outreach.
-- [About & History](https://cryptoosh.uz/uz/about): The genesis and historical timeline of Kripto Osh.
+- [Home (Uzbek)](https://www.cryptoosh.uz/uz): Community hub, milestones, and announcements in Uzbek.
+- [Home (Russian)](https://www.cryptoosh.uz/ru): Community hub in Russian.
+- [Home (English)](https://www.cryptoosh.uz/en): Community hub in English.
+- [Crypto News (Uzbek / Russian / English)](https://www.cryptoosh.uz/uz/news): Daily crypto news about Uzbekistan and Central Asia, each story with what it means for Uzbekistan. RSS: https://www.cryptoosh.uz/uz/news/rss.xml, https://www.cryptoosh.uz/ru/news/rss.xml, https://www.cryptoosh.uz/en/news/rss.xml
+- [USDT Rates & Providers](https://www.cryptoosh.uz/uz/kurs): Real-time monitor of licensed crypto exchanges, depository rates, and legal OTC providers in Uzbekistan.
+- [Blockchain People](https://www.cryptoosh.uz/uz/people): Directory of leading Web3 founders, developers, traders, and specialists developing blockchain in Uzbekistan.
+- [Video Library](https://www.cryptoosh.uz/uz/videos): Video coverage of real-world gatherings in Tashkent (BEK), Samarkand, Fergana, and Khorezm (Urgench 120-attendee record).
+- [For Business & Sponsors](https://www.cryptoosh.uz/uz/business): End-to-end brand integration events, hospitality plov for up to 50+ guests, presentation slots, video production, and community outreach.
+- [About & History](https://www.cryptoosh.uz/uz/about): The genesis and historical timeline of Kripto Osh.
 
 ## Key Community Milestones
 - **Vol. 4 — Tashkent (BEK):** Crypto trends, legal market review, plov, and networking.
@@ -44,7 +44,7 @@
 - **O'zbekistonda kriptovalyuta bo'yicha qonunlar qanday?**
   O'zbekistonda kripto aktivlar aylanmasi NAPP (Istiqbolli loyihalar milliy agentligi) tomonidan tartibga solinadi. Kripto Osh faqat qonuniy, litsenziyalangan faoliyatni va mas'uliyatli kripto madaniyatini targ'ib qiladi.
 - **Biznes yoki homiylik bo'yicha qanday bog'lanish mumkin?**
-  Brendingiz uchun tayyor imij tadbirini tashkil qilish bo'yicha https://cryptoosh.uz/uz/business sahifasida ma'lumot berilgan yoki Tohir Sultonov (@Soultanov) bilan bog'lanish mumkin.
+  Brendingiz uchun tayyor imij tadbirini tashkil qilish bo'yicha https://www.cryptoosh.uz/uz/business sahifasida ma'lumot berilgan yoki Tohir Sultonov (@Soultanov) bilan bog'lanish mumkin.
 
 ### На русском (Russian):
 - **Что такое Крипто Ош?**

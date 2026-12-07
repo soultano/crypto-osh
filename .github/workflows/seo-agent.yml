@@ -1,0 +1,92 @@
+# Daily SEO agent (scripts/seo/agent.mts): reads Search Console, Google
+# Analytics 4, the live site and Google/Yandex autocomplete, asks Claude
+# what to improve (it also looks at who ranks on top for our queries),
+# and opens a pull request with new titles/descriptions and, most days,
+# one new guide in uz/ru/en. The report is the PR description.
+#
+# Secrets (repo → Settings → Secrets and variables → Actions):
+#   ANTHROPIC_API_KEY   required (already set for the news)
+#   GOOGLE_SA_JSON      optional but important: service account key with
+#                       read access to Search Console and GA4
+#                       (scripts/seo/README.md)
+# Variables (same page, "Variables" tab), all optional:
+#   GSC_SITE            e.g. sc-domain:cryptoosh.uz
+#   GA4_PROPERTY        default 561607695
+#   SEO_EFFORT          low | medium | high (default high)
+#   SEO_NEW_ARTICLES    0–2 new guides a day (default 1)
+#   SEO_AUTOMERGE       "true" commits straight to main instead of a PR
+#
+# For the PR step, once: Settings → Actions → General → Workflow
+# permissions → tick "Allow GitHub Actions to create and approve pull
+# requests". Without it the branch is still pushed and the log has a link.
+name: SEO agent
+
+on:
+  schedule:
+    - cron: "23 3 * * *" # 08:23 Tashkent
+  workflow_dispatch:
+    inputs:
+      new_articles:
+        description: "New guides this run (0–2); empty = repo variable or 1"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: seo-agent
+  cancel-in-progress: false
+
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+
+      - name: Run the SEO agent
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
+          GSC_SITE: ${{ vars.GSC_SITE }}
+          GA4_PROPERTY: ${{ vars.GA4_PROPERTY }}
+          SEO_EFFORT: ${{ vars.SEO_EFFORT }}
+          SEO_NEW_ARTICLES: ${{ inputs.new_articles || vars.SEO_NEW_ARTICLES || '1' }}
+        run: node scripts/seo/agent.mts
+
+      - name: Check that the site still builds
+        run: npm run build
+
+      - name: Open a pull request (or commit to main)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AUTOMERGE: ${{ vars.SEO_AUTOMERGE }}
+        run: |
+          git add content/seo content/articles
+          if git diff --cached --quiet; then
+            echo "Nothing changed today."
+            exit 0
+          fi
+          day=$(TZ=Asia/Tashkent date +%F)
+          git config user.name "Crypto Osh SEO"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$AUTOMERGE" = "true" ]; then
+            git commit -m "SEO for $day"
+            git pull --rebase origin main
+            git push
+            BASE=HEAD~1 node scripts/seo/indexnow.mts
+            exit 0
+          fi
+          branch="seo/$day-$GITHUB_RUN_ID"
+          git checkout -b "$branch"
+          git commit -m "SEO for $day"
+          git push -u origin "$branch"
+          gh pr create --base main --head "$branch" --title "SEO: $day" --body-file seo-report.md \
+            || echo "Could not open the PR (allow Actions to create PRs in Settings). Open it by hand: https://github.com/$GITHUB_REPOSITORY/compare/main...$branch"

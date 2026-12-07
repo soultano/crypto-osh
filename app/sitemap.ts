@@ -8,7 +8,7 @@ const pages = ["", "/news", "/kurs", "/about", "/business", "/community", "/vide
 const daily = new Set(["", "/news", "/kurs"]);
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const news = allNews().map((n) => ({ path: `/news/${n.slug}`, date: n.date }));
+  const news = allNews().map((n) => ({ path: `/news/${n.slug}`, date: n.updated ?? n.date }));
   const entries: { path: string; date?: string }[] = [...pages.map((path) => ({ path })), ...news];
   return entries.flatMap(({ path: p, date }) =>
     locales.map((l) => ({

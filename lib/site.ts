@@ -24,7 +24,7 @@ function token(value: string | undefined): string {
 }
 
 export const site = {
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://cryptoosh.uz").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.cryptoosh.uz").replace(/\/$/, ""),
   name: "Crypto Osh",
   contacts: {
     telegram: safeUrl(process.env.NEXT_PUBLIC_TELEGRAM_URL || "https://t.me/Soultanov", ["t.me"]),

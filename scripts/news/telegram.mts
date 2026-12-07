@@ -15,7 +15,7 @@
 //
 // Env: TELEGRAM_BOT_TOKEN, TELEGRAM_NEWS_CHAT_ID (e.g. @soulweb or -100…),
 // TELEGRAM_NEWS_LANG (uz | ru | en, default uz), SITE_URL (default
-// https://cryptoosh.uz), NEWS_SLUGS (comma-separated slugs, or "latest" for
+// https://www.cryptoosh.uz), NEWS_SLUGS (comma-separated slugs, or "latest" for
 // the newest article: posts those right away, for a test run),
 // TELEGRAM_TEXT_SHARE (0–1, how much of the text to keep, default 0.8).
 // Without the token or chat id the step does nothing.
@@ -25,7 +25,7 @@ import path from "node:path";
 
 const token = process.env.TELEGRAM_BOT_TOKEN;
 const chat = process.env.TELEGRAM_NEWS_CHAT_ID;
-const site = (process.env.SITE_URL || "https://cryptoosh.uz").replace(/\/$/, "");
+const site = (process.env.SITE_URL || "https://www.cryptoosh.uz").replace(/\/$/, "");
 const root = process.cwd();
 const lang = (["uz", "ru", "en"] as const).find((l) => l === process.env.TELEGRAM_NEWS_LANG?.trim()) ?? "uz";
 const campaign = (chat || "channel").replace(/^@/, "").replace(/[^\w-]/g, "") || "channel";

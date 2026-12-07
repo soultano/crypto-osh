@@ -4,7 +4,7 @@
 // to check the rate on the service's site.
 //
 // Env: TELEGRAM_BOT_TOKEN, TELEGRAM_NEWS_CHAT_ID (e.g. @cryptoosh or -100…),
-// SITE_URL (default https://cryptoosh.uz), FORCE_POST=1 to post now whatever
+// SITE_URL (default https://www.cryptoosh.uz), FORCE_POST=1 to post now whatever
 // the time. Without the token or chat id the step does nothing.
 //
 // When to post: once a Tashkent day. Unexpay gives its rate only in its own
@@ -22,7 +22,7 @@ type Provider = { id: string; name: string; url: string };
 
 const token = process.env.TELEGRAM_BOT_TOKEN;
 const chat = process.env.TELEGRAM_NEWS_CHAT_ID;
-const site = (process.env.SITE_URL || "https://cryptoosh.uz").replace(/\/$/, "");
+const site = (process.env.SITE_URL || "https://www.cryptoosh.uz").replace(/\/$/, "");
 const root = process.cwd();
 
 const read = <T,>(f: string): T => JSON.parse(fs.readFileSync(path.join(root, "content", f), "utf8"));

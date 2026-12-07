@@ -41,7 +41,17 @@ export default async function Article({ params }: { params: Params }) {
   if (!item) notFound();
   const t = item[locale];
   const n = newsText[locale];
-  const more = allNews().filter((x) => x.slug !== slug).slice(0, 4);
+  // Related stories first (shared tags), then the newest: more internal
+  // links between articles help search engines find and index older ones.
+  const others = allNews().filter((x) => x.slug !== slug);
+  const shared = (x: (typeof others)[number]) => x.tags.filter((tag) => item.tags.includes(tag) && tag !== "uzbekistan").length;
+  const related = others
+    .map((x) => ({ x, score: shared(x) }))
+    .filter((r) => r.score > 0)
+    .sort((a, b) => b.score - a.score || Date.parse(b.x.date) - Date.parse(a.x.date))
+    .slice(0, 4)
+    .map((r) => r.x);
+  const more = [...related, ...others.filter((x) => !related.includes(x))].slice(0, 6);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -49,7 +59,7 @@ export default async function Article({ params }: { params: Params }) {
     headline: t.title,
     description: t.summary,
     datePublished: item.date,
-    dateModified: item.date,
+    dateModified: item.updated ?? item.date,
     inLanguage: locale === "uz" ? "uz-Latn" : locale,
     mainEntityOfPage: `${site.url}/${locale}/news/${slug}`,
     image: [`${site.url}${photos.poster}`],

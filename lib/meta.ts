@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { defaultLocale, getDictionary, htmlLang, isLocale, locales, ogLocale } from "./i18n";
+import { seoOverride } from "./seo";
 import { photos } from "./site";
 
 type Page = "" | "about" | "videos";
@@ -24,9 +25,24 @@ export async function pageMetadata(params: Promise<{ locale: string }>, page: Pa
     about: t.nav.about,
     videos: t.videos.title,
   };
-  const title = titles[page];
+  const o = seoOverride(locale, suffix);
+  const title = o.title ?? titles[page];
   return {
     ...(title ? { title } : {}),
+    ...(o.description ? { description: o.description } : {}),
+    ...(o.title || o.description
+      ? {
+          openGraph: {
+            type: "website",
+            siteName: "Crypto Osh",
+            ...(o.title ? { title: `${o.title} · Crypto Osh` } : {}),
+            ...(o.description ? { description: o.description } : {}),
+            url: `/${locale}${suffix}`,
+            locale: ogLocale[locale],
+            images: [{ url: photos.poster, width: 1024, height: 1024 }],
+          },
+        }
+      : {}),
     alternates: alternates(locale, suffix),
   };
 }
@@ -51,6 +67,9 @@ export function customPageMetadata({
   publishedTime?: string;
 }): Metadata {
   if (!isLocale(locale)) return {};
+  const o = seoOverride(locale, path);
+  title = o.title ?? title;
+  description = o.description ?? description;
   return {
     title,
     description,

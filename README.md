@@ -28,6 +28,7 @@ npm run build && npm start
 | Новости и курс: тексты страниц | `content/news.ts` |
 | Платная группа: страница «Комьюнити» | `content/community-page.ts` (полоса и блок внизу — `content/community.ts`) |
 | Тон голоса для новостей | `scripts/news/tone.md` |
+| Title/description, подобранные SEO-агентом | `content/seo/overrides.json` (удалить запись = вернуть исходный текст) |
 | Монеты на странице курса | `lib/prices-live.ts` → `coins` |
 | Видео (YouTube ID и подписи) | `lib/site.ts` → `videos` |
 | Фото | `public/photos`, пути в `lib/site.ts` → `photos` |
@@ -39,7 +40,7 @@ npm run build && npm start
 
 | Переменная | Пример |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | `https://cryptoosh.uz` (по умолчанию) |
+| `NEXT_PUBLIC_SITE_URL` | `https://www.cryptoosh.uz` (по умолчанию). Должен совпадать с главным доменом в Vercel: сейчас `cryptoosh.uz` перенаправляет на `www`, поэтому canonical, sitemap и hreflang ведут на `www` |
 | `NEXT_PUBLIC_TELEGRAM_URL` | `https://t.me/Soultanov` (по умолчанию) |
 | `NEXT_PUBLIC_COMMUNITY_URL` | `https://t.me/tapsuzbot/app?startapp=0a86a435` (по умолчанию): платная подписка на группу комьюнити через taps.uz (12 000 сум/мес), блок «Комьюнити» на каждой странице и кнопки «Вступить» |
 | `NEXT_PUBLIC_TELEGRAM_CHANNEL_URL` | `https://t.me/soulweb` (по умолчанию): бесплатный канал с новостями |
@@ -71,6 +72,10 @@ npm run build && npm start
 | `TELEGRAM_NEWS_CHAT_ID` | канал для новостей, например `@cryptoosh` |
 
 Без Telegram-секретов новости всё равно выходят на сайте. Запустить вручную: **Actions → Daily news → Run workflow**. Не понравилась новость: удалить или поправить её файл в `content/articles`. Чтобы стиль был точно твой, допиши 3–5 своих постов в конец `scripts/news/tone.md`.
+
+## SEO-агент каждый день
+
+Каждое утро `.github/workflows/seo-agent.yml` смотрит Search Console, Google Analytics, сам сайт и подсказки Google/Яндекса, с помощью Claude находит, что улучшить (смотрит и на тех, кто в топе по нашим запросам), и открывает pull request: новые title/description (`content/seo/overrides.json`) и новый гайд на трёх языках. После мержа Яндекс и Bing получают пинг IndexNow. Подробно и настройка доступа к Google: `scripts/seo/README.md`.
 
 ## Курс крипты в сумах
 
