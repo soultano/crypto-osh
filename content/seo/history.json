@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "date": "2026-12-07",
+    "changes": [
+      "override uz: (title kept)",
+      "override ru: (title kept)",
+      "override en: (title kept)",
+      "override ru/community: Блокчейн-эксперты в Telegram, 12 000 сум в месяц",
+      "override uz/community: Blokcheyn ekspertlari Telegramda, 12 000 so'm/oy",
+      "override en/community: Blockchain experts on Telegram, 12,000 UZS/month",
+      "new guide 2026-12-07-kriptovalyuta-ozbekistonda-qonuniymi for \"kriptovalyuta o'zbekistonda qonuniymi / криптовалюта в узбекистане законна ли\""
+    ],
+    "articles": [
+      "2026-12-07-kriptovalyuta-ozbekistonda-qonuniymi"
+    ],
+    "totals": {
+      "clicks": 0,
+      "impressions": 0
+    }
+  }
+]

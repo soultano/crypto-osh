@@ -1,0 +1,83 @@
+{
+  "slug": "2026-12-07-kriptovalyuta-ozbekistonda-qonuniymi",
+  "date": "2026-12-07T20:05:01+05:00",
+  "tags": [
+    "qollanma",
+    "qonun",
+    "napp",
+    "litsenziya"
+  ],
+  "sources": [
+    {
+      "name": "NAPP: List of specially authorized crypto exchanges (Order No. 49, 1 June 2026)",
+      "url": "https://napp.uz/en/pages/list-of-specially-authorized-crypto-exchanges-for-providing-a-special-tax-regime-to-foreign-citizens"
+    },
+    {
+      "name": "Lex.uz: Закон о совершенствовании сферы оборота крипто-активов",
+      "url": "https://lex.uz/acts/6596500"
+    },
+    {
+      "name": "Pactum.uz: Uzbekistan Crypto Exchange Licence 2026",
+      "url": "https://pactum.uz/en/blog/litsenziya-napp-dlya-kriptobirzhi-2026-trebovaniya-poshlina-etapy"
+    },
+    {
+      "name": "4pillars: Uzbekistan Crypto Regulation (2026)",
+      "url": "https://policy.4pillars.io/uzbekistan"
+    },
+    {
+      "name": "Upl.uz: Разрешат ли в Узбекистане использовать криптовалюту как средство платежа",
+      "url": "https://upl.uz/economy/60839-news.html"
+    }
+  ],
+  "uz": {
+    "title": "Kriptovalyuta O'zbekistonda qonuniymi: 2026 qoidalari",
+    "summary": "Ha, lekin kriptoni faqat NAPP litsenziyasi bor provayderlar orqali sotib olish va sotish mumkin. Qaysi birjalar qonuniy, UzNEX, to'lov va mayning haqida.",
+    "body": [
+      "Kriptovalyuta O'zbekistonda taqiqlanganmi? Yo'q, kripto ruxsat etilgan, lekin qattiq nazorat ostida. Rezidentlar kriptoni faqat Istiqbolli loyihalar milliy agentligi (NAPP) litsenziyasiga ega mahalliy kompaniyalar orqali sotib olishi va sotishi mumkin. 4pillars ma'lumotiga ko'ra, bu kompaniyalar O'zbekistonda ro'yxatdan o'tgan bo'lishi va serverlarini mamlakat ichida saqlashi shart.",
+      "Litsenziyani kim beradi? NAPP. Qonunga ko'ra mayning va kripto-aktivlar aylanmasi sohasidagi provayderlar faoliyati litsenziya va ruxsat asosida yuritiladi, qonun matni lex.uz saytida bor. Agentlik kripto-birja, kripto-depozitariy, kripto-do'kon va mayning-pullarga litsenziya beradi, maynerlarni esa ro'yxatga oladi.",
+      "Qaysi kripto-birjalar qonuniy? pactum.uz yuridik blogi hisobiga ko'ra, 2026-yil 12-oktabr holatiga NAPP reyestrida ikkita kripto-birja litsenziyasi amalda edi: COINPAY (CE #0004, 2024-yil 10-iyul) va ASTERIUM (CE #0006, 2026-yil 2-aprel). Reyestrda yana 6 ta kripto-depozitariy va 13 ta kripto-do'kon litsenziyasi bor edi. NAPP 2026-yil 1-iyundagi 49-son buyrug'i bilan xorijiy fuqarolar uchun maxsus soliq rejimiga vakolatli birjalar ro'yxatini tasdiqlagan, unda ham aynan shu ikki birja turibdi.",
+      "UzNEX-chi? 4pillars ma'lumotiga ko'ra, NAPP 2026-yil may oyida UzNEX ortidagi koreys kompaniyasi Kobea Group'ning birja litsenziyasini bekor qilgan. Internetda UzNEX haqida eski maqolalar ko'p, ularning aksariyati 2021–2023-yillarda yozilgan. Biror joyda UzNEX ishlayotgan birja deb ko'rsatilsa, avval NAPP reyestrini tekshiring.",
+      "Xorijiy birjada yoki kartaga P2P orqali savdo qilsa bo'ladimi? Rezidentlar kripto bilan faqat milliy provayderlar orqali ishlay oladi. Litsenziyasiz oldi-sotdi uchun, jumladan kartaga pul o'tkazib qilinadigan P2P bitimlar uchun, O'zbekistonda ma'muriy qamoq va telefon hamda kompyuter musodarasi qo'llanmoqda. Sud amaliyotini noqonuniy P2P haqidagi maqolamizda batafsil yozganmiz.",
+      "Kripto bilan to'lov qilish mumkinmi? Oddiy do'konda yo'q. 2026-yil mart oyida lex.uz'da NAPPning stablekoin operatsiyalari uchun maxsus huquqiy rejim, ya'ni qum qutisi haqidagi hujjati paydo bo'ldi. Upl.uz yozishicha, raqamli aktivlar bilan to'lov faqat shu rejimda to'g'ridan-to'g'ri ko'rsatilgan hollarda ruxsat etiladi. Bozorda non sotib olish uchun USDT yuborish bunga kirmaydi.",
+      "Mayning qonuniymi? Ha, ruxsatnoma bilan. Qonun mayningni litsenziya va ruxsat asosida yuritiladigan faoliyat turi deb belgilagan, NAPP esa maynerlarni ro'yxatga oladi. Demak, ro'yxatdan o'tmasdan uyda ASIC qo'yib qazib olish qonun doirasidan tashqarida.",
+      "Qonuniy bozor qanchalik katta? 4pillars keltirgan NAPP ma'lumotiga ko'ra, 2025-yilda litsenziyali provayderlarda 663 691 mijoz bo'lgan, ular orqali o'tgan aylanma esa 2 mlrd dollardan oshgan.",
+      "Provayderni qanday tekshirish mumkin? napp.uz saytida provayderlar litsenziyalarining elektron reyestri bor. U yerdan kompaniya nomi va litsenziya raqamini toping va servis sayti yoki ilovasidagi ma'lumot bilan solishtiring. Litsenziya holatiga ham qarang: pactum.uz ma'lumotiga ko'ra, 2026-yil kuzida to'rtta kripto-do'kon (CRYPTO MAGNAT, CRYPTOCORP, C-CASH va T-FIRM) litsenziyasi 6 oyga to'xtatilgan.",
+      "Kursni qayerdan ko'rish mumkin? Bitcoin va USDT narxini so'mda cryptoosh.uz/uz/kurs sahifasida yangilab boramiz. USDT'ni litsenziyali servisdan qanday sotib olishni alohida qo'llanmada qadamma-qadam yozganmiz."
+    ],
+    "take": "Har bir bitimdan oldin servis nomini NAPP reyestrida tekshiring: bu ikki daqiqa oladi va jarima hamda qamoqdan saqlaydi. Tejamoqchi bo'lsangiz, P2P chatga emas, litsenziyali servislarning kursini bir-biri bilan solishtiring: noyabrda biz 1000 USDT uchun 515 ming so'mgacha farq topgandik."
+  },
+  "ru": {
+    "title": "Законна ли криптовалюта в Узбекистане: правила 2026",
+    "summary": "Да, но покупать и продавать крипту можно только через провайдеров с лицензией НАПП. Какие биржи легальны, что с UzNEX, оплатой криптой и майнингом.",
+    "body": [
+      "Криптовалюта в Узбекистане запрещена? Нет, крипта разрешена, но под жёстким контролем. Покупать и продавать её резиденты могут только через местные компании с лицензией Национального агентства перспективных проектов (НАПП). По данным 4pillars, такие компании должны быть зарегистрированы в Узбекистане и держать серверы внутри страны.",
+      "Кто выдаёт лицензии? НАПП. По закону майнинг и работа провайдеров в сфере оборота криптоактивов ведутся на основе лицензий и разрешений, текст закона есть на lex.uz. Агентство лицензирует криптобиржи, криптодепозитарии, криптомагазины и майнинг-пулы, а майнеров регистрирует.",
+      "Какие криптобиржи легальны? По подсчёту юридического блога pactum.uz, на 12 октября 2026 года в реестре НАПП действовали две лицензии криптобиржи: COINPAY (CE #0004 от 10 июля 2024 года) и ASTERIUM (CE #0006 от 2 апреля 2026 года). Ещё в реестре было 6 лицензий криптодепозитариев и 13 лицензий криптомагазинов. Приказом № 49 от 1 июня 2026 года НАПП утвердило список бирж, уполномоченных для спецналогового режима иностранцев, и в нём те же две биржи.",
+      "А что с UzNEX? По данным 4pillars, в мае 2026 года НАПП отозвало биржевую лицензию у корейской Kobea Group, которая стояла за UzNEX. В поиске до сих пор много статей 2021–2023 годов, где UzNEX называют единственной легальной биржей. Прежде чем им верить, сверьтесь с реестром НАПП.",
+      "Можно ли торговать на зарубежной бирже или через P2P с картой? Резиденты работают с криптой только через национальных провайдеров. За куплю-продажу без лицензии, включая P2P-сделки с переводом на карту, в Узбекистане дают административный арест и конфискуют телефоны и компьютеры. Как это происходит на практике, мы разбирали в статье про незаконный P2P.",
+      "Можно ли расплачиваться криптой? В обычном магазине нельзя. В марте 2026 года на lex.uz появился документ НАПП о специальном правовом режиме (песочнице) для операций со стейблкоинами. Как пишет Upl.uz, платить цифровыми активами можно только в случаях, которые этот режим прямо называет. Перевод USDT продавцу на базаре сюда не относится.",
+      "Майнинг разрешён? Да, по разрешению. Закон относит майнинг к видам деятельности, которые ведутся на основе лицензирования и разрешительных процедур, а НАПП регистрирует майнеров. Поставить асик дома и майнить без регистрации значит работать вне закона.",
+      "Насколько большой легальный рынок? По данным НАПП, которые приводит 4pillars, в 2025 году у лицензированных провайдеров было 663 691 клиент, а оборот через них превысил $2 млрд.",
+      "Как проверить провайдера? На napp.uz есть электронный реестр лицензий провайдеров. Найдите там название компании и номер лицензии и сравните с тем, что указано на сайте или в приложении сервиса. Смотрите и на статус: по данным pactum.uz, осенью 2026 года четырём криптомагазинам (CRYPTO MAGNAT, CRYPTOCORP, C-CASH и T-FIRM) приостановили лицензии на 6 месяцев.",
+      "Где смотреть курс? Курс биткоина и USDT в сумах мы обновляем на странице cryptoosh.uz/ru/kurs. Как купить USDT у лицензированного сервиса, по шагам разобрали в отдельном гайде."
+    ],
+    "take": "Перед любой сделкой найдите сервис в реестре НАПП: это две минуты, и они защищают от штрафа и ареста. Если хотите сэкономить, сравнивайте курсы самих лицензированных площадок, а не P2P-чатов: в ноябре мы нашли между ними разницу до 515 тысяч сумов на 1000 USDT."
+  },
+  "en": {
+    "title": "Is crypto legal in Uzbekistan? The 2026 rules",
+    "summary": "Yes, but residents may buy and sell crypto only through NAPP-licensed providers. Which exchanges are legal, what happened to UzNEX, payments and mining.",
+    "body": [
+      "Is crypto banned in Uzbekistan? No. Crypto is allowed but tightly controlled. Residents may buy and sell it only through local companies licensed by the National Agency of Perspective Projects (NAPP). According to 4pillars, those companies must be registered in Uzbekistan and keep their servers inside the country.",
+      "Who issues the licences? NAPP. Under the law, mining and crypto-asset service providers operate on the basis of licences and permits; the text is on lex.uz. The agency licenses crypto exchanges, crypto depositories, crypto stores and mining pools, and it registers miners.",
+      "Which crypto exchanges are legal? The legal blog pactum.uz counted two crypto exchange licences in force in the NAPP register as of 12 October 2026: COINPAY (CE #0004, 10 July 2024) and ASTERIUM (CE #0006, 2 April 2026). The register also listed 6 crypto depository licences and 13 crypto store licences. NAPP Order No. 49 of 1 June 2026 approved the list of exchanges authorised for the special tax regime for foreign citizens, and it names the same two exchanges.",
+      "What about UzNEX? According to 4pillars, NAPP revoked the exchange licence of Kobea Group, the Korean company behind UzNEX, in May 2026. Search results still show plenty of 2021 to 2023 articles calling UzNEX the only legal exchange. Check the NAPP register before you trust them.",
+      "Can I trade on a foreign exchange or through card-based P2P? Residents may deal in crypto only through national providers. Buying and selling without a licence, including P2P deals paid by card transfer, leads to administrative arrest and confiscated phones and computers in Uzbekistan. We covered real cases in our article on illegal P2P trading.",
+      "Can I pay with crypto? Not in a regular shop. In March 2026 a NAPP document setting up a special legal regime, a sandbox for stablecoin operations, appeared on lex.uz. Upl.uz reports that paying with digital assets is allowed only in cases this regime spells out. Sending USDT to a seller at the bazaar is not one of them.",
+      "Is mining legal? Yes, with a permit. The law treats mining as an activity carried out under licensing and permit procedures, and NAPP registers miners. Running an ASIC at home without registering puts you outside the law.",
+      "How big is the legal market? NAPP figures cited by 4pillars show 663,691 clients at licensed providers in 2025, with more than $2 billion in turnover through them.",
+      "How do I check a provider? napp.uz has an electronic register of provider licences. Look up the company name and licence number there and compare them with what the service shows on its website or app. Check the status as well: according to pactum.uz, four crypto stores (CRYPTO MAGNAT, CRYPTOCORP, C-CASH and T-FIRM) had their licences suspended for 6 months in autumn 2026.",
+      "Where can I see the rate? We update bitcoin and USDT prices in som at cryptoosh.uz/en/kurs. Our separate guide walks through buying USDT from a licensed service step by step."
+    ],
+    "take": "Before any deal, look the service up in the NAPP register. It takes two minutes and protects you from fines and arrest. If you want a better rate, compare licensed services with each other rather than P2P chats: in November we found a gap of up to 515,000 som on 1,000 USDT between them."
+  }
+}

@@ -1,1 +1,32 @@
-{}
+{
+  "en": {
+    "reason": "Audit: description 178 chars, truncated in Google; queries 'crypto uzbekistan', 'bitcoin price uzs'",
+    "since": "2026-12-07",
+    "description": "Uzbekistan's crypto community: daily crypto news, bitcoin and USDT prices in som, how-to guides, blockchain people and offline meetups over plov."
+  },
+  "en/community": {
+    "reason": "Audit: title 74 chars, truncated by Google; meaning and price kept",
+    "since": "2026-12-07",
+    "title": "Blockchain experts on Telegram, 12,000 UZS/month"
+  },
+  "ru": {
+    "reason": "Аудит: description 174 символа; /ru — 42 прямые сессии при 26% вовлечённости, описание должно говорить, что на сайте есть",
+    "since": "2026-12-07",
+    "description": "Сообщество криптоэнтузиастов Узбекистана: крипто-новости дня, курс биткоина и USDT в сумах, гайды, люди блокчейна и офлайн-встречи за пловом."
+  },
+  "ru/community": {
+    "reason": "Аудит: title 72 символа, Google обрезает; смысл и цена сохранены",
+    "since": "2026-12-07",
+    "title": "Блокчейн-эксперты в Telegram, 12 000 сум в месяц"
+  },
+  "uz": {
+    "reason": "Audit: description 192 simvol, Google kesadi; sayt mazmunini (yangiliklar, kurs, qo'llanmalar) aks ettirish",
+    "since": "2026-12-07",
+    "description": "O'zbekiston kripto hamjamiyati: kunlik kripto yangiliklar, bitcoin va USDT narxi so'mda, qo'llanmalar, blokcheyn odamlari va osh ustidagi uchrashuvlar."
+  },
+  "uz/community": {
+    "reason": "Audit: title 74 simvol, Google kesadi; ma'no va narx saqlandi",
+    "since": "2026-12-07",
+    "title": "Blokcheyn ekspertlari Telegramda, 12 000 so'm/oy"
+  }
+}
