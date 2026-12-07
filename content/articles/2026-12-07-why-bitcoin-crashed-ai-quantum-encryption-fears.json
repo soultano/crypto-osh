@@ -1,0 +1,162 @@
+{
+  "slug": "2026-12-07-why-bitcoin-crashed-ai-quantum-encryption-fears",
+  "date": "2026-12-07T14:30:00+05:00",
+  "tags": [
+    "qollanma",
+    "bitcoin",
+    "quantum",
+    "security",
+    "ai",
+    "market"
+  ],
+  "sources": [
+    {
+      "name": "The Block (OpenAI and Anthropic statement, Binance and River move coins, 05.12.2026)",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+    },
+    {
+      "name": "Fortune (Musk RSA rumor, Anthropic lattice papers, 01.12.2026)",
+      "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
+    },
+    {
+      "name": "ITV / AP (NSA warning, tech companies statement, 03.12.2026)",
+      "url": "https://www.itv.com/news/2026-12-03/openai-anthropic-and-google-back-us-push-to-tighten-digital-security-standards"
+    },
+    {
+      "name": "Gizmodo (what the AI labs may have found)",
+      "url": "https://gizmodo.com/here-are-the-best-guesses-about-the-undisclosed-encryption-flaws-found-by-anthropic-and-openai-2000849470"
+    },
+    {
+      "name": "Bitcoin.com News (nine Bitcoin developers' statement)",
+      "url": "https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/"
+    },
+    {
+      "name": "crypto.news (BIP-360 co-author sells BTC)",
+      "url": "https://crypto.news/bitcoin-bip-360-developer-sells-btc-ai-quantum-fears/"
+    },
+    {
+      "name": "FinanceFeeds (prices, liquidations, ETF outflows, Fed, 06.12.2026)",
+      "url": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/"
+    },
+    {
+      "name": "The Currency Analytics (BTC $48,100, Fed and CPI week, 07.12.2026)",
+      "url": "https://thecurrencyanalytics.com/bitcoin/bitcoin-48000-fed-cpi-crypto-events-week-312849"
+    },
+    {
+      "name": "Glassnode (Bitcoin's quantum-exposed supply, 05.2026)",
+      "url": "https://research.glassnode.com/measuring-bitcoins-quantum-exposed-supply/"
+    },
+    {
+      "name": "Crypto Briefing (Michael Saylor on a post-quantum upgrade)",
+      "url": "https://cryptobriefing.com/michael-saylor-post-quantum-bitcoin-upgrade/"
+    }
+  ],
+  "uz": {
+    "title": "Bitkoin nega qulab tushdi: sun'iy intellekt shifrlashda zaif joy topdi va bozor buzilishdan qo'rqdi",
+    "summary": "Bir haftada bitkoin 58 900 dollardan 40 833 dollarga tushdi. Anthropic va OpenAI aslida nima topganini, kvant kompyuter va AI bitkoinni buza oladimi va O'zbekistondagi egalar nima qilishi kerakligini tushuntiramiz.",
+    "body": [
+      "Dekabrning birinchi haftasi bitkoin uchun so'nggi yillardagi eng asabiy hafta bo'ldi. 3-dekabr kuni coin taxminan 58 900 dollar turgan edi, 5-dekabr UTC bo'yicha 13:09 da esa Binance'da 40 833 dollarga tushdi. Bunday past narx 2024-yil yanvaridan beri bo'lmagan. Vahimaga AI modellari internetni, demak kriptovalyutalarni ham himoya qiladigan shifrlashda zaif joylar topgani haqidagi xabarlar sabab bo'ldi. 7-dekabr ertalabga kelib narx taxminan 48 100 dollarga qaytdi, lekin savol qoldi: kimdir haqiqatan bitkoinni \"ochib\" yubora oladimi?",
+      "## Xronologiya: buzilish qo'rquvi bozorni qanday tushirdi",
+      "25-noyabr kuni kvant hisoblash bo'yicha taniqli olim Skott Aaronson AI laboratoriyalarida kriptografiya bo'yicha \"bir yoki bir nechta bomba\" borligi haqida mish-mish yozdi. 30-noyabr kuni Ilon Mask qaysidir AI laboratoriyasi onlayn-banking shifri bo'lgan 2048 bitli RSA'ni buzgani haqidagi postga \"Buni bir necha kishidan eshitdim\" deb javob berdi. Bu mish-mish tasdiqlanmadi.",
+      "1-dekabrga o'tar kechasi Anthropic to'rtta ilmiy ish e'lon qildi. Kompaniyaning hali chiqmagan Claude modellari panjarali (lattice) kriptografiyaga, ya'ni yangi postkvant standartlari ML-KEM va ML-DSA matematikasiga hujum qilishning yangi nazariy usulini topgan. 21 nafar kriptografdan iborat guruh bu hujum narxini \"galaktik\" deb atadi: unga ulkan kvant kompyuter kerak, real kalit o'lchamlarida esa usul ma'lum usullardan sekinroq. Bu ishlar RSA'ga tegishli emas edi.",
+      "2-dekabr kuni AQSh Milliy xavfsizlik agentligi (NXA) postkvant shifrlashga o'tishni zudlik bilan tezlashtirishga chaqirdi. Sababi, AI kompaniyalari agentlikka ayrim shifrlash tizimlariga ta'sir qiladigan \"so'nggi kashfiyotlar\" haqida yopiq xabar bergan. NXA, CISA va Milliy kiberdirektor idorasi alohida bayonotda darhol va keng ko'lamli xavf yo'qligini aytdi. NXA ro'yxatida P-384 va P-521 dan boshqa elliptik egri chiziqlardan voz kechish tavsiya qilingan, bunga bitkoin tranzaksiyalarni imzolaydigan secp256k1 ham kiradi.",
+      "3-dekabr kuni sakkiz kompaniya, jumladan Apple, Google, Microsoft, Amazon, OpenAI va Anthropic hukumat chaqirig'ini qo'llab-quvvatladi. CNBC ma'lumotiga ko'ra, shu kuni bitkoin 12 foizga tushib, 50 000 dollardan pastga o'tdi. Bitkoinni kvant hujumlaridan himoya qilish taklifi BIP-360 mualliflaridan biri, Hunter Beast laqabli dasturchi bitkoinlarini sotganini yozdi: \"Men bitkoin hisobiga yashayman va volatillik bilan tavakkal qila olmayman\". Keyinroq u hech qanday ichki ma'lumoti yo'qligini, faqat mish-mishlar borligini aytdi.",
+      "5-dekabr kuni OpenAI va Anthropic qo'shma bayonot berdi: zaif joylar \"matematikaning o'zida va doim bo'lgan\", ular NIST postkvant standartlariga ta'sir qilmaydi va \"odamlar uchun darhol xavf emas\". Shundan keyin bozor tiklana boshladi.",
+      "## Sun'iy intellekt aslida nima topdi",
+      "Bu yerda ikki xil hikoya bor. Birinchisi Anthropic'ning panjarali kriptografiya bo'yicha ishlari: ular e'lon qilingan, kriptograflar tekshirgan va hozir amaliy xavf tug'dirmaydi. Ikkinchisi laboratoriyalar NXA'ga xabar bergan o'sha \"kashfiyotlar\". Ular oshkor qilinmagan, OpenAI va Anthropic esa ular panjarali ishlarga bog'liq emasligini aytmoqda.",
+      "U yerda aynan nima topilgani hozircha faqat taxmin. Gizmodo yozishicha, eng ishonchli taxminlar elliptik egri chiziqlarga klassik hujumga, ya'ni kvant kompyutersiz hujumga ishora qiladi. Mozilla buni \"keng qo'llaniladigan kamida bitta ochiq kalitli tizimning klassik kriptoanalizidagi jiddiy yutuq\" deb ta'riflaydi va xavf bor, lekin tor deb hisoblaydi: katta resursli davlatlar va juda qimmat nishonlar uchun. Paradigm hammuassisi Mett Xuang ham hujumlar klassik va bitta egri chiziq bilan cheklanmasligini aytadi.",
+      "Shubha bildirganlar ham bor. Blockstream tadqiqotchisi Yonas Nik 256 bitli egri chiziq buzilgani haqidagi dalillarni \"juda zaif\" deb hisoblaydi, chunki NXA hamon P-384 ni tavsiya qilmoqda. Ledger texnik direktori Sharl Giyeme mish-mishlardagi hujum narxini hisoblab chiqdi: bitta kalit uchun bulutli videokartalar ijarasiga taxminan 860 milliard dollar yoki maxsus chiplarda 1,5 milliarddan 15 milliard dollargacha. Bunday pul faqat yirik davlatda bo'lishi mumkin, uni bitta hamyonga sarflash esa g'alati.",
+      "Bugungi kunda bitkoin kriptografiyasiga ishlaydigan hujum ommaviy ravishda ko'rsatilmagan.",
+      "## Kvant kompyuter yoki AI bitkoinni buza oladimi",
+      "Har bir bitkoin manzilining faqat egasi biladigan yopiq kaliti va undan olingan ochiq kaliti bor. Bugun ochiq kalitdan yopiq kalitni hisoblab topish imkonsiz. Yetarlicha kuchli kvant kompyuter nazariy jihatdan buni qila oladi, sohada bu kunni Q-day deyishadi. AI'ning yangi topilmalari shu kunni yaqinlashtirishi yoki umuman kvant kompyutersiz yo'l ochishi mumkinligi bilan qo'rqitmoqda.",
+      "Ko'pchilik zamonaviy manzillarda ochiq kalit siz u manzildan biror narsa yubormaguningizcha ko'rinmaydi. U blokcheynga birinchi sarflashda tushadi. Shuning uchun birinchi navbatda kaliti allaqachon ochilib qolgan manzillardagi coinlar xavf ostida: Satoshi davridagi eski P2PK chiqishlari, sarflab yana pul qabul qilingan manzillar va Taproot manzillarining bir qismi.",
+      "Glassnode 2026-yil may oyida ochiq kalitli 6,04 million BTC sanagan, bu chiqarilgan barcha coinlarning 30,2 foizi. Ulardan 1,92 million BTC manzil turining o'zi sababli ochiq, jumladan Satoshi davridagi ilk coinlar, 4,12 million esa egalarning xatti-harakati sababli: manzillarni qayta ishlatish va birjalarda saqlash.",
+      "Yirik o'yinchilar allaqachon harakat qilmoqda. Binance sovuq hamyonlardagi coinlarni partiyalab kaliti hali blokcheynda ko'rinmagan yangi manzillarga o'tkazmoqda va buni ehtiyot chorasi deb atamoqda. Mijozlar hech narsa qilishi shart emas. Amerikaning River servisi ommaviy sovuq manzilidan taxminan 32 231 BTC ni ko'chirmoqda va endi kaliti ochilgan manzillarda coin saqlamaydi. Shu haftada 2009 va 2010-yillarda qazib olingan 9 450 BTC birinchi marta joyidan qo'zg'aldi va yangi formatdagi manzillarga o'tkazildi.",
+      "## Gap faqat kvant qo'rquvidami",
+      "Yo'q. Kriptografiya yangiliklari tetik bo'ldi, lekin bozor bundan oldin ham zaif va kredit yelkasi bilan to'lib ketgan edi. Bitkoin 2025-yil oktabrdagi 126 080 dollarlik rekordidan 60 foizdan ko'proq tushdi, noyabrda esa 55 251 dollargacha pasaygan edi.",
+      "Deyarli bir vaqtda AQSh iqtisodiyotidan yomon xabarlar keldi. Noyabrda u yerda 6 000 ish o'rni qisqardi, bozor esa 9-dekabr kuni Kevin Uorsh boshchiligidagi Federal zaxira tizimi stavkani 0,25 foiz bandga, 4 va 4,25 foiz oralig'iga ko'tarishiga deyarli ishonadi. Pul qimmatlashganda bitkoin kabi tavakkalli aktivlar birinchi bo'lib sotiladi. 10-dekabr kuni noyabr inflyatsiyasi bo'yicha ma'lumot chiqadi.",
+      "Keyin zanjirli reaksiya ishladi. Bir sutkada derivativlar bozorida 3,8 milliarddan 4,3 milliard dollargacha pozitsiya majburan yopildi, deyarli hammasi narx o'sishiga tikilgan edi. 3 va 4-dekabr kunlari Amerikadagi bitkoin-ETF'lardan taxminan 1,25 milliard dollar chiqib ketdi. CoinShares tahlilchisi Jeyms Batterfill kriptografiya uchun qo'rquvni sotuvning muhim sababi deb atadi, lekin yagona sababi emas.",
+      "## Bitkoin dasturchilari nima qilmoqda",
+      "3-dekabr kuni to'qqiz nafar Bitcoin Core dasturchisi, jumladan Piter Vuyle, Mett Korallo va Yonas Nik postkvant imzolar ularning asosiy ustuvor vazifasi bo'lganini e'lon qildi. Aniq takliflarni 2027-yil yanvar oxirigacha va'da qilishdi: yangi imzo sxemasi, uni Bitcoin Script'ga qo'shish va kamida bitta yangi manzil turi. Shu bilan birga ular real hujumlar haqida bilmaydi va yopiq ma'lumotga ega emas.",
+      "Qoralamalar allaqachon bor. BIP-360 ochiq kalit tarmoqda ko'rinadigan vaqtni qisqartiradigan P2MR chiqish turini kiritadi. BIP-361 eski imzolarni bosqichma-bosqich o'chirishni taklif qiladi. Faollashtirish sanasi yo'q: bitkoin faqat tarmoq roziligi bilan yangilanadi, bu odatda uzoq jarayon. Eng qiyin savol yillar davomida hech kim qimirlatmagan coinlar, jumladan Satoshi coinlari bilan nima qilish. Strategy rahbari Maykl Seylor postkvant yangilanishni va yo'qolgan coinlarni muzlatish g'oyasini qo'llab-quvvatladi, shuningdek bitkoinga amaliy kvant hujumini hali hech kim ko'rsatmaganini eslatdi.",
+      "Qolgan dunyo ham tezlashmoqda. OpenAI va Anthropic postkvant shifrlashga o'tishni \"bir necha yil\"dan 2027-yilning birinchi yarmiga ko'chirdi, Cloudflare o'z muddatini 2029-yildan 2027-yilga surdi, AQSh va Buyuk Britaniya esa yirik tashkilotlar uchun 2031-yilni maqsad qilib qo'ydi.",
+      "## O'zbekistondagi bitkoin egalari nima qilishi kerak",
+      "Bu hafta ko'rsatdiki, tubida vahima bilan sotish qimmatga tushadi: 5-dekabr kuni sotganlar ikki kundan keyin narxni deyarli 18 foiz yuqori ko'rdi. Oddiy hamyondagi coinlar uchun hozirgi xavf darajasi hech narsani o'zgartirmaydi.",
+      "Shunga qaramay, oddiy qadamlarni qilgan ma'qul. Har bir yangi tushum uchun yangi manzil oling, ko'pchilik hamyonlar buni o'zi qiladi. Agar katta summani allaqachon coin yuborilgan manzilda uzoq saqlasangiz, uni o'z hamyoningizning yangi manziliga o'tkazing. Seed-frazani faqat qog'oz yoki metallda saqlang, telefonda yoki bulutda emas.",
+      "Eng asosiysi, firibgarlarni kuting. Telegram'da allaqachon \"kvantdan himoyalangan hamyon\", \"shoshilinch migratsiya\" va \"coinlarni himoyalash\" taklif qilinmoqda. Hech bir haqiqiy hamyon, birja yoki dasturchi seed-frazangizni so'ramaydi. O'zbekistonda kriptoni faqat NAPP litsenziyasiga ega provayderlar orqali sotib olish va sotish mumkin."
+    ],
+    "take": "Qulash AI va kvant kompyuterlar oldidagi qo'rquvdan boshlandi, lekin uni kredit yelkalari, ETF'lardan pul chiqishi va AQShda stavka oshishi kutilayotgani kuchaytirdi. Bitkoin haqiqatan buzilmagan, dasturchilar esa birinchi postkvant takliflarni yanvar oxirigacha va'da qilmoqda. Sizga \"coinlarni kvant hamyonga ko'chirish\" haqida yozib, seed-frazani so'rashsa, xabar qanchalik rasmiy ko'rinmasin, bu o'g'irlik."
+  },
+  "ru": {
+    "title": "Почему рухнул биткоин: ИИ нашёл слабые места в шифровании, и рынок испугался взлома",
+    "summary": "За неделю биткоин подешевел с $58 900 до $40 833. Разбираем, что на самом деле нашли Anthropic и OpenAI, могут ли квантовые компьютеры и ИИ взломать биткоин и что делать держателям в Узбекистане.",
+    "body": [
+      "Первая неделя декабря стала для биткоина самой нервной за последние годы. 3 декабря монета стоила около $58 900, а 5 декабря в 13:09 по UTC на Binance опустилась до $40 833, ниже она не была с января 2024 года. Поводом для паники стали новости о том, что ИИ-модели нашли слабые места в шифровании, на котором держится интернет, а заодно и криптовалюты. К утру 7 декабря цена отскочила примерно до $48 100, но вопрос остался: может ли кто-то правда «вскрыть» биткоин?",
+      "## Хронология: как страх взлома обвалил рынок",
+      "25 ноября известный специалист по квантовым вычислениям Скотт Ааронсон написал, что у ИИ-лабораторий, по слухам, лежат «одна или несколько бомб» в криптографии. 30 ноября Илон Маск ответил на пост о том, что какая-то ИИ-лаборатория взломала 2048-битный RSA, шифр онлайн-банкинга: «Я слышал это от нескольких человек». Подтверждений этому слуху так и не появилось.",
+      "В ночь на 1 декабря Anthropic опубликовала четыре научные работы. Её ещё не выпущенные модели Claude нашли новый теоретический способ атаковать решёточную криптографию, то есть математику новых постквантовых стандартов ML-KEM и ML-DSA. Группа из 21 криптографа назвала стоимость такой атаки «галактической»: для неё нужен огромный квантовый компьютер, а на реальных размерах ключей метод медленнее уже известных. RSA эти работы не касались.",
+      "2 декабря Агентство национальной безопасности США (АНБ) призвало срочно ускорить переход на постквантовое шифрование. Причина: ИИ-компании закрыто сообщили ему о «недавних открытиях», которые затрагивают часть систем шифрования. В отдельном заявлении АНБ, CISA и Офис национального кибердиректора уточнили, что немедленной и массовой угрозы нет. В чек-листе АНБ советуют уходить с эллиптических кривых, кроме P-384 и P-521, и под это попадает secp256k1, кривая, которой подписывает транзакции биткоин.",
+      "3 декабря восемь компаний, среди них Apple, Google, Microsoft, Amazon, OpenAI и Anthropic, поддержали призыв властей. В тот же день биткоин, по данным CNBC, упал на 12% и пробил $50 000. Один из авторов BIP-360, предложения по защите биткоина от квантовых атак, разработчик под ником Hunter Beast написал, что продал свои биткоины: «Я живу на биткоин и не могу рисковать волатильностью». Позже он уточнил, что инсайда у него не было, только слухи.",
+      "5 декабря OpenAI и Anthropic выпустили совместное заявление: слабые места «сидят в самой математике и существовали всегда», на постквантовые стандарты NIST они не влияют и «не несут немедленной угрозы людям». После этого рынок начал отыгрывать падение.",
+      "## Что на самом деле нашёл искусственный интеллект",
+      "Тут две разные истории. Первая — решёточные работы Anthropic: они опубликованы, проверены криптографами и практической опасности сейчас не несут. Вторая история про те самые «открытия», о которых лаборатории сообщили АНБ. Их не раскрыли, и OpenAI с Anthropic говорят, что с решёточными работами они не связаны.",
+      "Что именно там найдено, пока только догадки. По версии Gizmodo, большинство специалистов предполагают классическую атаку на эллиптические кривые, то есть без всякого квантового компьютера. Mozilla описывает это как «существенный прорыв в классическом криптоанализе как минимум одной широко используемой системы с открытым ключом» и считает, что угроза есть, но узкая: для государств с большими ресурсами и для очень ценных целей. Сооснователь Paradigm Мэтт Хуанг тоже говорит, что атаки классические и касаются не одной кривой.",
+      "Есть и скептики. Исследователь Blockstream Йонас Ник считает доказательства взлома 256-битной кривой «очень слабыми»: АНБ ведь по-прежнему советует P-384. Технический директор Ledger Шарль Гийеме прикинул цену атаки, о которой ходят слухи: около $860 млрд аренды облачных видеокарт на один ключ или от $1,5 до $15 млрд на специальных чипах. Такие деньги есть разве что у крупного государства, и тратить их на один кошелёк странно.",
+      "Публично продемонстрированной рабочей атаки на криптографию биткоина на сегодня нет.",
+      "## Может ли квантовый компьютер или ИИ взломать биткоин",
+      "У каждого биткоин-адреса есть закрытый ключ, который знает только владелец, и открытый ключ, из которого он получен. Сегодня вычислить закрытый ключ из открытого невозможно. Достаточно мощный квантовый компьютер теоретически сможет это сделать, этот день в отрасли называют Q-day. Новые находки ИИ пугают тем, что могут приблизить такой день или вовсе обойтись без квантового компьютера.",
+      "В большинстве современных адресов открытый ключ не виден, пока вы с этого адреса ничего не отправили. Он попадает в блокчейн при первой трате. Поэтому в зоне риска прежде всего монеты на адресах, ключ которых уже засвечен: старые выходы P2PK времён Сатоши, адреса, с которых тратили и куда снова получали, часть Taproot-адресов.",
+      "Glassnode в мае 2026 года насчитала 6,04 млн BTC с открытыми ключами, это 30,2% всех выпущенных монет. Из них 1,92 млн BTC открыты из-за самого типа адреса, включая ранние монеты эпохи Сатоши, а 4,12 млн из-за поведения владельцев: повторного использования адресов и хранения на биржах.",
+      "Крупные игроки уже реагируют. Binance партиями переводит монеты из холодных кошельков на новые адреса, чьи ключи ещё не появлялись в блокчейне, и называет это мерой предосторожности. Клиентам ничего делать не нужно. Американский сервис River переносит около 32 231 BTC со своего публичного холодного адреса и больше не будет держать монеты там, где засвечен ключ. На этой же неделе впервые сдвинулись 9 450 BTC, намайненных в 2009–2010 годах: их перевели на адреса нового формата.",
+      "## Только ли в квантовом страхе дело",
+      "Нет. Криптографические новости стали спусковым крючком, но рынок и до этого был слабым и перегруженным плечом. Биткоин упал больше чем на 60% от рекорда $126 080 из октября 2025 года, а в ноябре уже опускался до $55 251.",
+      "Почти одновременно пришли плохие новости из экономики США. В ноябре там сократилось 6 000 рабочих мест, и рынок почти уверен, что 9 декабря ФРС под руководством Кевина Уорша поднимет ставку на 0,25 п.п., до 4–4,25%. Когда деньги дорожают, рискованные активы вроде биткоина продают первыми. 10 декабря выйдут данные по инфляции за ноябрь.",
+      "Дальше сработала цепная реакция. За сутки на рынке деривативов принудительно закрыли позиций на $3,8–4,3 млрд, почти все это ставки на рост. Из американских биткоин-ETF за 3 и 4 декабря ушло около $1,25 млрд. Аналитик CoinShares Джеймс Баттерфилл назвал страх за криптографию значимой причиной распродажи, но далеко не единственной.",
+      "## Что делают разработчики биткоина",
+      "3 декабря девять разработчиков Bitcoin Core, среди них Питер Вуйле, Мэтт Корралло и Йонас Ник, заявили, что постквантовые подписи стали их главным приоритетом. Конкретные предложения обещают к концу января 2027 года: новую схему подписи, её встраивание в Bitcoin Script и как минимум один новый тип адреса. При этом о реальных атаках они не знают и закрытой информации не имеют.",
+      "На столе уже есть черновики. BIP-360 вводит тип выхода P2MR, который сокращает время, когда открытый ключ виден в сети. BIP-361 предлагает поэтапно отключать старые подписи. Даты активации нет: биткоин обновляется только с согласия сети, а это обычно долгий процесс. Самый сложный вопрос — что делать с монетами, которые никто не двигает годами, включая монеты Сатоши. Майкл Сэйлор из Strategy поддержал постквантовое обновление и идею заморозить потерянные монеты, а также напомнил, что практической квантовой атаки на биткоин никто не показал.",
+      "Остальной мир тоже ускоряется. OpenAI и Anthropic перенесли свой переход на постквантовое шифрование с «нескольких лет» на первую половину 2027 года, Cloudflare сдвинула свой срок с 2029 на 2027 год, а США и Великобритания ставят цель для крупных организаций к 2031 году.",
+      "## Что делать держателю биткоина в Узбекистане",
+      "Продавать в панике на дне, как показала эта неделя, дорого: те, кто продал 5 декабря, через два дня увидели цену почти на 18% выше. Монетам в обычном кошельке этот уровень угрозы пока ничего не меняет.",
+      "Простые шаги всё же стоит сделать. Для каждого нового поступления берите новый адрес, большинство кошельков делают это сами. Если долго храните крупную сумму на адресе, с которого уже отправляли монеты, переведите её на новый адрес своего же кошелька. Сид-фразу держите только на бумаге или металле, не в телефоне и не в облаке.",
+      "И главное, ждите мошенников. В Telegram уже предлагают «квантово-защищённые кошельки», «срочную миграцию» и «защиту монет». Ни один настоящий кошелёк, биржа или разработчик не попросит вашу сид-фразу. Покупать и продавать крипту в Узбекистане можно только через провайдеров с лицензией НАПП."
+    ],
+    "take": "Обвал случился из-за страха перед ИИ и квантовыми компьютерами, но масштаб ему дали плечи, отток из ETF и ожидание повышения ставки в США. Реального взлома биткоина нет, а разработчики обещают первые постквантовые предложения к концу января. Если вам пишут про «перенос монет в квантовый кошелёк» и просят сид-фразу, это кража, как бы официально ни выглядело сообщение."
+  },
+  "en": {
+    "title": "Why bitcoin crashed: AI found weak spots in encryption and the market feared a hack",
+    "summary": "In one week bitcoin fell from $58,900 to $40,833. What Anthropic and OpenAI actually found, whether quantum computers or AI can break bitcoin, and what holders in Uzbekistan should do.",
+    "body": [
+      "The first week of December was bitcoin's most nervous in years. On December 3 the coin traded around $58,900, and at 13:09 UTC on December 5 it dropped to $40,833 on Binance, its lowest since January 2024. The panic came from news that AI models had found weak spots in the encryption that protects the internet, and crypto along with it. By the morning of December 7 the price had bounced to about $48,100, but one question remains: can anyone actually crack bitcoin?",
+      "## Timeline: how a hacking scare sank the market",
+      "On November 25 quantum computing scientist Scott Aaronson wrote that AI labs were reportedly \"sitting on one or more bombshells\" in cryptography. On November 30 Elon Musk replied to a post claiming an AI lab had cracked 2048-bit RSA, the encryption behind online banking: \"I've heard this from a few people.\" That rumor was never confirmed.",
+      "Overnight into December 1 Anthropic published four research papers. Its unreleased Claude models had found a new theoretical way to attack lattice cryptography, the math behind the new post-quantum standards ML-KEM and ML-DSA. A group of 21 cryptographers called the cost of the attack \"galactic\": it needs a huge quantum computer, and at real key sizes it is slower than known methods. The papers had nothing to do with RSA.",
+      "On December 2 the US National Security Agency urged an immediate speed-up of the move to post-quantum encryption. AI companies had privately told it about \"recent discoveries\" affecting some encryption systems. In a separate statement the NSA, CISA and the Office of the National Cyber Director said there was no immediate, widespread threat. The NSA checklist advises moving off elliptic curves other than P-384 and P-521, and that includes secp256k1, the curve bitcoin uses to sign transactions.",
+      "On December 3 eight companies, including Apple, Google, Microsoft, Amazon, OpenAI and Anthropic, backed the government's call. That day bitcoin fell 12%, according to CNBC, and broke below $50,000. A co-author of BIP-360, a proposal to protect bitcoin from quantum attacks, a developer known as Hunter Beast, said he had sold his bitcoin: \"I live on bitcoin and can't risk the volatility.\" He later added that he had no inside information, only rumors.",
+      "On December 5 OpenAI and Anthropic issued a joint statement: the weaknesses \"are in the underlying mathematics and have always existed\", they do not affect NIST's post-quantum standards and they \"aren't an immediate threat to the public.\" The market started to recover after that.",
+      "## What AI actually found",
+      "There are two separate stories here. The first is Anthropic's lattice papers: they are public, cryptographers have checked them, and they pose no practical danger today. The second is the \"discoveries\" the labs reported to the NSA. Those have not been disclosed, and OpenAI and Anthropic say they are unrelated to the lattice work.",
+      "What was found there is still guesswork. According to Gizmodo, the most credible guesses point to a classical attack on elliptic curves, one that needs no quantum computer at all. Mozilla describes \"a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem\" and sees a real but narrow threat, aimed at well-funded states and high-value targets. Paradigm co-founder Matt Huang also says the attacks are classical and affect more than one curve.",
+      "There are skeptics too. Blockstream researcher Jonas Nick calls the evidence for a broken 256-bit curve \"very thin\", since the NSA still recommends P-384. Ledger CTO Charles Guillemet priced the rumored attack at about $860 billion of rented cloud GPUs per key, or $1.5 billion to $15 billion on custom chips. Only a large state has that kind of money, and spending it on a single wallet would be odd.",
+      "As of today, no working attack on bitcoin's cryptography has been publicly demonstrated.",
+      "## Can a quantum computer or AI break bitcoin?",
+      "Every bitcoin address has a private key that only the owner knows and a public key derived from it. Today nobody can work out the private key from the public one. A powerful enough quantum computer could in theory do it, and the industry calls that day Q-day. The new AI findings are frightening because they might bring that day closer, or find a way around the need for a quantum computer.",
+      "In most modern addresses the public key stays hidden until you send something from that address. It lands on the blockchain with the first spend. So the coins most at risk sit on addresses whose key is already exposed: old Satoshi-era P2PK outputs, addresses that were spent from and then reused, and some Taproot addresses.",
+      "In May 2026 Glassnode counted 6.04 million BTC with exposed public keys, or 30.2% of all coins issued. Of these, 1.92 million BTC are exposed by the address type itself, including the earliest Satoshi-era coins, and 4.12 million by owner behavior such as address reuse and exchange custody.",
+      "Big players are already acting. Binance is moving cold-wallet coins in batches to new addresses whose keys have never appeared on-chain, calling it a precaution, and says users do not need to do anything. US service River is moving about 32,231 BTC from its public cold-storage address and will no longer hold coins where the key has been revealed. This week 9,450 BTC mined in 2009 and 2010 moved for the first time, sent to addresses of a newer format.",
+      "## Was it only the quantum scare?",
+      "No. The cryptography news was the trigger, but the market was already weak and loaded with leverage. Bitcoin is more than 60% below its record of $126,080 from October 2025, and in November it had already dipped to $55,251.",
+      "Bad US economic news landed at almost the same time. The US lost 6,000 jobs in November, and markets are almost certain that on December 9 the Federal Reserve under Kevin Warsh will raise rates by a quarter point, to a range of 4% to 4.25%. When money gets more expensive, risky assets like bitcoin are sold first. November inflation data comes out on December 10.",
+      "Then the chain reaction kicked in. In 24 hours between $3.8 billion and $4.3 billion of derivatives positions were force-closed, almost all of them bets on rising prices. US spot bitcoin ETFs lost about $1.25 billion on December 3 and 4. CoinShares analyst James Butterfill called fears over cryptography a significant driver of the selling, though far from the only one.",
+      "## What bitcoin developers are doing",
+      "On December 3 nine Bitcoin Core developers, including Pieter Wuille, Matt Corallo and Jonas Nick, said post-quantum signatures are now their top priority. They promise concrete proposals by the end of January 2027: a new signature scheme, its integration into Bitcoin Script and at least one new output type. They also said they know of no concrete attacks and hold no private information.",
+      "Drafts already exist. BIP-360 introduces the P2MR output type, which shortens the time a public key is visible on the network. BIP-361 proposes retiring old signatures in phases. There is no activation date: bitcoin only changes with the network's consent, and that usually takes a long time. The hardest question is what to do with coins nobody has touched for years, Satoshi's included. Strategy's Michael Saylor backed a post-quantum upgrade and the idea of freezing lost coins, and noted that nobody has shown a practical quantum attack on bitcoin.",
+      "The rest of the world is speeding up as well. OpenAI and Anthropic moved their own post-quantum migration from \"several years out\" to the first half of 2027, Cloudflare pulled its deadline from 2029 to 2027, and the US and UK have set 2031 as the target for large organisations.",
+      "## What bitcoin holders in Uzbekistan should do",
+      "This week showed how costly panic selling at the bottom can be: anyone who sold on December 5 saw the price almost 18% higher two days later. For coins in an ordinary wallet, today's level of threat changes nothing yet.",
+      "A few simple steps are still worth taking. Use a fresh address for every incoming payment, which most wallets do by default. If you keep a large amount on an address you have already sent coins from, move it to a new address in your own wallet. Keep your seed phrase on paper or metal only, never on your phone or in the cloud.",
+      "Above all, expect scammers. Telegram is already full of \"quantum-safe wallets\", \"urgent migrations\" and \"coin protection\" offers. No real wallet, exchange or developer will ever ask for your seed phrase. In Uzbekistan you may buy and sell crypto only through NAPP-licensed providers."
+    ],
+    "take": "The crash started with fear of AI and quantum computers, but leverage, ETF outflows and an expected US rate hike made it much bigger. Bitcoin has not actually been hacked, and developers promise the first post-quantum proposals by the end of January. If someone writes to you about \"moving coins to a quantum wallet\" and asks for your seed phrase, it is theft, however official the message looks."
+  }
+}
