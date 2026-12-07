@@ -81,9 +81,16 @@ export default async function Article({ params }: { params: Params }) {
           </p>
           <h1 className="article-title">{t.title}</h1>
           <p className="lead">{t.summary}</p>
-          {t.body.map((p, i) => (
-            <p key={i}>{p}</p>
-          ))}
+          {t.body.map((p, i) =>
+            // A paragraph starting with "## " is a subheading, for long explainers.
+            p.startsWith("## ") ? (
+              <h2 key={i} className="article-h2">
+                {p.slice(3)}
+              </h2>
+            ) : (
+              <p key={i}>{p}</p>
+            ),
+          )}
           <aside className="take">
             <Art name="choynak" className="take-art" />
             <h2>{n.take}</h2>

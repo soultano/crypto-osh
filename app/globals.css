@@ -1610,6 +1610,11 @@ p {
   font-size: 1.05rem;
 }
 
+.article-h2 {
+  font-size: clamp(1.3rem, 2.6vw, 1.6rem);
+  margin: 1.6em 0 0.6em;
+}
+
 .take {
   margin: 28px 0;
   padding: 22px 24px;
