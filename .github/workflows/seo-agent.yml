@@ -6,15 +6,18 @@
 #
 # Secrets (repo → Settings → Secrets and variables → Actions):
 #   ANTHROPIC_API_KEY   required (already set for the news)
-#   GOOGLE_SA_JSON      optional but important: service account key with
-#                       read access to Search Console and GA4
-#                       (scripts/seo/README.md)
+# Google (Search Console + GA4) needs no secret: the job signs in through
+# Workload Identity Federation in Google Cloud project crypto-osh-seo
+# (pool "github", provider "github", allowed only for this repository) as
+# seo-agent@crypto-osh-seo.iam.gserviceaccount.com, which has read access
+# to Search Console https://www.cryptoosh.uz/ and GA4 property 561607695.
 # Variables (same page, "Variables" tab), all optional:
 #   GSC_SITE            e.g. sc-domain:cryptoosh.uz
 #   GA4_PROPERTY        default 561607695
 #   SEO_EFFORT          low | medium | high (default high)
 #   SEO_NEW_ARTICLES    0–2 new guides a day (default 1)
-#   SEO_AUTOMERGE       "true" commits straight to main instead of a PR
+#   SEO_AUTOMERGE       default: commit straight to main (the owner asked for
+#                       that); "false" opens a pull request instead
 #
 # For the PR step, once: Settings → Actions → General → Workflow
 # permissions → tick "Allow GitHub Actions to create and approve pull
@@ -24,6 +27,12 @@ name: SEO agent
 on:
   schedule:
     - cron: "23 3 * * *" # 08:23 Tashkent
+  # Also right after the agent's own code changes, to check them at once.
+  push:
+    branches: [main]
+    paths:
+      - scripts/seo/**
+      - .github/workflows/seo-agent.yml
   workflow_dispatch:
     inputs:
       new_articles:
@@ -34,6 +43,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  id-token: write
 
 concurrency:
   group: seo-agent
@@ -51,9 +61,21 @@ jobs:
           cache: npm
       - run: npm ci --no-audit --no-fund
 
+      - name: Sign in to Google (no key, Workload Identity Federation)
+        id: google
+        continue-on-error: true
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/239460673128/locations/global/workloadIdentityPools/github/providers/github
+          service_account: seo-agent@crypto-osh-seo.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/webmasters.readonly,https://www.googleapis.com/auth/analytics.readonly
+          create_credentials_file: false
+
       - name: Run the SEO agent
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GOOGLE_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
           GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
           GSC_SITE: ${{ vars.GSC_SITE }}
           GA4_PROPERTY: ${{ vars.GA4_PROPERTY }}
@@ -77,7 +99,7 @@ jobs:
           day=$(TZ=Asia/Tashkent date +%F)
           git config user.name "Crypto Osh SEO"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ "$AUTOMERGE" = "true" ]; then
+          if [ "$AUTOMERGE" != "false" ]; then
             git commit -m "SEO for $day"
             git pull --rebase origin main
             git push

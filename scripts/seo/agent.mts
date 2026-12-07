@@ -398,6 +398,10 @@ async function main() {
     audit.issues.length ? `<details><summary>Технический аудит: ${audit.issues.length} замечаний</summary>\n\n${audit.issues.slice(0, 60).map((i) => `- ${i}`).join("\n")}\n</details>\n` : "",
   ].join("\n");
   fs.writeFileSync(reportPath, report);
+  // Kept in the repo too: with automerge there is no PR to read it in.
+  const reportsDir = path.join(root, "content", "seo", "reports");
+  fs.mkdirSync(reportsDir, { recursive: true });
+  fs.writeFileSync(path.join(reportsDir, `${day}.md`), report);
   console.log(report);
 }
 
