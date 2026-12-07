@@ -179,7 +179,7 @@ async function think(data: string, tone: string): Promise<Out> {
 
 Every day you get the site's search and visitor data. Your job is to bring more people from Google and Yandex, with changes a person reviews in a pull request:
 1. Read the data. Find (a) pages shown in search but rarely clicked (low CTR for their position), (b) queries where we rank 5–20 and a better title or a better page could win, (c) queries people type (autocomplete) where we have no page, (d) landing pages where visitors leave at once (low engagement) and what they probably wanted, (e) technical problems from the audit.
-2. For the 2–4 most promising queries, search the web (web_search) and look at what ranks on top in Uzbekistan: what those pages have in common (format, length, what they answer in the first lines, freshness, tables, FAQ). Use that pattern for your titles and your guide.
+2. For the 2–4 most promising queries, search the web (web_search; add 'Uzbekistan' / 'O'zbekiston' / 'Узбекистан' to the query when it helps) and look at what ranks on top for searchers in Uzbekistan: what those pages have in common (format, length, what they answer in the first lines, freshness, tables, FAQ). Use that pattern for your titles and your guide.
 3. Decide changes. Be conservative and evidence-based: change a title only when the data points to it; never change a page that is doing well; never invent numbers, prices, licences or laws. Facts in a guide must come from sources you found today, official ones first (NAPP / napp.uz, CBU / cbu.uz, lex.uz). Prices change daily: link to /kurs instead of quoting a price.
 4. Check history: if an earlier override of yours did not improve clicks or CTR after 14+ days, take it back (remove_overrides) or try a different angle.
 5. Write the report for the owner in Russian, plain and short, with numbers.
@@ -204,7 +204,8 @@ Uzbek is Latin script. Titles are honest, without clickbait. Do not mention that
           type: "web_search_20260318",
           name: "web_search",
           max_uses: 10,
-          user_location: { type: "approximate", country: "UZ", city: "Tashkent", timezone: "Asia/Tashkent" },
+          // No user_location: the API does not accept country UZ. The prompt
+          // asks for results as seen from Uzbekistan instead.
         },
       ],
       system,
