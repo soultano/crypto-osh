@@ -2,14 +2,19 @@
 // with a Google Cloud service account (no npm dependency: the JWT is
 // signed with node:crypto).
 //
-// One-time setup (about 10 minutes, see scripts/seo/README.md):
-//   GOOGLE_SA_JSON  repo secret: the service account's JSON key
+// In GitHub Actions there is no key at all: the workflow signs in to Google
+// with Workload Identity Federation (GitHub's own OIDC token, allowed only
+// for soultano/crypto-osh) as seo-agent@crypto-osh-seo.iam.gserviceaccount.com
+// and passes a short-lived GOOGLE_ACCESS_TOKEN. That account reads Search
+// Console (https://www.cryptoosh.uz/) and GA4 (property 561607695).
+// For a local run, a key file still works:
+//   GOOGLE_SA_JSON  the service account's JSON key
 //   GSC_SITE        optional variable, e.g. sc-domain:cryptoosh.uz;
 //                   by default every property of cryptoosh.uz the service
 //                   account can read is used
 //   GA4_PROPERTY    optional variable, default 561607695
-// Without GOOGLE_SA_JSON both functions return null and the agent works
-// from the site audit and search suggestions only.
+// Without either both functions return null and the agent works from the
+// site audit and search suggestions only.
 
 import crypto from "node:crypto";
 
@@ -29,7 +34,15 @@ function account(): ServiceAccount | null {
 
 const b64url = (b: Buffer | string) => Buffer.from(b).toString("base64url");
 
-async function token(sa: ServiceAccount, scope: string): Promise<string> {
+type Auth = ServiceAccount | { accessToken: string };
+
+function auth(): Auth | null {
+  const t = process.env.GOOGLE_ACCESS_TOKEN;
+  return t ? { accessToken: t } : account();
+}
+
+async function token(sa: Auth, scope: string): Promise<string> {
+  if ("accessToken" in sa) return sa.accessToken;
   const now = Math.floor(Date.now() / 1000);
   const head = b64url(JSON.stringify({ alg: "RS256", typ: "JWT" }));
   const claims = b64url(JSON.stringify({ iss: sa.client_email, scope, aud: "https://oauth2.googleapis.com/token", iat: now, exp: now + 3600 }));
@@ -61,7 +74,7 @@ export type GscData = { sites: string[]; from: string; to: string; rows: GscRow[
 // Last 28 days (Search Console data lags 2–3 days) and the 28 days before,
 // by query and page, so the agent can see what is rising.
 export async function searchConsole(): Promise<GscData | null> {
-  const sa = account();
+  const sa = auth();
   if (!sa) return null;
   const tok = await token(sa, "https://www.googleapis.com/auth/webmasters.readonly");
   const listed = await api<{ siteEntry?: { siteUrl: string; permissionLevel: string }[] }>("https://www.googleapis.com/webmasters/v3/sites", tok);
@@ -98,7 +111,7 @@ export type Ga4Data = { property: string; landings: LandingRow[]; pages: PageRow
 // Where visitors land, from which channel, and whether they stay; and which
 // pages they read overall (last 28 days).
 export async function analytics(): Promise<Ga4Data | null> {
-  const sa = account();
+  const sa = auth();
   if (!sa) return null;
   const property = process.env.GA4_PROPERTY || "561607695";
   const tok = await token(sa, "https://www.googleapis.com/auth/analytics.readonly");

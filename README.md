@@ -75,7 +75,7 @@ npm run build && npm start
 
 ## SEO-агент каждый день
 
-Каждое утро `.github/workflows/seo-agent.yml` смотрит Search Console, Google Analytics, сам сайт и подсказки Google/Яндекса, с помощью Claude находит, что улучшить (смотрит и на тех, кто в топе по нашим запросам), и открывает pull request: новые title/description (`content/seo/overrides.json`) и новый гайд на трёх языках. После мержа Яндекс и Bing получают пинг IndexNow. Подробно и настройка доступа к Google: `scripts/seo/README.md`.
+Каждое утро `.github/workflows/seo-agent.yml` смотрит Search Console, Google Analytics, сам сайт и подсказки Google/Яндекса, с помощью Claude находит, что улучшить (смотрит и на тех, кто в топе по нашим запросам), и сам публикует правки в `main`: новые title/description (`content/seo/overrides.json`) и новый гайд на трёх языках, отчёт за день в `content/seo/reports/`. Яндекс и Bing сразу получают пинг IndexNow. Подробно и настройка доступа к Google: `scripts/seo/README.md`.
 
 ## Курс крипты в сумах
 
