@@ -1,0 +1,54 @@
+{
+  "slug": "2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds",
+  "date": "2026-12-07T06:08:41+05:00",
+  "tags": [
+    "ethereum",
+    "security",
+    "cryptography",
+    "tornado-cash"
+  ],
+  "sources": [
+    {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
+    }
+  ],
+  "uz": {
+    "title": "Ethereum Foundation Tornado Cash foydalanuvchilariga mablag'ni chiqarib olishni maslahat berdi",
+    "summary": "Ethereum Foundation Tornado Cash va boshqa maxfiylik vositalari ishlatadigan BN254 egri chizig'ini xavfsiz emas deb atadi. Oddiy ETH egalariga hech narsa qilish shart emasligini aytdi.",
+    "body": [
+      "Ethereum Foundation Tornado Cash ortidagi kriptografiyaga endi ishonib bo'lmasligini e'lon qildi. Gap BN254 deb ataladigan egri chiziq haqida. Fondning aytishicha, u kvant kompyuterisiz oddiy hujumlarga ham bardosh bermaydi. Bu egri chiziqni Tornado Cash va boshqa bir qancha maxfiylik vositalari ishlatadi.",
+      "Fond Tornado Cash foydalanuvchilariga keyingi bir necha hafta ichida mablag'larini shoshilmasdan, xotirjam chiqarib olishni maslahat berdi. Hamyonida oddiy ETH saqlaydiganlar uchun hech qanday harakat kerak emas.",
+      "Vitalik Buterin alohida yozdi: Ethereum validatorlari tayanadigan kriptografiya endi \"bemalol xavfsiz\" emas. Uning so'zlariga ko'ra, mutaxassislar orasidagi yopiq suhbatlar kripto imzolarning asosi bo'lgan elliptik egri chiziqlar \"jiddiy zaiflashgan\"iga ishora qiladi. Ayrim kriptograflar esa fond ogohlantirishi ortidagi taxminlarga shubha bildirdi."
+    ],
+    "take": "Agar ETH oddiy hamyonda yoki NAPP litsenziyali provayderda tursa, sizga hech narsa qilish shart emas. Bunday shov-shuvli kunlarda firibgarlar \"ETH xavf ostida, darhol yangi manzilga o'tkazing\" degan xabar va soxta saytlar tarqatadi. Seed-iborani hech kimga bermang va faqat rasmiy manbalarni tekshiring."
+  },
+  "ru": {
+    "title": "Ethereum Foundation советует пользователям Tornado Cash вывести средства",
+    "summary": "Ethereum Foundation назвал небезопасной кривую BN254, на которой работают Tornado Cash и другие инструменты приватности. Обычным держателям ETH делать ничего не нужно.",
+    "body": [
+      "Ethereum Foundation заявил, что криптографии, на которой построен Tornado Cash, больше нельзя доверять. Речь о кривой BN254. По словам фонда, она уязвима даже для атак без квантового компьютера. Эту кривую используют Tornado Cash и ещё несколько сервисов для приватных переводов.",
+      "Фонд попросил пользователей Tornado Cash спокойно, без паники вывести деньги в ближайшие недели. Тем, кто просто держит ETH в кошельке, ничего делать не нужно.",
+      "Виталик Бутерин отдельно написал, что криптография, на которой держатся валидаторы Ethereum, уже «не настолько надёжна, чтобы спать спокойно». По его словам, разговоры в узком кругу специалистов указывают, что эллиптические кривые, основа большинства подписей в крипте, «серьёзно ослаблены». Часть криптографов при этом усомнилась в предпосылках, на которых фонд построил своё предупреждение."
+    ],
+    "take": "Если ваш ETH лежит в обычном кошельке или у провайдера с лицензией НАПП, делать ничего не нужно. На таких новостях мошенники рассылают сообщения вроде «ваш ETH под угрозой, срочно переведите на новый адрес» и поднимают фейковые сайты. Сид-фразу никому не отправляйте, а любые «срочные миграции» проверяйте только по официальным каналам."
+  },
+  "en": {
+    "title": "Ethereum Foundation tells Tornado Cash users to withdraw their funds",
+    "summary": "The Ethereum Foundation says the BN254 curve used by Tornado Cash and other privacy tools is insecure. Regular ETH holders don't need to do anything.",
+    "body": [
+      "The Ethereum Foundation says the cryptography behind Tornado Cash can no longer be trusted. The problem is a curve called BN254. According to the foundation, it is weak even against attackers without a quantum computer. Tornado Cash and several other privacy tools rely on it.",
+      "The foundation asked Tornado Cash users to calmly withdraw their funds over the coming weeks. People who simply hold ETH in a wallet don't need to take any action.",
+      "Vitalik Buterin wrote separately that the cryptography behind Ethereum's validators is \"no longer comfortably safe\". He said \"whisper networks\" among specialists suggest elliptic curves, the math behind most crypto signatures, have been \"significantly weakened\". Some cryptographers have questioned the assumptions behind the foundation's warning."
+    ],
+    "take": "If your ETH sits in an ordinary wallet or with a NAPP-licensed provider, you don't need to do anything. Days like this bring scam messages saying \"your ETH is at risk, move it to a new address now\" and fake sites to match. Never share your seed phrase, and check any \"urgent migration\" only through official channels."
+  }
+}
