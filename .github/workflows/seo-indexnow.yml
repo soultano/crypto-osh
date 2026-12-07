@@ -1,0 +1,28 @@
+# When an SEO pull request is merged (or anyone edits the overrides or an
+# article on main), ask Yandex and Bing to recrawl the changed pages.
+# Commits pushed by other workflows don't trigger this; the daily news job
+# pings IndexNow itself.
+name: SEO recrawl ping
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - content/seo/overrides.json
+      - content/articles/**
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: IndexNow
+        env:
+          BASE: ${{ github.event.before }}
+        run: node scripts/seo/indexnow.mts
