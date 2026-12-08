@@ -186,7 +186,9 @@ async function geminiModel<T>(model: string, key: string, ask: Ask): Promise<T> 
   ].filter((v, i, a) => a.findIndex((w) => w.search === v.search && w.schema === v.schema) === i);
 
   let last: unknown;
+  let searchRefused = false;
   for (const v of variants) {
+    if (v.search && searchRefused) continue;
     const body = {
       ...base,
       ...(v.schema
@@ -213,6 +215,13 @@ async function geminiModel<T>(model: string, key: string, ask: Ask): Promise<T> 
       return parseJson<T>(out.text);
     } catch (e) {
       last = e;
+      // Google Search grounding has its own, smaller free quota: a 429
+      // with search on is retried without it before giving up on the model.
+      if (v.search && (e as HttpError).status === 429) {
+        console.log(`[${ask.label}] Gemini ${model}: no free search quota (${short(e)}); answering without Google Search.`);
+        searchRefused = true;
+        continue;
+      }
       if ((e as HttpError).status === 400 && !/API_KEY_INVALID|API key not valid/.test(String(e))) {
         console.log(`[${ask.label}] Gemini ${model} refused this request shape (${short(e)}); simplifying.`);
         continue;
