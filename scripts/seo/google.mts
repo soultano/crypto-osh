@@ -6,7 +6,8 @@
 // with Workload Identity Federation (GitHub's own OIDC token, allowed only
 // for soultano/crypto-osh) as seo-agent@crypto-osh-seo.iam.gserviceaccount.com
 // and passes a short-lived GOOGLE_ACCESS_TOKEN. That account reads Search
-// Console (https://www.cryptoosh.uz/) and GA4 (property 561607695).
+// Console (https://www.cryptoosh.uz/ and https://cryptoosh.uz/, merged) and
+// GA4 (property 561607695).
 // For a local run, a key file still works:
 //   GOOGLE_SA_JSON  the service account's JSON key
 //   GSC_SITE        optional variable, e.g. sc-domain:cryptoosh.uz;
@@ -66,10 +67,28 @@ async function api<T>(url: string, tok: string, body?: unknown): Promise<T> {
   return (await res.json()) as T;
 }
 
+// The site's canonical origin (www since 7 Dec 2026): pages Google still
+// reports under the bare domain are rewritten to it, so the agent sees one
+// URL per page, the one the sitemap and the site audit use.
+const siteOrigin = new URL(process.env.SITE_URL || "https://www.cryptoosh.uz").origin;
+function canonicalPage(url: string): string {
+  try {
+    const u = new URL(url);
+    if (u.hostname.replace(/^www\./, "") !== new URL(siteOrigin).hostname.replace(/^www\./, "")) return url;
+    return siteOrigin + u.pathname + u.search;
+  } catch {
+    return url;
+  }
+}
+
 const day = (offset: number) => new Date(Date.now() - offset * 864e5).toISOString().slice(0, 10);
 
 export type GscRow = { query: string; page: string; clicks: number; impressions: number; ctr: number; position: number };
-export type GscData = { sites: string[]; from: string; to: string; rows: GscRow[]; previous: GscRow[] };
+// rows/previous: by query and page. pages/previousPages: by page only
+// (query ""). Google hides rare queries from the first kind, which on a
+// young site is most of them, so totals and per-page numbers come from the
+// second.
+export type GscData = { sites: string[]; from: string; to: string; rows: GscRow[]; previous: GscRow[]; pages: GscRow[]; previousPages: GscRow[] };
 
 // Last 28 days (Search Console data lags 2–3 days) and the 28 days before,
 // by query and page, so the agent can see what is rising.
@@ -87,21 +106,44 @@ export async function searchConsole(): Promise<GscData | null> {
     return null;
   }
   // A domain property already covers the URL-prefix ones; don't count twice.
+  // Without one, every URL-prefix property is read: until 7 Dec 2026 the
+  // site's canonical host was https://cryptoosh.uz/, so Google's history sits
+  // in that property, and new data goes to https://www.cryptoosh.uz/.
   const use = sites.some((s) => s.startsWith("sc-domain:")) ? sites.filter((s) => s.startsWith("sc-domain:")) : sites;
-  const query = async (startDate: string, endDate: string) => {
-    const out: GscRow[] = [];
+  console.log(`Search Console properties: ${use.join(", ")}`);
+  const query = async (startDate: string, endDate: string, dimensions: ("query" | "page")[] = ["query", "page"]) => {
+    const merged = new Map<string, GscRow & { weighted: number }>();
     for (const site of use) {
       const r = await api<{ rows?: { keys: string[]; clicks: number; impressions: number; ctr: number; position: number }[] }>(
         `https://searchconsole.googleapis.com/webmasters/v3/sites/${encodeURIComponent(site)}/searchAnalytics/query`,
         tok,
-        { startDate, endDate, dimensions: ["query", "page"], rowLimit: 2000, dataState: "all" },
+        { startDate, endDate, dimensions, rowLimit: 5000, dataState: "all" },
       );
-      for (const x of r.rows ?? []) out.push({ query: x.keys[0], page: x.keys[1], clicks: x.clicks, impressions: x.impressions, ctr: x.ctr, position: x.position });
+      for (const x of r.rows ?? []) {
+        const q = dimensions.length === 2 ? x.keys[0] : "";
+        // One page under both hosts is one page: count it under the current one.
+        const page = canonicalPage(x.keys[dimensions.length - 1]);
+        const key = `${q}\n${page}`;
+        const m = merged.get(key) ?? { query: q, page, clicks: 0, impressions: 0, ctr: 0, position: 0, weighted: 0 };
+        m.clicks += x.clicks;
+        m.impressions += x.impressions;
+        m.weighted += x.position * x.impressions;
+        merged.set(key, m);
+      }
     }
-    return out;
+    return [...merged.values()].map(({ weighted, ...m }) => ({
+      ...m,
+      ctr: m.impressions ? m.clicks / m.impressions : 0,
+      position: m.impressions ? weighted / m.impressions : 0,
+    }));
   };
-  const [rows, previous] = [await query(day(30), day(1)), await query(day(58), day(31))];
-  return { sites: use, from: day(30), to: day(1), rows, previous };
+  const [rows, previous, pages, previousPages] = [
+    await query(day(30), day(1)),
+    await query(day(58), day(31)),
+    await query(day(30), day(1), ["page"]),
+    await query(day(58), day(31), ["page"]),
+  ];
+  return { sites: use, from: day(30), to: day(1), rows, previous, pages, previousPages };
 }
 
 export type LandingRow = { landing: string; channel: string; sessions: number; engagementRate: number; avgSeconds: number; views: number };

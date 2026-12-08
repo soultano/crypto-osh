@@ -253,11 +253,22 @@ async function main() {
     auditSite(site).catch((e) => (console.log("Audit:", String(e)), { pages: [], issues: [`audit failed: ${e}`] })),
     suggestions(readJson(path.join(root, "scripts", "seo", "seeds.json"), {})).catch(() => ({})),
   ]);
-  console.log(`GSC rows: ${gsc?.rows.length ?? "n/a"}, GA4 landings: ${ga4?.landings.length ?? "n/a"}, pages audited: ${audit.pages.length}, issues: ${audit.issues.length}`);
+  console.log(`GSC rows: ${gsc?.rows.length ?? "n/a"} by query, ${gsc?.pages.length ?? "n/a"} by page, GA4 landings: ${ga4?.landings.length ?? "n/a"}, pages audited: ${audit.pages.length}, issues: ${audit.issues.length}`);
 
-  const pagesNow = gsc ? byPage(gsc.rows) : new Map();
-  const pagesBefore = gsc ? byPage(gsc.previous) : new Map();
-  const totals = gsc ? { clicks: gsc.rows.reduce((s, r) => s + r.clicks, 0), impressions: gsc.rows.reduce((s, r) => s + r.impressions, 0) } : undefined;
+  // Per-page numbers and totals from the page-only report (it keeps the
+  // impressions of hidden rare queries); the visible queries are added on.
+  const pageReport = (pages: GscRow[], rows: GscRow[]) => {
+    const m = byPage(pages.length ? pages : rows);
+    if (pages.length) {
+      for (const e of m.values()) e.queries = [];
+      for (const r of rows) m.get(keyOf(r.page))?.queries.push(r.query);
+    }
+    return m;
+  };
+  const pagesNow = gsc ? pageReport(gsc.pages, gsc.rows) : new Map();
+  const pagesBefore = gsc ? pageReport(gsc.previousPages, gsc.previous) : new Map();
+  const totalRows = gsc ? (gsc.pages.length ? gsc.pages : gsc.rows) : [];
+  const totals = gsc ? { clicks: totalRows.reduce((s, r) => s + r.clicks, 0), impressions: totalRows.reduce((s, r) => s + r.impressions, 0) } : undefined;
 
   const queriesNow = new Map<string, { clicks: number; impressions: number; position: number; pages: string[] }>();
   for (const r of gsc?.rows ?? []) {

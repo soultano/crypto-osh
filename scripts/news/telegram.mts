@@ -10,14 +10,16 @@
 // so GA4 shows channel visits under Traffic acquisition.
 //
 // Posts are plain text with no link preview (the site card is turned off so
-// the channel feed doesn't fill up with it); the link to the article stays.
-// The summary and take are cut to about 80% of their length.
+// the channel feed doesn't fill up with it). The article link is both a line
+// in the text and a big button under the post: a button gets far more taps
+// than a text link. The summary and take are cut to about 60% of their
+// length, so the post is a teaser and the full story is on the site.
 //
 // Env: TELEGRAM_BOT_TOKEN, TELEGRAM_NEWS_CHAT_ID (e.g. @soulweb or -100…),
 // TELEGRAM_NEWS_LANG (uz | ru | en, default uz), SITE_URL (default
 // https://www.cryptoosh.uz), NEWS_SLUGS (comma-separated slugs, or "latest" for
 // the newest article: posts those right away, for a test run),
-// TELEGRAM_TEXT_SHARE (0–1, how much of the text to keep, default 0.8).
+// TELEGRAM_TEXT_SHARE (0–1, how much of the text to keep, default 0.6).
 // Without the token or chat id the step does nothing.
 
 import fs from "node:fs";
@@ -31,9 +33,9 @@ const lang = (["uz", "ru", "en"] as const).find((l) => l === process.env.TELEGRA
 const campaign = (chat || "channel").replace(/^@/, "").replace(/[^\w-]/g, "") || "channel";
 
 const LABELS = {
-  uz: { take: "🇺🇿", more: "Batafsil saytda" },
-  ru: { take: "🇺🇿", more: "Подробнее на сайте" },
-  en: { take: "🇺🇿", more: "Read more on the site" },
+  uz: { take: "🇺🇿", more: "Batafsil saytda", button: "📖 To'liq o'qish — cryptoosh.uz" },
+  ru: { take: "🇺🇿", more: "Подробнее на сайте", button: "📖 Читать полностью — cryptoosh.uz" },
+  en: { take: "🇺🇿", more: "Read more on the site", button: "📖 Read the full story — cryptoosh.uz" },
 };
 
 function utm(url: string, slug: string): string {
@@ -66,13 +68,13 @@ function sentences(s: string): string[] {
   return s.trim().split(/(?<=[.!?…]["»”)]*)\s+/);
 }
 
-// Shortens the post body to about SHARE of its full length (default 0.8),
+// Shortens the post body to about SHARE of its full length (default 0.6),
 // cutting whole sentences from the end of the take first, then from the
 // summary, so the result lands as near the target as sentence breaks allow.
 // The first sentence of each always stays; the full text is on the site
 // behind the link.
 const shareEnv = Number(process.env.TELEGRAM_TEXT_SHARE);
-const share = shareEnv > 0 && shareEnv <= 1 ? shareEnv : 0.8;
+const share = shareEnv > 0 && shareEnv <= 1 ? shareEnv : 0.6;
 
 function shorten(summary: string, take: string): { summary: string; take: string } {
   const s = sentences(summary);
@@ -139,7 +141,13 @@ async function post(slug: string, wait: boolean) {
   const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({ chat_id: chat, text, parse_mode: "HTML", link_preview_options: { is_disabled: true } }),
+    body: JSON.stringify({
+      chat_id: chat,
+      text,
+      parse_mode: "HTML",
+      link_preview_options: { is_disabled: true },
+      reply_markup: { inline_keyboard: [[{ text: LABELS[lang].button, url: link }]] },
+    }),
   });
   const reply = (await res.json()) as { ok: boolean; description?: string };
   if (!reply.ok) throw new Error(`Telegram: ${reply.description}`);
