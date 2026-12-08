@@ -57,5 +57,17 @@
         "position": 4.2
       }
     }
+  },
+  {
+    "date": "2026-12-08",
+    "changes": [
+      "override en/videos: Meetup Videos and Podcasts",
+      "override uz/kurs: Bitcoin va USDT narxi so'mda bugun"
+    ],
+    "articles": [],
+    "totals": {
+      "clicks": 4,
+      "impressions": 51
+    }
   }
 ]
