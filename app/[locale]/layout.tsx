@@ -1,3 +1,4 @@
+import { LangHint } from "@/components/LangHint";
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
 import { Analytics } from "@/components/Analytics";
@@ -131,6 +132,7 @@ export default async function LocaleLayout({
         </a>
         <CommunityBar locale={locale} />
         <Header locale={locale} nav={t.nav} />
+        <LangHint locale={locale} />
         <main id="main">
           {children}
           <CommunityCta locale={locale} />
