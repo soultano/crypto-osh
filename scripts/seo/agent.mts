@@ -30,7 +30,7 @@
 // default high), SEO_NEW_ARTICLES (0–2, default 1), SEO_DRY_RUN=1 to only
 // collect the data into seo-data.json.
 
-import { askJson } from "../llm.mts";
+import { askJson, lastAnswer } from "../llm.mts";
 import fs from "node:fs";
 import path from "node:path";
 import { auditSite, suggestions } from "./audit.mts";
@@ -345,6 +345,14 @@ async function main() {
 
   const taken = new Set(all.map((a) => a.slug));
   const created: string[] = [];
+  // A guide states licences, laws and company names: without a web search
+  // that day (Gemini's free search quota is small) the model writes them
+  // from memory and gets them wrong, so no guide is published then.
+  if (lastAnswer.webSearch === false && out.new_articles?.length) {
+    console.log(`Skipping ${out.new_articles.length} new guide(s): ${lastAnswer.model} answered without a web search.`);
+    out.report_ru = `${out.report_ru.trim()}\n\n_Новый гайд сегодня не опубликован: модель ${lastAnswer.model} отвечала без поиска в интернете, а факты о лицензиях и законах нужно сверять с источниками._`;
+    out.new_articles = [];
+  }
   for (const a of (out.new_articles ?? []).slice(0, NEW_ARTICLES)) {
     if (!validText(a.uz) || !validText(a.ru) || !validText(a.en)) {
       console.log(`skip malformed guide ${a.slug}`);
