@@ -188,7 +188,11 @@ ${tone}
 
 Uzbek is Latin script. Titles are honest, without clickbait. Do not mention that you are an AI. If the data is too thin to justify a change, change nothing and say so in the report.`;
 
-  return askJson<Out>({ label: "seo", system, user: data, userCompact: dataCompact, schema: outputSchema, effort: EFFORT, webSearch: true, maxWebSearches: 10 });
+  return askJson<Out>({ label: "seo", system, user: data, userCompact: dataCompact, schema: outputSchema,
+    accept: (o) => {
+      const r = (o as Out)?.report_ru ?? "";
+      return r.length < 400 ? `report is ${r.length} characters` : null;
+    }, effort: EFFORT, webSearch: true, maxWebSearches: 10 });
 }
 
 // ---------- main ----------
