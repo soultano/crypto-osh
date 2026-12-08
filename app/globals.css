@@ -3669,3 +3669,130 @@ main:has(.cm-page) > #community {
     gap: 16px;
   }
 }
+
+/* ---------- language hint (components/LangHint.tsx) ---------- */
+
+.lang-hint {
+  background: var(--fill-strong);
+  border-bottom: 1px solid var(--line);
+  font-size: 0.92rem;
+}
+
+.lang-hint-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 44px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.lang-hint-text {
+  color: var(--muted);
+  min-width: 0;
+}
+
+.lang-hint-go {
+  flex: none;
+  font-weight: 700;
+  color: var(--teal);
+  white-space: nowrap;
+}
+
+.lang-hint-x {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.lang-hint-x:hover {
+  background: var(--fill);
+}
+
+@media (max-width: 640px) {
+  .lang-hint-text {
+    display: none;
+  }
+}
+
+/* ---------- /kurs: prices right in the hero ---------- */
+
+.quick-prices {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.quick-prices li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--card-shadow);
+  font-variant-numeric: tabular-nums;
+}
+
+.quick-prices b {
+  font-weight: 800;
+}
+
+.quick-prices span {
+  font-weight: 700;
+  font-size: 1.08rem;
+  white-space: nowrap;
+}
+
+.quick-prices small {
+  font-weight: 700;
+}
+
+.quick-prices .up {
+  color: var(--teal);
+}
+
+.quick-prices .down {
+  color: var(--danger);
+}
+
+.quick-links {
+  margin-top: 12px;
+  font-weight: 700;
+}
+
+.quick-links a {
+  color: var(--teal);
+}
+
+/* Phones: the hero used to fill the whole first screen with no content. */
+@media (max-width: 640px) {
+  .page-hero {
+    padding: 36px 0 32px;
+  }
+  .page-hero .lead {
+    font-size: 1rem;
+  }
+  .quick-prices li {
+    flex: 1 1 100%;
+    justify-content: space-between;
+  }
+  .page-hero:has(.quick-prices) .page-hero-art {
+    display: none;
+  }
+  .page-hero:has(.quick-prices) .container {
+    padding-right: 20px;
+  }
+}

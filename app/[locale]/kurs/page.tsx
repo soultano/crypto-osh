@@ -49,7 +49,35 @@ export default async function Kurs({ params }: { params: Promise<{ locale: strin
         <div className="container">
           <span className="eyebrow">{p.kicker}</span>
           <h1>{p.title}</h1>
+          {/* The answer first: on a phone the hero fills the whole screen, so
+              the three prices people come for sit right under the title. */}
+          {prices && (
+            <ul className="quick-prices" aria-label={p.priceUzs}>
+              {["BTC", "USDT", "ETH"].map((s) => {
+                const c = prices.coins.find((x) => x.symbol === s);
+                if (!c) return null;
+                return (
+                  <li key={s}>
+                    <b>{c.symbol}</b>
+                    <span>
+                      {fmtUzs(c.uzs)} {p.currency}
+                    </span>
+                    {c.change24h !== null && (
+                      <small className={c.change24h >= 0 ? "up" : "down"}>
+                        {`${c.change24h >= 0 ? "+" : ""}${c.change24h.toFixed(1)}%`}
+                      </small>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          )}
           <p className="lead">{p.lead}</p>
+          {prices && (
+            <p className="quick-links">
+              <a href="#coins">{p.allPrices} ↓</a>
+            </p>
+          )}
         </div>
         <Art name="non" className="page-hero-art" />
       </section>
@@ -61,7 +89,7 @@ export default async function Kurs({ params }: { params: Promise<{ locale: strin
           {/* With no data at all the table is left out quietly, without an error. */}
           {prices && (
             <>
-              <p className="muted small">
+              <p className="muted small" id="coins">
                 {p.updated}: {updated} · {p.usdRate} {fmtUzs(prices.usdUzs)} {p.currency}
               </p>
               <CoinPrices prices={prices} locale={locale} />
