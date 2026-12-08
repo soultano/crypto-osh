@@ -1,0 +1,81 @@
+{
+  "slug": "2026-12-08-mayning-ozbekistonda-qoidalar",
+  "date": "2026-12-08T13:10:00+05:00",
+  "tags": [
+    "qollanma",
+    "mayning",
+    "qonun",
+    "napp"
+  ],
+  "sources": [
+    {
+      "name": "Vaib.uz: Власти разъяснили, кто и как может легально заниматься майнингом",
+      "url": "https://vaib.uz/2025/12/22/vlasti-razyasnili-kto-i-kak-mozhet-legalno-zanimatsya-majningom-v-uzbekistane/"
+    },
+    {
+      "name": "UZ24: Начинает работу первый официальный майнер",
+      "url": "https://uz24.uz/ru/articles/kripto-26-2-22"
+    },
+    {
+      "name": "Lex.uz: ПП-143 от 17.04.2026 о майнинговой зоне в Каракалпакстане",
+      "url": "https://lex.uz/ru/docs/8146982"
+    },
+    {
+      "name": "Norma.uz: В Каракалпакстане создаётся майнинговая зона Besqala Mining Valley",
+      "url": "https://www.norma.uz/novoe_v_zakonodatelstve/v_karakalpakstane_sozdaetsya_specialnaya_mayningovaya_zona_besqala_mining_valley"
+    },
+    {
+      "name": "Tax-legal.uz: Криптобизнес в Узбекистане, лицензии и налоги",
+      "url": "https://tax-legal.uz/kriptoaktiv/"
+    },
+    {
+      "name": "Bits.media: Узбекистан выпустил требования для майнеров",
+      "url": "https://bits.media/uzbekistan-vypustil-trebovaniya-dlya-maynerov/"
+    }
+  ],
+  "ru": {
+    "title": "Майнинг в Узбекистане: можно ли и какие правила в 2026",
+    "summary": "Можно, но только компании с разрешением НАПП, на солнечной энергии или по двойному тарифу из сети. Асик дома вне закона. Что даёт зона Besqala Mining Valley и куда продавать добытое.",
+    "body": [
+      "Можно ли майнить дома? Нет. В Узбекистане майнингом могут заниматься только юридические лица. Это правило НАПП ввело ещё в 2022 году, и в декабре 2025 года власти его повторили (Vaib.uz). По данным tax-legal.uz, физлицу-резиденту нельзя и подключаться к майнинг-пулам.",
+      "Что нужно компании, чтобы майнить легально? Регистрация в электронном реестре НАПП и разрешение на майнинг. Первой его получила ташкентская компания NexaGrid с площадкой в Ромитанском районе Бухарской области; UZ24 писал об этом 22 февраля 2026 года. Разрешение выдают на 5 лет бесплатно. Майнить можно только по адресу из заявки и с соблюдением пожарных и санитарных норм, включая уровень шума.",
+      "Откуда брать электричество? Основной вариант — собственная солнечная фотоэлектрическая станция. Если ферма подключена к общей сети, электричество оплачивают по двойному тарифу через отдельный счётчик, а в часы пик к нему добавляются надбавки, которые утверждает Кабинет министров. За незаконное подключение к сети берут пятикратную стоимость по стандартному тарифу (Vaib.uz).",
+      "Что такое Besqala Mining Valley? Это специальная майнинговая зона в Каракалпакстане, её создало постановление ПП-143 от 17 апреля 2026 года. Резидентами становятся юрлица: они подают заявку в дирекцию зоны и получают разрешение на майнинг. Внутри зоны можно брать энергию из общей энергосистемы и любых возобновляемых источников, включая водородные станции. Доход от майнинга там освобождён от налогов и сборов до 1 января 2035 года (Norma.uz).",
+      "Куда продавать добытую крипту? По общим правилам НАПП намайненное продают через криптобиржи с лицензией в Узбекистане (UZ24). Резидентам Besqala разрешено продавать и на зарубежных площадках, в том числе по прямым договорам, и менять на другие ликвидные криптоактивы (Norma.uz). По данным tax-legal.uz, выручка в любом случае должна поступать в банки Узбекистана.",
+      "Какие монеты майнить нельзя? Анонимные криптовалюты. Запрет на их майнинг был уже в первых требованиях НАПП 2022 года (Bits.media).",
+      "Что будет за подпольный майнинг? Скрытый майнинг запрещён и влечёт ответственность по закону (UZ24). Если асики подключены к сети без разрешения, к этому добавляется счёт за электричество в пятикратном размере.",
+      "Нужно ли платить налог с майнинга? Операции с криптоактивами не облагаются налогом до 1 января 2029 года, а в зоне Besqala освобождение действует до 2035 года. Подробно в нашем гайде о налогах на крипту."
+    ],
+    "take": "Если вы думали поставить пару асиков дома или в гараже, законного пути для физлица сейчас нет: только через компанию с разрешением НАПП. Для бизнеса по налогам выгоднее всего Besqala, но тарифы в постановлении не названы, поэтому до покупки оборудования запросите у дирекции зоны цену киловатт-часа письменно."
+  },
+  "uz": {
+    "title": "O'zbekistonda mayning: mumkinmi va 2026 qoidalari",
+    "summary": "Mumkin, lekin faqat NAPP ruxsatnomasi bor kompaniyalarga, quyosh energiyasida yoki tarmoqdan ikki baravar tarifda. Uyda asik qo'yish qonunga zid. Besqala Mining Valley nima va qazib olinganini qayerda sotish mumkin.",
+    "body": [
+      "Uyda mayning qilsa bo'ladimi? Yo'q. O'zbekistonda mayning bilan faqat yuridik shaxslar shug'ullana oladi. Bu qoidani NAPP 2022 yildayoq kiritgan, 2025 yil dekabrda rasmiylar uni yana takrorladi (Vaib.uz). Tax-legal.uz ma'lumotiga ko'ra, rezident jismoniy shaxs mayning-pullarga ham ulana olmaydi.",
+      "Kompaniyaga qonuniy mayning uchun nima kerak? NAPP elektron reyestrida ro'yxatdan o'tish va mayningga ruxsatnoma. Uni birinchi bo'lib Toshkentdagi NexaGrid kompaniyasi oldi, maydoni Buxoro viloyatining Romitan tumanida. UZ24 bu haqda 2026 yil 22 fevralda yozgan. Ruxsatnoma 5 yilga bepul beriladi. Faqat arizada ko'rsatilgan manzilda, yong'in va sanitariya me'yorlariga, jumladan shovqin darajasiga rioya qilib ishlash mumkin.",
+      "Elektr energiyasini qayerdan olish kerak? Asosiy variant: o'zining quyosh fotoelektr stansiyasi. Ferma umumiy tarmoqqa ulangan bo'lsa, elektr alohida hisoblagich orqali ikki baravar tarifda to'lanadi, eng yuqori yuklama soatlarida esa Vazirlar Mahkamasi belgilagan ustamalar qo'shiladi. Tarmoqqa noqonuniy ulanganlik uchun standart tarif bo'yicha besh baravar to'lov olinadi (Vaib.uz).",
+      "Besqala Mining Valley nima? Bu Qoraqalpog'istondagi maxsus mayning zonasi, uni 2026 yil 17 apreldagi PQ-143 qarori tashkil etgan. Rezident bo'lib yuridik shaxslar kiradi: ular zona direksiyasiga ariza berib, mayningga ruxsatnoma oladi. Zonada yagona energetika tizimidan va istalgan qayta tiklanadigan manbadan, jumladan vodorod stansiyalaridan energiya olish mumkin. U yerda mayningdan daromad 2035 yil 1 yanvargacha soliq va yig'imlardan ozod (Norma.uz).",
+      "Qazib olingan kriptoni qayerda sotish mumkin? NAPPning umumiy qoidasiga ko'ra, mayning natijasi O'zbekistonda litsenziyalangan kripto-birjalar orqali sotiladi (UZ24). Besqala rezidentlariga xorijiy platformalarda, jumladan to'g'ridan-to'g'ri shartnomalar bo'yicha sotish va boshqa likvid kripto-aktivlarga almashtirish ham ruxsat etilgan (Norma.uz). Tax-legal.uz ma'lumotiga ko'ra, tushum har qanday holatda O'zbekiston banklariga kelishi kerak.",
+      "Qaysi tangalarni qazib bo'lmaydi? Anonim kriptovalyutalarni. Ularni mayning qilish taqiqi NAPPning 2022 yildagi ilk talablarida ham bor edi (Bits.media).",
+      "Yashirin mayning uchun nima bo'ladi? Yashirin mayning taqiqlangan va qonun bo'yicha javobgarlikka olib keladi (UZ24). Asiklar tarmoqqa ruxsatsiz ulangan bo'lsa, bunga elektr uchun besh baravar hisob ham qo'shiladi.",
+      "Mayningdan soliq to'lash kerakmi? Kripto-aktivlar bilan operatsiyalar 2029 yil 1 yanvargacha soliqqa tortilmaydi, Besqala zonasida esa ozodlik 2035 yilgacha amal qiladi. Batafsil kriptoga soliq haqidagi qo'llanmamizda."
+    ],
+    "take": "Uyda yoki garajda bir-ikkita asik qo'yishni o'ylagan bo'lsangiz, hozir jismoniy shaxs uchun qonuniy yo'l yo'q: faqat NAPP ruxsatnomasi bor kompaniya orqali. Biznes uchun soliq jihatidan Besqala eng foydali, lekin qarorda tariflar ko'rsatilmagan. Uskuna sotib olishdan oldin zona direksiyasidan bir kilovatt-soat narxini yozma ravishda so'rang."
+  },
+  "en": {
+    "title": "Crypto mining in Uzbekistan: is it legal? The 2026 rules",
+    "summary": "Yes, but only for companies with a NAPP permit, running on solar power or paying double the grid tariff. A home ASIC is illegal. What the Besqala Mining Valley zone offers and where to sell mined coins.",
+    "body": [
+      "Can I mine crypto at home in Uzbekistan? No. Only legal entities may mine in Uzbekistan. NAPP introduced the rule back in 2022, and the authorities repeated it in December 2025 (Vaib.uz). According to tax-legal.uz, resident individuals may not join mining pools either.",
+      "What does a company need to mine legally? Registration in NAPP's electronic register and a mining permit. The first one went to NexaGrid, a Tashkent company with a site in the Romitan district of Bukhara region; UZ24 reported it on 22 February 2026. The permit is free and valid for 5 years. Mining is allowed only at the address in the application, under fire and sanitary rules that include noise limits.",
+      "Where does the electricity have to come from? The main option is the company's own solar photovoltaic plant. A farm connected to the public grid pays double the tariff through a separate meter, plus peak-hour surcharges set by the Cabinet of Ministers. An illegal grid connection is billed at five times the standard tariff (Vaib.uz).",
+      "What is Besqala Mining Valley? A special mining zone in Karakalpakstan, created by Resolution PP-143 of 17 April 2026. Legal entities become residents by applying to the zone's directorate and receiving a mining permit. Inside the zone they may use power from the national grid and any renewable source, hydrogen plants included. Mining income there is exempt from taxes and fees until 1 January 2035 (Norma.uz).",
+      "Where can mined crypto be sold? Under NAPP's general rules, mined coins are sold through crypto exchanges licensed in Uzbekistan (UZ24). Besqala residents may also sell on foreign platforms, including under direct contracts, and swap into other liquid crypto-assets (Norma.uz). According to tax-legal.uz, the proceeds must land in Uzbek banks either way.",
+      "Which coins are banned from mining? Anonymous cryptocurrencies. The ban was already in NAPP's first mining requirements in 2022 (Bits.media).",
+      "What happens for illegal mining? Hidden mining is prohibited and carries legal liability (UZ24). If the ASICs are plugged into the grid without permission, a fivefold electricity bill comes on top.",
+      "Is mining income taxed? Crypto-asset operations are tax-free until 1 January 2029, and in the Besqala zone the exemption runs to 2035. Our crypto tax guide has the details."
+    ],
+    "take": "If you were thinking of running a couple of ASICs at home or in a garage, there is no legal way for an individual right now: only through a company with a NAPP permit. For a business, Besqala wins on tax, but the resolution names no tariffs, so ask the zone's directorate for the price per kilowatt-hour in writing before you buy equipment."
+  }
+}

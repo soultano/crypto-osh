@@ -1,6 +1,7 @@
 {
   "slug": "2026-11-03-p2p-firibgarlikdan-saqlanish",
   "date": "2026-11-03T12:00:00+05:00",
+  "updated": "2026-12-08T13:30:00+05:00",
   "tags": [
     "qollanma",
     "p2p",
@@ -26,7 +27,25 @@
       "Qonuniy jihat: O'zbekistonda litsenziyasiz kripto savdo (Telegram, xorijiy birjalardagi P2P) ma'muriy javobgarlikka, takrorlansa jinoiy javobgarlikka olib keladi. Ya'ni «qo'ldan» savdoda siz nafaqat firibgarlarga, balki qonunga ham duch kelasiz.",
       "Agar aldangan bo'lsangiz: barcha yozishmalar, cheklar va tranzaksiya xeshlarini saqlang, darhol bankingizga va ichki ishlar organlariga murojaat qiling. Qanchalik tez harakat qilsangiz, pulni qaytarish imkoni shunchalik yuqori."
     ],
-    "take": "Qisqasi: faqat litsenziyali provayderlar, faqat o'z kartangiz, seed-ibora faqat sizda. «Juda yaxshi» kurs va «kafolatli daromad» — firibgarlikning birinchi belgisi."
+    "take": "Qisqasi: faqat litsenziyali provayderlar, faqat o'z kartangiz, seed-ibora faqat sizda. «Juda yaxshi» kurs va «kafolatli daromad» — firibgarlikning birinchi belgisi.",
+    "faq": [
+      {
+        "q": "O'zbekistonda P2P kripto savdo qonuniymi?",
+        "a": "Yo'q. 2024 yil 19 apreldan O'RQ-899 qonuniga ko'ra, kriptoni faqat NAPP litsenziyasi bor provayderlar orqali sotib olish va sotish mumkin. Telegram'da va xorijiy birjalarning P2P bo'limida qo'lma-qo'l bitimlar MJtKning 155-4 moddasi bo'yicha jazolanadi, 15 sutkagacha qamoq va telefon musodarasigacha."
+      },
+      {
+        "q": "Kripto-servis firibgar emasligini qanday tekshirish mumkin?",
+        "a": "Kompaniya nomi va litsenziya raqamini napp.uz saytidagi elektron reyestrdan toping va saytda yoki ilovada ko'rsatilgani bilan solishtiring. Haqiqiy servis hech qachon seed-frazani so'ramaydi va kafolatlangan daromad va'da qilmaydi."
+      },
+      {
+        "q": "P2P bitimdan keyin kartani nega bloklashadi?",
+        "a": "Ko'pincha «uchburchak» sxemasi sababli: xaridor sizga boshqa odamdan aldab olingan pulni to'laydi. Jabrlanuvchi bankka murojaat qiladi, kartangiz bloklanadi, sizni esa sherik sifatida tekshirishadi."
+      },
+      {
+        "q": "Kripto bilan aldanib qolsam, nima qilishim kerak?",
+        "a": "Yozishmalar, cheklar va tranzaksiya xeshlarini saqlang, darhol bankingizga xabar bering va ichki ishlar organlariga murojaat qiling. Qanchalik tez harakat qilsangiz, pulni qaytarish imkoni shuncha yuqori."
+      }
+    ]
   },
   "ru": {
     "title": "Как не попасться на крипто-мошенников: 6 самых частых схем",
@@ -42,7 +61,25 @@
       "Закон: в Узбекистане торговля криптой без лицензии (Telegram, P2P на иностранных биржах) ведёт к административной ответственности, а при повторе — к уголовной. То есть, торгуя «с рук», вы рискуете нарваться не только на мошенников, но и на закон.",
       "Если вас обманули: сохраните всю переписку, чеки и хэши транзакций, сразу обращайтесь в свой банк и в органы внутренних дел. Чем быстрее вы действуете, тем выше шанс вернуть деньги."
     ],
-    "take": "Коротко: только лицензированные провайдеры, только своя карта, seed-фраза только у вас. «Слишком хороший» курс и «гарантированный доход» — первый признак мошенничества."
+    "take": "Коротко: только лицензированные провайдеры, только своя карта, seed-фраза только у вас. «Слишком хороший» курс и «гарантированный доход» — первый признак мошенничества.",
+    "faq": [
+      {
+        "q": "Законна ли P2P-торговля криптой в Узбекистане?",
+        "a": "Нет. С 19 апреля 2024 года по закону ЗРУ-899 покупать и продавать крипту можно только через провайдеров с лицензией НАПП. Сделки «с рук» в Telegram и в P2P-разделах зарубежных бирж наказываются по статье 155-4 КоАО, вплоть до ареста до 15 суток и конфискации телефона."
+      },
+      {
+        "q": "Как проверить, что криптосервис не мошеннический?",
+        "a": "Найдите название компании и номер лицензии в электронном реестре на napp.uz и сравните с тем, что указано на сайте или в приложении. Настоящий сервис никогда не просит seed-фразу и не обещает гарантированный доход."
+      },
+      {
+        "q": "Почему после P2P-сделки блокируют карту?",
+        "a": "Чаще всего из-за схемы «треугольник»: покупатель платит вам деньгами, которые выманил у другого человека. Пострадавший идёт в банк, и вашу карту блокируют, а вас проверяют как соучастника."
+      },
+      {
+        "q": "Что делать, если меня обманули с криптой?",
+        "a": "Сохраните переписку, чеки и хэши транзакций, сразу сообщите в свой банк и обратитесь в органы внутренних дел. Чем быстрее, тем больше шансов вернуть деньги."
+      }
+    ]
   },
   "en": {
     "title": "How to avoid crypto scams: the 6 most common schemes",
@@ -58,6 +95,24 @@
       "The law: in Uzbekistan, trading crypto without a licence (Telegram, P2P on foreign exchanges) carries administrative liability, and criminal liability if repeated. Trading hand to hand, you risk running into the law as well as scammers.",
       "If you have been scammed: keep all messages, receipts and transaction hashes, and go to your bank and the police right away. The faster you act, the better the chance of getting the money back."
     ],
-    "take": "In short: licensed providers only, your own card only, your seed phrase only with you. A rate that is too good or a guaranteed return is the first sign of a scam."
+    "take": "In short: licensed providers only, your own card only, your seed phrase only with you. A rate that is too good or a guaranteed return is the first sign of a scam.",
+    "faq": [
+      {
+        "q": "Is P2P crypto trading legal in Uzbekistan?",
+        "a": "No. Since 19 April 2024, under law ZRU-899, crypto may be bought and sold only through NAPP-licensed providers. Hand-to-hand deals on Telegram and in foreign exchanges' P2P sections are punished under Article 155-4 of the Administrative Code, up to 15 days of arrest and confiscation of the phone."
+      },
+      {
+        "q": "How do I check that a crypto service is not a scam?",
+        "a": "Look up the company name and licence number in the electronic register on napp.uz and compare them with what the website or app shows. A real service never asks for your seed phrase and never promises guaranteed returns."
+      },
+      {
+        "q": "Why do banks freeze cards after a P2P deal?",
+        "a": "Most often because of the \"triangle\" scheme: the buyer pays you with money tricked out of another person. The victim goes to the bank, your card gets frozen and you are checked as an accomplice."
+      },
+      {
+        "q": "What should I do if I was scammed with crypto?",
+        "a": "Keep the chats, receipts and transaction hashes, tell your bank at once and report to the police. The faster you act, the better the chance of getting the money back."
+      }
+    ]
   }
 }

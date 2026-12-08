@@ -1,0 +1,81 @@
+{
+  "slug": "2026-12-08-kripto-soliq-ozbekistonda",
+  "date": "2026-12-08T13:00:00+05:00",
+  "tags": [
+    "qollanma",
+    "soliq",
+    "qonun",
+    "napp"
+  ],
+  "sources": [
+    {
+      "name": "Lex.uz: ПП-3832 от 03.07.2018 (редакция УП-140 от 18.09.2024)",
+      "url": "https://lex.uz/acts/3806048"
+    },
+    {
+      "name": "Tax-legal.uz: Криптобизнес в Узбекистане, лицензии и налоги",
+      "url": "https://tax-legal.uz/kriptoaktiv/"
+    },
+    {
+      "name": "NAPP: List of specially authorized crypto exchanges (Order No. 49, 1 June 2026)",
+      "url": "https://napp.uz/en/pages/list-of-specially-authorized-crypto-exchanges-for-providing-a-special-tax-regime-to-foreign-citizens"
+    },
+    {
+      "name": "Spot.uz: Иностранцев освободят от НДФЛ на доходы из-за рубежа",
+      "url": "https://www.spot.uz/ru/2025/10/07/tax-foreigners/"
+    },
+    {
+      "name": "Norma.uz: В Каракалпакстане создаётся майнинговая зона Besqala Mining Valley",
+      "url": "https://www.norma.uz/novoe_v_zakonodatelstve/v_karakalpakstane_sozdaetsya_specialnaya_mayningovaya_zona_besqala_mining_valley"
+    },
+    {
+      "name": "UZ24: Начинает работу первый официальный майнер",
+      "url": "https://uz24.uz/ru/articles/kripto-26-2-22"
+    }
+  ],
+  "ru": {
+    "title": "Налог на криптовалюту в Узбекистане: правила 2026",
+    "summary": "Налога нет: до 1 января 2029 года операции с криптоактивами у людей и компаний не облагаются налогом. Но торговать резиденты могут только через провайдеров с лицензией НАПП.",
+    "body": [
+      "Нужно ли платить налог с прибыли от крипты? Нет. По постановлению президента ПП-3832 от 3 июля 2018 года операции физических и юридических лиц с криптоактивами не облагаются налогом, а доход от них не входит в базу для налогов и обязательных платежей. Льгота касается и нерезидентов. Срок до 1 января 2029 года записал в постановление указ УП-140 от 18 сентября 2024 года.",
+      "Льгота работает для сделок на Binance или в P2P? Льгота про налог, а не про то, где торговать. С 1 января 2023 года резиденты проводят операции с криптоактивами только через национальных провайдеров с лицензией НАПП, это требование того же ПП-3832. Покупка и продажа «с рук» в Telegram или в P2P-разделе зарубежной биржи остаётся правонарушением по статье 155-4 КоАО, и отсутствие налога от ответственности не спасает.",
+      "Что будет после 2029 года? Решения пока нет. Срок уже продлевали: в 2024 году указ УП-140 поменял редакцию пункта о налогах. Когда выйдет новый документ, мы обновим этот гайд.",
+      "Платят ли налоги криптокомпании? С оборота криптоактивов нет, на них действует та же льгота. Как пишет tax-legal.uz, она не покрывает госпошлины за лицензию и ежемесячные сборы провайдеров, налоги на обычные товары и услуги и выплаты сотрудникам. По данным НАПП, которые приводит UZ24, за 2022–2025 годы провайдеры заплатили 79,05 млрд сумов госпошлин и 28,02 млрд сумов ежемесячных сборов.",
+      "Как платят налоги майнеры? Для резидентов майнинговой зоны Besqala Mining Valley в Каракалпакстане доход от майнинга освобождён от налогов и сборов до 1 января 2035 года, так решило постановление ПП-143 от 17 апреля 2026 года. По данным tax-legal.uz, взамен резидент каждый месяц отдаёт дирекции зоны 1% дохода. Майнить в Узбекистане вообще могут только компании, подробности в нашем гайде о майнинге.",
+      "Есть ли льготы для иностранцев? С 1 января 2026 года действует специальный налоговый режим по указу УП-180 от 4 октября 2025 года: доходы иностранца из-за рубежа освобождены от налога на доходы физлиц. По данным Spot.uz, участник платит сбор $50 тысяч и открывает счёт в уполномоченном банке или кошелёк на уполномоченной криптобирже. Приказом НАПП № 49 от 1 июня 2026 года таких бирж две: COINPAY (CE #0004) и ASTERIUM (CE #0006).",
+      "Может ли иностранец купить крипту в Узбекистане? По данным tax-legal.uz, нерезидент на криптобирже может только продавать криптоактивы и только за иностранную валюту. Иностранцу со спецрежимом НАПП разрешает открыть кошелёк на COINPAY или ASTERIUM.",
+      "Где проверить, что провайдер лицензирован? В электронном реестре лицензий на napp.uz. Как это сделать и какие биржи сейчас работают легально, мы разобрали в гайде «Законна ли криптовалюта в Узбекистане»."
+    ],
+    "take": "Храните выписки из приложения биржи по каждой продаже. Налога нет, но банк может спросить, откуда на карте деньги, и выписка лицензированного провайдера закрывает этот вопрос за минуту. Перевод от незнакомца с P2P его только откроет."
+  },
+  "uz": {
+    "title": "O'zbekistonda kriptovalyutaga soliq: 2026 qoidalari",
+    "summary": "Soliq yo'q: 2029 yil 1 yanvargacha jismoniy va yuridik shaxslarning kripto-aktivlar bilan operatsiyalari soliqqa tortilmaydi. Lekin rezidentlar faqat NAPP litsenziyasi bor provayderlar orqali savdo qiladi.",
+    "body": [
+      "Kriptodan olingan foydaga soliq to'lash kerakmi? Yo'q. Prezidentning 2018 yil 3 iyuldagi PQ-3832 qaroriga ko'ra, jismoniy va yuridik shaxslarning kripto-aktivlar aylanmasi bilan bog'liq operatsiyalari soliq solish obyekti emas, ulardan olingan daromad soliq va majburiy to'lovlar bazasiga kirmaydi. Imtiyoz norezidentlarga ham tegishli. 2029 yil 1 yanvargacha bo'lgan muddatni qarorga 2024 yil 18 sentyabrdagi PF-140 farmoni yozib qo'ygan.",
+      "Imtiyoz Binance yoki P2P'dagi bitimlarga ham amal qiladimi? Imtiyoz soliq haqida, qayerda savdo qilish haqida emas. 2023 yil 1 yanvardan rezidentlar kripto-aktivlar bilan faqat NAPP litsenziyasiga ega milliy provayderlar orqali ishlaydi, bu ham PQ-3832 talabi. Telegram'da yoki xorijiy birjaning P2P bo'limida qo'lma-qo'l sotib olish va sotish MJtKning 155-4 moddasi bo'yicha huquqbuzarlik bo'lib qolmoqda. Soliq yo'qligi javobgarlikdan qutqarmaydi.",
+      "2029 yildan keyin nima bo'ladi? Hozircha qaror yo'q. Muddat avval ham uzaytirilgan: 2024 yilda PF-140 farmoni soliq bandini yangi tahrirda yozdi. Yangi hujjat chiqsa, bu qo'llanmani yangilaymiz.",
+      "Kripto-kompaniyalar soliq to'laydimi? Kripto-aktivlar aylanmasidan yo'q, ularga ham shu imtiyoz amal qiladi. Tax-legal.uz yozishicha, imtiyoz litsenziya uchun davlat bojlari va provayderlarning oylik yig'imlarini, oddiy tovar va xizmatlar soliqlarini hamda xodimlarga to'lovlarni qamramaydi. UZ24 keltirgan NAPP ma'lumotlariga ko'ra, 2022 yildan 2025 yilgacha provayderlar 79,05 mlrd so'm davlat boji va 28,02 mlrd so'm oylik yig'im to'lagan.",
+      "Maynerlar soliqni qanday to'laydi? Qoraqalpog'istondagi Besqala Mining Valley maxsus mayning zonasi rezidentlarining mayningdan daromadi 2035 yil 1 yanvargacha soliq va yig'imlardan ozod. Buni 2026 yil 17 apreldagi PQ-143 qarori belgilagan. Tax-legal.uz ma'lumotiga ko'ra, buning evaziga rezident har oy zona direksiyasiga daromadining 1 foizini to'laydi. O'zbekistonda umuman faqat kompaniyalar mayning qila oladi, batafsil mayning haqidagi qo'llanmamizda.",
+      "Chet elliklar uchun imtiyoz bormi? 2026 yil 1 yanvardan 2025 yil 4 oktyabrdagi PF-180 farmoni bilan chet el fuqarolari uchun maxsus soliq rejimi ishlaydi: chet eldan olingan daromad jismoniy shaxslar daromad solig'idan ozod. Spot.uz ma'lumotiga ko'ra, ishtirokchi 50 ming dollar yig'im to'laydi va vakolatli bankda hisob yoki vakolatli kripto-birjada hamyon ochadi. NAPPning 2026 yil 1 iyundagi 49-son buyrug'iga ko'ra, bunday birjalar ikkita: COINPAY (CE #0004) va ASTERIUM (CE #0006).",
+      "Chet ellik O'zbekistonda kripto sotib ola oladimi? Tax-legal.uz yozishicha, norezident kripto-birjada faqat kripto-aktiv sotishi mumkin va faqat xorijiy valyutaga. Maxsus rejimdagi chet ellikka NAPP COINPAY yoki ASTERIUM'da hamyon ochishga ruxsat beradi.",
+      "Provayder litsenziyalanganini qayerda tekshirish mumkin? napp.uz saytidagi litsenziyalar elektron reyestrida. Buni qanday qilish va hozir qaysi birjalar qonuniy ishlayotganini «Kriptovalyuta O'zbekistonda qonuniymi» qo'llanmasida yozganmiz."
+    ],
+    "take": "Har bir sotuv bo'yicha birja ilovasidan ko'chirmani saqlab qo'ying. Soliq yo'q, lekin bank kartadagi pul qayerdan kelganini so'rashi mumkin. Litsenziyali provayderning ko'chirmasi bu savolni bir daqiqada yopadi, P2P'da notanish odamdan kelgan o'tkazma esa savollarni ko'paytiradi."
+  },
+  "en": {
+    "title": "Crypto tax in Uzbekistan: the 2026 rules",
+    "summary": "There is no tax: until 1 January 2029, crypto-asset operations by individuals and companies are not taxed. Residents, though, may trade only through NAPP-licensed providers.",
+    "body": [
+      "Do I pay tax on crypto profits in Uzbekistan? No. Under Presidential Resolution PP-3832 of 3 July 2018, operations of individuals and legal entities involving crypto-assets are not subject to tax, and income from them is left out of the base for taxes and mandatory payments. The exemption covers non-residents too. Decree UP-140 of 18 September 2024 set the end date at 1 January 2029.",
+      "Does the exemption cover trades on Binance or P2P? The exemption is about tax, not about where you trade. Since 1 January 2023 residents may deal in crypto-assets only through national providers licensed by NAPP, a rule from the same PP-3832. Buying and selling hand to hand on Telegram or in a foreign exchange's P2P section is still an offence under Article 155-4 of the Administrative Code, and the tax break does not protect you from it.",
+      "What happens after 2029? No decision yet. The deadline has been moved before: in 2024 Decree UP-140 rewrote the tax clause. When a new act comes out, we will update this guide.",
+      "Do crypto companies pay tax? Not on crypto-asset turnover, which falls under the same exemption. According to tax-legal.uz, it does not cover licence duties and providers' monthly fees, taxes on ordinary goods and services, or payments to staff. NAPP figures quoted by UZ24 show providers paid 79.05 billion som in state duties and 28.02 billion som in monthly fees from 2022 to 2025.",
+      "How are miners taxed? Residents of the Besqala Mining Valley special mining zone in Karakalpakstan pay no taxes or fees on mining income until 1 January 2035, under Resolution PP-143 of 17 April 2026. According to tax-legal.uz, a resident pays the zone's directorate 1% of income each month in return. Only companies may mine in Uzbekistan at all; see our mining guide for details.",
+      "Are there tax breaks for foreigners? Since 1 January 2026 a special tax regime under Decree UP-180 of 4 October 2025 exempts a foreigner's income from abroad from personal income tax. Spot.uz reports that a participant pays a $50,000 fee and opens an account at an authorised bank or a wallet at an authorised crypto exchange. NAPP Order No. 49 of 1 June 2026 names two such exchanges: COINPAY (CE #0004) and ASTERIUM (CE #0006).",
+      "Can a foreigner buy crypto in Uzbekistan? According to tax-legal.uz, a non-resident on a crypto exchange may only sell crypto-assets, and only for foreign currency. Foreigners in the special regime are allowed by NAPP to open a wallet at COINPAY or ASTERIUM.",
+      "Where can I check that a provider is licensed? In the electronic licence register on napp.uz. Our guide \"Is crypto legal in Uzbekistan?\" shows how, and which exchanges currently operate legally."
+    ],
+    "take": "Keep a statement from the exchange app for every sale. There is no tax, but your bank may ask where the money on your card came from, and a statement from a licensed provider answers that in a minute. A transfer from a stranger on P2P only raises more questions."
+  }
+}

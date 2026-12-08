@@ -6,10 +6,10 @@ import { ChannelCta } from "@/components/ChannelCta";
 import { Guides } from "@/components/Guides";
 import { storyText } from "@/content/story";
 import { NewsList } from "@/components/News";
-import { newsText } from "@/content/news";
+import { newsText, pricesText } from "@/content/news";
 import { locales, type Locale } from "@/lib/i18n";
 import { customPageMetadata } from "@/lib/meta";
-import { allNews, getNews, newsDate } from "@/lib/news";
+import { allNews, articleFaq, getNews, newsDate } from "@/lib/news";
 import { photos, site } from "@/lib/site";
 
 export const dynamicParams = false;
@@ -53,20 +53,42 @@ export default async function Article({ params }: { params: Params }) {
     .map((r) => r.x);
   const more = [...related, ...others.filter((x) => !related.includes(x))].slice(0, 6);
 
+  const isGuide = item.tags.includes("qollanma");
+  const url = `${site.url}/${locale}/news/${slug}`;
+  // Guides answer one evergreen question, so they are marked up as an
+  // Article with a FAQPage: that is the shape search engines and AI
+  // assistants quote from. Daily stories stay NewsArticle.
+  const faq = isGuide ? articleFaq(t) : [];
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "NewsArticle",
-    headline: t.title,
-    description: t.summary,
-    datePublished: item.date,
-    dateModified: item.updated ?? item.date,
-    inLanguage: locale === "uz" ? "uz-Latn" : locale,
-    mainEntityOfPage: `${site.url}/${locale}/news/${slug}`,
-    image: [`${site.url}${photos.poster}`],
-    author: { "@type": "Organization", name: "Crypto Osh", url: site.url },
-    publisher: { "@type": "Organization", name: "Crypto Osh", logo: { "@type": "ImageObject", url: `${site.url}${photos.poster}` } },
-    isBasedOn: item.sources.map((s) => s.url),
-    keywords: item.tags.join(", "),
+    "@graph": [
+      {
+        "@type": isGuide ? "Article" : "NewsArticle",
+        "@id": `${url}#article`,
+        headline: t.title,
+        description: t.summary,
+        datePublished: item.date,
+        dateModified: item.updated ?? item.date,
+        inLanguage: locale === "uz" ? "uz-Latn" : locale,
+        mainEntityOfPage: url,
+        image: [`${site.url}${photos.poster}`],
+        author: { "@type": "Organization", name: "Crypto Osh", url: site.url },
+        publisher: { "@type": "Organization", name: "Crypto Osh", logo: { "@type": "ImageObject", url: `${site.url}${photos.poster}` } },
+        isBasedOn: item.sources.map((s) => s.url),
+        keywords: item.tags.join(", "),
+        ...(isGuide ? { about: { "@type": "Place", name: "Uzbekistan" } } : {}),
+      },
+      ...(faq.length
+        ? [
+            {
+              "@type": "FAQPage",
+              "@id": `${url}#faq`,
+              inLanguage: locale === "uz" ? "uz-Latn" : locale,
+              mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+            },
+          ]
+        : []),
+    ],
   };
 
   return (
@@ -78,6 +100,13 @@ export default async function Article({ params }: { params: Params }) {
           </p>
           <p className="news-meta">
             <time dateTime={item.date}>{newsDate(item.date, locale)}</time>
+            {item.updated && newsDate(item.updated, locale) !== newsDate(item.date, locale) && (
+              <>
+                {" · "}
+                {pricesText[locale].updated}{" "}
+                <time dateTime={item.updated}>{newsDate(item.updated, locale)}</time>
+              </>
+            )}
           </p>
           <h1 className="article-title">{t.title}</h1>
           <p className="lead">{t.summary}</p>
@@ -90,6 +119,19 @@ export default async function Article({ params }: { params: Params }) {
             ) : (
               <p key={i}>{p}</p>
             ),
+          )}
+          {t.faq && t.faq.length > 0 && (
+            <>
+              <h2 className="faq-title">{pricesText[locale].faqTitle}</h2>
+              <div className="faq">
+                {t.faq.map((f) => (
+                  <details key={f.q}>
+                    <summary>{f.q}</summary>
+                    <p>{f.a}</p>
+                  </details>
+                ))}
+              </div>
+            </>
           )}
           <aside className="take">
             <Art name="choynak" className="take-art" />

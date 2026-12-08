@@ -1,6 +1,7 @@
 {
   "slug": "2026-11-03-usdt-qanday-sotib-olinadi",
   "date": "2026-11-03T12:00:00+05:00",
+  "updated": "2026-12-08T13:30:00+05:00",
   "tags": [
     "qollanma",
     "usdt",
@@ -26,7 +27,29 @@
       "Nimalardan qochish kerak: kursi «juda yaxshi» bo'lgan Telegram-sotuvchilar, kartangizni «aylantirish uchun» so'raydigan odamlar, xorijiy birjalarning P2P bo'limi. Bularning barchasi jarima, karta bloklanishi yoki pulni yo'qotish xavfi bilan bog'liq.",
       "Qisqa tekshiruv ro'yxati: provayder litsenziyali; KYC o'tilgan; to'lov o'z kartangizdan; tarmoq to'g'ri tanlangan; seed-iborangiz hech kimda yo'q."
     ],
-    "take": "Qisqasi: USDT'ni faqat litsenziyali provayderdan oling, kurs va komissiyani Crypto Osh «Kurs» sahifasida solishtiring va o'z kartangizdan to'lang. Arzon «qo'ldan» savdo oxir-oqibat qimmatga tushadi."
+    "take": "Qisqasi: USDT'ni faqat litsenziyali provayderdan oling, kurs va komissiyani Crypto Osh «Kurs» sahifasida solishtiring va o'z kartangizdan to'lang. Arzon «qo'ldan» savdo oxir-oqibat qimmatga tushadi.",
+    "faq": [
+      {
+        "q": "O'zbekistonda USDT'ni qonuniy qayerdan sotib olish mumkin?",
+        "a": "Faqat NAPP litsenziyasiga ega provayderlardan: kripto-birjalar va kripto-do'konlardan. Litsenziyali servislarning bugungi sotib olish va sotish kurslari Crypto Osh'ning «Kurs» sahifasidagi jadvalda."
+      },
+      {
+        "q": "O'zbekistondan Binance'da USDT sotib olsa bo'ladimi?",
+        "a": "Ha, rasmiy CoinPay shlyuzi orqali (coinpay.uz/binance): 2025 yil 28 yanvardan rezidentlar Binance'ni bank kartasidan so'mda aynan shu yo'l bilan to'ldiradi. Binance P2P bo'limi rezidentlar uchun taqiqligicha qolmoqda."
+      },
+      {
+        "q": "USDT sotib olish va sotishdan soliq to'lash kerakmi?",
+        "a": "Yo'q. 2029 yil 1 yanvargacha O'zbekistonda kripto-aktivlar bilan operatsiyalar soliqqa tortilmaydi (2024 yil 18 sentyabrdagi PF-140 farmoni tahriridagi PQ-3832 qarori)."
+      },
+      {
+        "q": "USDT o'tkazish uchun qaysi tarmoqni tanlash kerak?",
+        "a": "Qabul qiluvchinikini: TRC-20, ERC-20 yoki TON. Yuboruvchi va qabul qiluvchi tarmog'i mos kelmasa, USDT yo'qolishi mumkin."
+      },
+      {
+        "q": "Keyin USDT'ni qanday sotib, so'mni yechib olaman?",
+        "a": "Yana litsenziyali provayder orqali: USDT'ni sotasiz va so'mni o'z nomingizdagi kartaga yechasiz yoki ofisda naqd olasiz. Qadamma-qadam USDT sotish haqidagi qo'llanmamizda."
+      }
+    ]
   },
   "ru": {
     "title": "Как купить USDT в Узбекистане законно: пошаговая инструкция",
@@ -42,7 +65,29 @@
       "Чего избегать: Telegram-продавцов с «слишком хорошим» курсом, людей, которые просят карту «прокрутить деньги», P2P-раздела иностранных бирж. Всё это — риск штрафа, блокировки карты или потери денег.",
       "Короткий чек-лист: провайдер лицензирован; KYC пройден; оплата со своей карты; сеть выбрана правильно; seed-фразы нет ни у кого, кроме вас."
     ],
-    "take": "Коротко: покупайте USDT только у лицензированного провайдера, сравнивайте курс и комиссию на странице «Курс» Crypto Osh и платите со своей карты. Дешёвая покупка «с рук» в итоге обходится дороже."
+    "take": "Коротко: покупайте USDT только у лицензированного провайдера, сравнивайте курс и комиссию на странице «Курс» Crypto Osh и платите со своей карты. Дешёвая покупка «с рук» в итоге обходится дороже.",
+    "faq": [
+      {
+        "q": "Где купить USDT в Узбекистане законно?",
+        "a": "Только у провайдеров с лицензией НАПП: на криптобиржах и в криптомагазинах. Сегодняшние курсы покупки и продажи у лицензированных сервисов собраны в таблице на странице «Курс» Crypto Osh."
+      },
+      {
+        "q": "Можно ли купить USDT на Binance из Узбекистана?",
+        "a": "Да, через официальный шлюз CoinPay (coinpay.uz/binance): с 28 января 2025 года резиденты пополняют Binance сумами с банковской карты именно так. Раздел Binance P2P для резидентов остаётся под запретом."
+      },
+      {
+        "q": "Нужно ли платить налог при покупке и продаже USDT?",
+        "a": "Нет. До 1 января 2029 года операции с криптоактивами в Узбекистане не облагаются налогом (постановление ПП-3832 в редакции указа УП-140 от 18 сентября 2024 года)."
+      },
+      {
+        "q": "Какую сеть выбрать для перевода USDT?",
+        "a": "Ту же, что у получателя: TRC-20, ERC-20 или TON. Если сеть отправителя и получателя не совпадает, USDT можно потерять."
+      },
+      {
+        "q": "Как потом продать USDT и вывести сумы?",
+        "a": "Тоже через лицензированного провайдера: продаёте USDT и выводите сумы на карту на своё имя или забираете наличными в офисе. По шагам это разобрано в нашем гайде о продаже USDT."
+      }
+    ]
   },
   "en": {
     "title": "How to buy USDT in Uzbekistan legally: a step-by-step guide",
@@ -58,6 +103,28 @@
       "What to avoid: Telegram sellers with a rate that is too good, people asking to use your card to move money, the P2P section of foreign exchanges. All of these risk a fine, a blocked card or lost money.",
       "Quick checklist: the provider is licensed; KYC is done; you pay from your own card; the network is right; nobody but you has your seed phrase."
     ],
-    "take": "In short: buy USDT only from a licensed provider, compare the rate and fee on the Crypto Osh Rates page, and pay from your own card. A cheap hand-to-hand deal ends up costing more."
+    "take": "In short: buy USDT only from a licensed provider, compare the rate and fee on the Crypto Osh Rates page, and pay from your own card. A cheap hand-to-hand deal ends up costing more.",
+    "faq": [
+      {
+        "q": "Where can I buy USDT legally in Uzbekistan?",
+        "a": "Only from NAPP-licensed providers: crypto exchanges and crypto shops. Today's buy and sell rates at licensed services are in the table on the Crypto Osh rates page."
+      },
+      {
+        "q": "Can I buy USDT on Binance from Uzbekistan?",
+        "a": "Yes, through the official CoinPay gateway (coinpay.uz/binance): since 28 January 2025 residents top up Binance in som by bank card this way. The Binance P2P section remains off limits for residents."
+      },
+      {
+        "q": "Do I pay tax when buying or selling USDT?",
+        "a": "No. Until 1 January 2029 crypto-asset operations in Uzbekistan are not taxed (Resolution PP-3832 as amended by Decree UP-140 of 18 September 2024)."
+      },
+      {
+        "q": "Which network should I use to send USDT?",
+        "a": "The receiver's: TRC-20, ERC-20 or TON. If the sender's and receiver's networks differ, the USDT can be lost."
+      },
+      {
+        "q": "How do I sell USDT and cash out later?",
+        "a": "Again through a licensed provider: sell the USDT and withdraw som to a card in your name, or take cash at an office. Our guide on selling USDT walks through it step by step."
+      }
+    ]
   }
 }
