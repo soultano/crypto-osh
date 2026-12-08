@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-08-kripto-birja-ozbekiston-litsenziya",
+  "date": "2026-12-08T16:26:12+05:00",
+  "tags": [
+    "qollanma",
+    "birja",
+    "napp",
+    "qonunchilik"
+  ],
+  "sources": [
+    {
+      "name": "NAPP rasmiy portali",
+      "url": "https://napp.uz"
+    },
+    {
+      "name": "O'zbekiston Respublikasi Qonunchilik ma'lumotlari milliy bazasi (lex.uz)",
+      "url": "https://lex.uz"
+    }
+  ],
+  "uz": {
+    "title": "O'zbekistonda litsenziyalangan kripto birjalar va do'konlar",
+    "summary": "O'zbekistonda qaysi kripto birja va do'konlar qonuniy ishlaydi? NAPP litsenziyasiga ega servislar, ularning farqi va xavfsiz savdo qilish qoidalari.",
+    "body": [
+      "Qaysi maydonchalar qonuniy ishlaydi? O'zbekistonda kriptovalyuta oldi-sotdisi faqat Istiqbolli loyihalar milliy agentligi (NAPP) litsenziyasiga ega provayderlar orqali amalga oshiriladi. Mamlakatda birja sifatida faoliyat yuritish huquqiga birinchi bo'lib UzNEX platformasi ega bo'lgan. Boshqa rasmiy ishtirokchilar asosan kripto-do'kon maqomida xizmat ko'rsatadi.",
+      "Kripto-birja va kripto-do'kon o'rtasida qanday farq bor? Birjada savdo to'g'ridan-to'g'ri foydalanuvchilar o'rtasida amalga oshiriladi. Narx bozor talabi va taklifi asosida shakllanadi, har bir buyurtma umumiy kotirovkalar ro'yxatida ko'rinadi. Kripto-do'konda esa vositachi sifatida kompaniyaning o'zi chiqadi: siz aktivni platforma tomonidan belgilangan qat'iy kurs bo'yicha sotib olasiz yoki sotasiz.",
+      "Litsenziyaga ega qanday do'konlar bor? Agentlik reyestrida Coinpay, Paynet Crypto, C-Base kabi chakana savdo platformalari qayd etilgan. Bu platformalar orqali mahalliy bank kartalari (Uzcard va Humo) yordamida so'mga USDT yoki bitcoin xarid qilish hamda tushgan mablag'ni kartaga yechib olish mumkin.",
+      "Chet el birjalarida savdo qilish mumkinmi? Qonun talabiga ko'ra, O'zbekiston rezidentlari kripto operatsiyalarini faqat mahalliy litsenziyaga ega provayderlar orqali bajarishi shart. Litsenziyasiz xorijiy birjalar yoki nazoratsiz P2P kanallarida savdo qilish ma'muriy javobgarlik hamda jarimalarga sabab bo'ladi.",
+      "Litsenziyani qanday tekshirish lozim? Rasmiy provayder o'z saytining pastki qismida litsenziya raqami va berilgan sanasini ko'rsatadi. Bu ma'lumotlarni napp.uz saytidagi litsenziyalangan shaxslar elektron reyestri orqali solishtirish shart. Agar platforma bu reyestrda bo'lmasa, unga pul kiritish xavflidir.",
+      "Hisob ochish uchun nimalar talab etiladi? Barcha qonuniy platformalarda shaxsni tasdiqlash (KYC) majburiy hisoblanadi. Pasport yoki ID-karta ma'lumotlarini kiritish mablag'larning xavfsizligini ta'minlaydi va bank kartalari bloklanishining oldini oladi. Bozor narxlari bilan tanishish uchun saytimizning /kurs sahifasidagi ma'lumotlarni kuzatib borishingiz mumkin."
+    ],
+    "take": "Rasmiy litsenziyaga ega platformalardan foydalanish shubhali operatsiyalar va bank kartalari bloklanishidan himoya qiladi. Savdoni boshlashdan oldin servisning NAPP reyestridagi holatini tekshirib oling."
+  },
+  "ru": {
+    "title": "Криптобиржи в Узбекистане: список лицензированных площадок",
+    "summary": "Список легальных криптобирж и крипто-магазинов в Узбекистане с лицензией НАПП. Чем они отличаются, как проверить лицензию и безопасно торговать.",
+    "body": [
+      "Какие площадки работают легально? В Узбекистане покупка и продажа крипто-активов разрешена исключительно через провайдеров услуг с лицензией Национального агентства перспективных проектов (НАПП). На биржевом рынке первой официальной площадкой стала биржа UzNEX. Другие участники рынка работают в формате крипто-магазинов.",
+      "Чем криптобиржа отличается от крипто-магазина? На бирже пользователи торгуют напрямую друг с другом через биржевой стакан, а цена актива формируется рыночным спросом и предложением. Крипто-магазин выступает прямым продавцом или покупателем: клиент совершает сделку по фиксированному курсу самого сервиса.",
+      "Какие крипто-магазины получили лицензию? В официальном реестре НАПП зарегистрированы розничные провайдеры, включая Coinpay, Paynet Crypto и C-Base. Они позволяют покупать и продавать USDT и другие монеты за сумы с карт Uzcard и Humo.",
+      "Разрешено ли торговать на зарубежных биржах? По закону резиденты Узбекистана обязаны совершать сделки только через национальных лицензированных провайдеров. Торговля на иностранных площадках без лицензии или участие в серых P2P-схемах влечет за собой административную ответственность и конфискацию активов.",
+      "Как проверить подлинность сервиса? Легальная площадка всегда указывает номер лицензии и дату выдачи на главной странице сайта. Проверить актуальность статуса можно в открытом реестре на официальном портале регулятора napp.uz.",
+      "Что требуется для регистрации? Все лицензированные платформы требуют прохождения обязательной верификации личности (KYC). Это стандартная процедура, исключающая риски грязных транзакций и последующих блокировок банковских карт. Перед сделкой сверяйте котировки на нашей странице /kurs."
+    ],
+    "take": "Торговля через лицензированные сервисы НАПП исключает риски нарваться на мошенников и получить блокировку банковских счетов. Проверяйте действующий статус компании в реестре регулятора перед каждой крупной сделкой."
+  },
+  "en": {
+    "title": "Licensed Crypto Exchanges in Uzbekistan: 2026 Guide",
+    "summary": "Which crypto exchanges and crypto shops are legal in Uzbekistan? NAPP licensed platforms, how they differ, and rules for safe trading in sums.",
+    "body": [
+      "Which platforms are legal in Uzbekistan? Cryptocurrency trading in Uzbekistan is permitted only through service providers licensed by the National Agency for Perspective Projects (NAPP). The UzNEX platform became the first licensed crypto exchange in the country. Other licensed businesses operate primarily as crypto shops.",
+      "What is the difference between an exchange and a crypto shop? On an exchange, users trade directly with each other through an order book, and prices fluctuate based on market supply and demand. In a crypto shop, the company acts as the direct counterparty, buying or selling assets at a fixed rate.",
+      "Which crypto shops hold an official license? The official NAPP registry lists retail platforms such as Coinpay, Paynet Crypto, and C-Base. These shops allow users to purchase or liquidate USDT and other coins in Uzbek sums via Uzcard and Humo bank cards.",
+      "Can residents trade on foreign platforms? Uzbekistan regulations require resident individuals to conduct crypto transactions strictly via licensed domestic providers. Trading on unlicensed international platforms or using informal P2P channels carries administrative penalties.",
+      "How to verify a provider's license? Every legitimate provider displays its NAPP license number and date of issue on its website. You can verify these credentials directly in the public registry at napp.uz before funding your account.",
+      "What is required to open an account? All licensed services enforce mandatory identity verification (KYC). This standard measure safeguards users from illicit funds and prevents bank card suspensions. Before trading, check current rates on our /kurs page."
+    ],
+    "take": "Using NAPP-licensed providers protects your capital from fraudulent schemes and bank account freezes. Always double-check the registry status of any service on the regulator website prior to sending funds."
+  }
+}

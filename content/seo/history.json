@@ -26,5 +26,36 @@
       "clicks": 4,
       "impressions": 51
     }
+  },
+  {
+    "date": "2026-12-08",
+    "changes": [
+      "override ru/about: (title kept)",
+      "override uz/about: (title kept)",
+      "override en/about: (title kept)",
+      "override uz/people: (title kept)",
+      "override ru/videos: Видео встреч и подкасты",
+      "override uz/videos: Uchrashuvlar videosi va podkastlar",
+      "new guide 2026-12-08-kripto-birja-ozbekiston-litsenziya for \"kripto birja o'zbekiston\""
+    ],
+    "articles": [
+      "2026-12-08-kripto-birja-ozbekiston-litsenziya"
+    ],
+    "totals": {
+      "clicks": 4,
+      "impressions": 51
+    },
+    "pages": {
+      "ru/about": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 2
+      },
+      "uz/about": {
+        "clicks": 0,
+        "impressions": 5,
+        "position": 4.2
+      }
+    }
   }
 ]

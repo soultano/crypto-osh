@@ -4,6 +4,11 @@
     "since": "2026-12-07",
     "description": "Uzbekistan's crypto community: daily crypto news, bitcoin and USDT prices in som, how-to guides, blockchain people and offline meetups over plov."
   },
+  "en/about": {
+    "reason": "Audit: trimmed description from 178 to 131 chars to fit search engine snippet limits.",
+    "since": "2026-12-08",
+    "description": "Community of traders and Web3 developers in Uzbekistan: offline meetups over plov, networking, and business events across Tashkent."
+  },
   "en/community": {
     "reason": "Audit: title 74 chars, truncated by Google; meaning and price kept",
     "since": "2026-12-07",
@@ -14,19 +19,46 @@
     "since": "2026-12-07",
     "description": "Сообщество криптоэнтузиастов Узбекистана: крипто-новости дня, курс биткоина и USDT в сумах, гайды, люди блокчейна и офлайн-встречи за пловом."
   },
+  "ru/about": {
+    "reason": "Аудит: сокращение description со 174 до 143 символов для корректного отображения сниппета.",
+    "since": "2026-12-08",
+    "description": "Крипто-сообщество трейдеров и web3-разработчиков Узбекистана: живые встречи за пловом, полезный нетворкинг и закрытые мероприятия для бизнеса."
+  },
   "ru/community": {
     "reason": "Аудит: title 72 символа, Google обрезает; смысл и цена сохранены",
     "since": "2026-12-07",
     "title": "Блокчейн-эксперты в Telegram, 12 000 сум в месяц"
+  },
+  "ru/videos": {
+    "reason": "Аудит: устранение дублирования описания раздела о нас и приведение длины к 138 символам.",
+    "since": "2026-12-08",
+    "title": "Видео встреч и подкасты",
+    "description": "Записи митапов, подкасты и видео Crypto Osh: выступления экспертов, обсуждения рынка криптовалют и встречи блокчейн-сообщества в Ташкенте."
   },
   "uz": {
     "reason": "Audit: description 192 simvol, Google kesadi; sayt mazmunini (yangiliklar, kurs, qo'llanmalar) aks ettirish",
     "since": "2026-12-07",
     "description": "O'zbekiston kripto hamjamiyati: kunlik kripto yangiliklar, bitcoin va USDT narxi so'mda, qo'llanmalar, blokcheyn odamlari va osh ustidagi uchrashuvlar."
   },
+  "uz/about": {
+    "reason": "Audit: description 192 belgidan 130 belgiga qisqartirildi, qidiruv tizimlari qirqib tashlamaydi.",
+    "since": "2026-12-08",
+    "description": "O'zbekiston treyderlari va web3 dasturchilari hamjamiyati: osh ustidagi jonli uchrashuvlar, networking va biznes uchun tadbirlar."
+  },
   "uz/community": {
     "reason": "Audit: title 74 simvol, Google kesadi; ma'no va narx saqlandi",
     "since": "2026-12-07",
     "title": "Blokcheyn ekspertlari Telegramda, 12 000 so'm/oy"
+  },
+  "uz/people": {
+    "reason": "Audit: description 175 belgidan 138 belgiga qisqartirildi.",
+    "since": "2026-12-08",
+    "description": "O'zbekiston blokcheyn mutaxassislari, dasturchilar va Web3 tadbirkorlari ro'yxati. Kripto Osh hamjamiyati ishtirokchilarining profillari."
+  },
+  "uz/videos": {
+    "reason": "Audit: 'Biz haqimizda' matni takrorlanishini bartaraf etish va tavsifni 137 belgiga moslash.",
+    "since": "2026-12-08",
+    "title": "Uchrashuvlar videosi va podkastlar",
+    "description": "Crypto Osh videolari, podkastlar va mitaplar yozuvlari: ekspertlar chiqishlari, O'zbekiston kripto bozori tahlili va jonli uchrashuvlar."
   }
 }
