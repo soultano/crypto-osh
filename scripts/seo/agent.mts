@@ -172,7 +172,7 @@ type Out = {
   next_ideas: string[];
 };
 
-async function think(data: string, tone: string): Promise<Out> {
+async function think(data: string, dataCompact: string, tone: string): Promise<Out> {
   const system = `You are the SEO agent of Crypto Osh (${site}), a site of the crypto community of Uzbekistan in Uzbek (main, /uz), Russian (/ru) and English (/en): daily crypto news about Uzbekistan, how-to guides, live crypto prices in sums (/kurs), USDT/UZS rates of licensed providers, people of the Uzbek blockchain scene, events.
 
 Every day you get the site's search and visitor data. Your job is to bring more people from Google and Yandex, with changes a person reviews in a pull request:
@@ -188,7 +188,7 @@ ${tone}
 
 Uzbek is Latin script. Titles are honest, without clickbait. Do not mention that you are an AI. If the data is too thin to justify a change, change nothing and say so in the report.`;
 
-  return askJson<Out>({ label: "seo", system, user: data, schema: outputSchema, effort: EFFORT, webSearch: true, maxWebSearches: 10 });
+  return askJson<Out>({ label: "seo", system, user: data, userCompact: dataCompact, schema: outputSchema, effort: EFFORT, webSearch: true, maxWebSearches: 10 });
 }
 
 // ---------- main ----------
@@ -293,7 +293,24 @@ async function main() {
   if (process.env.SEO_DRY_RUN === "1") return console.log("Dry run: data in seo-data.json");
 
   const tone = fs.readFileSync(path.join(root, "scripts", "news", "tone.md"), "utf8");
-  const out = await think(`Today's data (JSON):\n\n${JSON.stringify(data)}`, tone);
+  // Gemini's free tier takes far fewer input tokens a minute than Claude:
+  // the same data, cut to what matters most.
+  const compact = {
+    ...data,
+    searchConsole:
+      typeof data.searchConsole === "string"
+        ? data.searchConsole
+        : { ...data.searchConsole, queries: data.searchConsole.queries.slice(0, 60), pages: data.searchConsole.pages.slice(0, 30) },
+    analytics: typeof data.analytics === "string" ? data.analytics : { landings: data.analytics.landings.slice(0, 20), mostRead: data.analytics.mostRead.slice(0, 15) },
+    audit: {
+      issues: data.audit.issues.slice(0, 25),
+      pages: data.audit.pages.filter((p) => !/\/news\//.test(p.page)).slice(0, 60),
+      note: "news article pages left out to save space",
+    },
+    recentNewsTitles: data.recentNewsTitles.slice(0, 10),
+    history: data.history.slice(-10),
+  };
+  const out = await think(`Today's data (JSON):\n\n${JSON.stringify(data)}`, `Today's data (JSON, shortened):\n\n${JSON.stringify(compact)}`, tone);
 
   const changed: string[] = [];
   const changes: string[] = [];

@@ -20,6 +20,9 @@ export type Ask = {
   label: string; // "news" | "seo", for the log
   system: string;
   user: string;
+  // A shorter version of the data for Gemini, whose free tier caps input
+  // tokens per minute; Claude always gets the full one.
+  userCompact?: string;
   schema: object;
   effort: Effort;
   webSearch?: boolean; // the SEO agent looks at who ranks on top
@@ -88,7 +91,7 @@ function claudeUnavailable(e: unknown): boolean {
 }
 
 function short(e: unknown): string {
-  return String((e as Error)?.message ?? e).replace(/\s+/g, " ").slice(0, 160);
+  return String((e as Error)?.message ?? e).replace(/\s+/g, " ").slice(0, 400);
 }
 
 // ---------- Claude ----------
@@ -171,8 +174,9 @@ async function geminiModel<T>(model: string, key: string, ask: Ask): Promise<T> 
   const thinking = { low: 2048, medium: 8192, high: 24576 }[ask.effort];
   const base = {
     systemInstruction: { parts: [{ text: ask.system }] },
-    contents: [{ role: "user", parts: [{ text: ask.user }] }],
+    contents: [{ role: "user", parts: [{ text: ask.userCompact ?? ask.user }] }],
   };
+  console.log(`[${ask.label}] Gemini ${model}: prompt about ${Math.round((ask.system.length + (ask.userCompact ?? ask.user).length) / 4 / 1000)}k tokens`);
   // Best first: schema-enforced JSON with Google Search; each step down
   // drops what an older model may refuse, the schema then goes in the prompt.
   const variants = [
@@ -191,7 +195,7 @@ async function geminiModel<T>(model: string, key: string, ask: Ask): Promise<T> 
             contents: [
               {
                 role: "user",
-                parts: [{ text: `${ask.user}\n\nAnswer with one JSON object only (no markdown fence), exactly matching this JSON Schema:\n${JSON.stringify(ask.schema)}` }],
+                parts: [{ text: `${ask.userCompact ?? ask.user}\n\nAnswer with one JSON object only (no markdown fence), exactly matching this JSON Schema:\n${JSON.stringify(ask.schema)}` }],
               },
             ],
           }),
@@ -242,14 +246,18 @@ async function call(model: string, key: string, body: object): Promise<{ text: s
     const raw = await res.text();
     if (!res.ok) {
       // A short per-minute limit: wait and retry; a daily one: give up on this model.
-      if ((res.status === 429 || res.status === 503) && attempt < 4 && !/per.?day|PerDay|limit: 0/i.test(raw)) {
+      if ((res.status === 503 && attempt < 4) || (res.status === 429 && attempt < 2 && !/per.?day|PerDay|limit: 0/i.test(raw))) {
         const wait = 30_000 * (attempt + 1);
         console.log(`Gemini ${model}: ${res.status}, retrying in ${wait / 1000}s`);
         await new Promise((r) => setTimeout(r, wait));
         continue;
       }
       const quota = [...raw.matchAll(/"quotaId":\s*"([^"]+)"/g)].map((m) => m[1]).join(", ");
-      throw new HttpError(res.status, `${res.status}${quota ? ` [quota: ${quota}]` : ""} ${raw.replace(/\s+/g, " ").slice(0, 300)}`);
+      let message = raw;
+      try {
+        message = JSON.parse(raw).error?.message ?? raw;
+      } catch {}
+      throw new HttpError(res.status, `${res.status}${quota ? ` [quota: ${quota}]` : ""} ${message.replace(/\s+/g, " ").replace(/For more information.*$/, "").slice(0, 300)}`);
     }
     let text = "";
     let finish = "";
