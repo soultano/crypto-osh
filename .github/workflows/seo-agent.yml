@@ -10,7 +10,8 @@
 # Workload Identity Federation in Google Cloud project crypto-osh-seo
 # (pool "github", provider "github", allowed only for this repository) as
 # seo-agent@crypto-osh-seo.iam.gserviceaccount.com, which has read access
-# to Search Console https://www.cryptoosh.uz/ and GA4 property 561607695.
+# to Search Console https://cryptoosh.uz/ and https://www.cryptoosh.uz/
+# (both are read and merged) and GA4 property 561607695.
 # Variables (same page, "Variables" tab), all optional:
 #   GSC_SITE            e.g. sc-domain:cryptoosh.uz
 #   GA4_PROPERTY        default 561607695

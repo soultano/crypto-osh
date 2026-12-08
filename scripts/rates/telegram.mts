@@ -72,9 +72,20 @@ export function buildPost(providers: Provider[], file: { updatedAt: string | nul
   lines.push(
     "",
     "Kurslar xizmatlarning rasmiy saytlari va ilovalaridan olindi; ma'lumot uchun, investitsiya tavsiyasi emas.",
-    `👉 <a href="${site}/uz">Jadval saytda</a>`,
+    `👉 <a href="${esc(tableLink())}">Jadval saytda</a>`,
   );
   return lines.join("\n");
+}
+
+// The rates page on the site, tagged so GA4 shows channel visits under
+// Traffic acquisition (utm_source=telegram, utm_campaign=<channel>).
+export function tableLink(now = Date.now()): string {
+  const u = new URL(`${site}/uz/kurs`);
+  u.searchParams.set("utm_source", "telegram");
+  u.searchParams.set("utm_medium", "social");
+  u.searchParams.set("utm_campaign", (chat || "channel").replace(/^@/, "").replace(/[^\w-]/g, "") || "channel");
+  u.searchParams.set("utm_content", `usdt-${tashkentDay(now)}`);
+  return u.toString();
 }
 
 const tashkentDay = (t: number | string) => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tashkent" }).format(new Date(t));
@@ -113,7 +124,13 @@ async function main() {
   const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({ chat_id: chat, text, parse_mode: "HTML", link_preview_options: { is_disabled: true } }),
+    body: JSON.stringify({
+      chat_id: chat,
+      text,
+      parse_mode: "HTML",
+      link_preview_options: { is_disabled: true },
+      reply_markup: { inline_keyboard: [[{ text: "📊 Barcha kurslar — cryptoosh.uz", url: tableLink() }]] },
+    }),
   });
   const body = (await res.json()) as { ok: boolean; description?: string };
   if (!body.ok) throw new Error(`Telegram: ${body.description}`);

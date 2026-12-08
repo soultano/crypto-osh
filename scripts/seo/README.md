@@ -12,7 +12,7 @@
 
 ## Доступ к Search Console и GA4 (уже настроен)
 
-Ключей нет. Запуск в GitHub Actions входит в Google через Workload Identity Federation: проект Google Cloud `crypto-osh-seo`, пул `github`, провайдер `github`, пускает только репозиторий `soultano/crypto-osh`. Агент работает как сервисный аккаунт `seo-agent@crypto-osh-seo.iam.gserviceaccount.com`. У него доступ «Ограниченный» к ресурсу Search Console `https://www.cryptoosh.uz/` и роль «Читатель» в GA4 (ресурс 561607695). Чтобы отключить агенту Google, удали этот аккаунт в Search Console и GA4.
+Ключей нет. Запуск в GitHub Actions входит в Google через Workload Identity Federation: проект Google Cloud `crypto-osh-seo`, пул `github`, провайдер `github`, пускает только репозиторий `soultano/crypto-osh`. Агент работает как сервисный аккаунт `seo-agent@crypto-osh-seo.iam.gserviceaccount.com`. У него доступ к двум ресурсам Search Console: `https://cryptoosh.uz/` (там история до 7 декабря 2026, когда канонический адрес сайта был без www) и `https://www.cryptoosh.uz/` (новые данные). Агент читает оба и складывает строки по одной странице, приводя адреса к www и роль «Читатель» в GA4 (ресурс 561607695). Чтобы отключить агенту Google, удали этот аккаунт в Search Console и GA4.
 
 ## Режим PR
 
