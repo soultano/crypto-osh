@@ -1,0 +1,57 @@
+{
+  "slug": "2026-12-08-bitcoin-developers-propose-post-quantum-upgrade",
+  "date": "2026-12-08T15:46:46+05:00",
+  "tags": [
+    "bitcoin",
+    "cryptography",
+    "security"
+  ],
+  "sources": [
+    {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"
+    },
+    {
+      "name": "The Defiant",
+      "url": "https://thedefiant.io/news/security/chainlink-targets-2027-for-post-quantum-security-rollout"
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets"
+    }
+  ],
+  "uz": {
+    "title": "Bitcoin dasturchilari tarmoqni kvant xavfidan himoyalash rejasini taqdim etdi",
+    "summary": "Bitcoin dasturchilari tarmoqni kvant hujumlaridan asrash rejasini taqdim etdi, BitTorrent yaratuvchisi esa raqamli imzolarni 41 foizga qisqartirish yo'lini taklif qildi.",
+    "body": [
+      "Dasturchilar e'lon qilgan yangilanish loyihasi SHRINCS imzo sxemasi va P-521 elliptik egri chizig'iga asoslanadi. Bu taklif tarmoqdagi kalitlarni kelajakda kvant kompyuterlari buza olmaydigan himoyaga o'tkazishni ko'zlaydi. Hujjat mualliflari tarmoq asoschisi bilan bog'liq qadimiy hamyonlardagi tangalarni muzlatish yoki yoqib yuborish masalasida aniq to'xtamga kelmadi.",
+      "BitTorrent yaratuvchisi Brem Koen yangi imzolar hajmini 5 777 baytdan 3 429 baytgacha qisqartirish yechimini ko'rsatdi. Koenning hisobiga ko'ra, imzo hajmining 41 foizga kichrayishi o'tkazmalarni imzolash va tasdiqlash xarajatlarini oshirmaydi, bu esa tarmoq tugunlariga ortiqcha yuk tushishining oldini oladi.",
+      "Sohadagi yirik kompaniyalar yangilanishni qo'llab-quvvatlash uchun resurs ajratishini bildirdi. Shu bilan birga, Chainlink tarmog'i ham 2027-yilgacha o'z tizimiga kvantga chidamli algoritmlarni kiritishini ma'lum qildi."
+    ],
+    "take": "O'zbekistondagi bitcoin egalari hozircha shaxsiy hamyonlaridagi mablag'ni shoshilinch ko'chirishi shart emas. Yangi xavfsizlik qoidalari to'liq tasdiqlangach, rasmiy dasturlar o'zi yangilanish orqali yangi turdagi manzillarni yaratishni taklif qiladi. Asosiysi, turli soxta xabarlarga aldanib, tangalarni tekshirilmagan xizmatlarga o'tkazmaslik kerak."
+  },
+  "ru": {
+    "title": "Разработчики Биткоина предложили план защиты сети от квантовых компьютеров",
+    "summary": "Разработчики Биткоина представили план перехода на постквантовую защиту, а создатель BitTorrent предложил сжать новые цифровые подписи на 41 процент.",
+    "body": [
+      "Разработчики сети опубликовали черновик обновления для защиты от будущих квантовых угроз. В основу предложения легла схема подписей SHRINCS с возможностью задействовать эллиптическую кривую P-521. Авторы инициативы не стали занимать позицию по спорному вопросу о том, нужно ли сжигать или блокировать старые неактивные монеты, которые связывают с создателем сети Сатоши Накамото.",
+      "Создатель BitTorrent Брэм Коэн предложил способ уменьшить размер таких цифровых подписей с 5 777 до 3 429 байтов. По его расчетам, сокращение веса на 41 процент не потребует дополнительных затрат на проверку или отправку переводов, что позволит узлам сети работать без перегрузки каналов.",
+      "Крупные компании криптоиндустрии пообещали техническую поддержку этой инициативе. Сеть оракулов Chainlink также сообщила о планах внедрить устойчивые к квантовым вычислениям алгоритмы к 2027 году."
+    ],
+    "take": "Владельцам биткоина в Узбекистане сейчас ничего делать со своими монетами не нужно. Когда разработчики закончат тесты и выпустят обновления клиентских программ, кошельки сами предложат перевести баланс на новые адреса. Главное сейчас — не реагировать на сообщения сомнительных каналов, предлагающих «срочно защитить» криптовалюту через сторонние сервисы."
+  },
+  "en": {
+    "title": "Bitcoin developers propose post-quantum upgrade with smaller signatures",
+    "summary": "Bitcoin developers proposed a network upgrade to protect against future quantum attacks, while BitTorrent creator Bram Cohen offered a method to cut signature sizes by 41 percent.",
+    "body": [
+      "Developers published details of a transition to post-quantum cryptography, built around the SHRINCS signature scheme and an optional P-521 elliptic curve. The proposal aims to replace vulnerable cryptographic algorithms before quantum hardware can break them. The authors took no stance on whether dormant coins linked to Satoshi should ever be burned or frozen.",
+      "BitTorrent creator Bram Cohen submitted a design that reduces the proposed post-quantum signature size from 5,777 bytes to 3,429 bytes. Cohen said the 41 percent reduction works without increasing the computational cost of creating or verifying transactions, which keeps node bandwidth manageable.",
+      "Major industry firms pledged technical backing for the security upgrade. In parallel, oracle network Chainlink announced plans to roll out quantum-resistant algorithms across its infrastructure by 2027."
+    ],
+    "take": "Uzbekistan users holding bitcoin in cold storage or non-custodial wallets do not need to rush to transfer funds today. Once these cryptographic standards are approved and merged into core software, legitimate wallet providers will release updates that generate the new addresses. The sensible step is to wait for official releases from verified wallet developers instead of trusting third-party migration tools."
+  }
+}
