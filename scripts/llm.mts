@@ -32,6 +32,10 @@ export type Ask = {
 };
 
 const CLAUDE_MODEL = "claude-opus-5-5";
+
+// How the last askJson was answered, so a caller can hold back work that
+// needs fresh facts from the web when the answer came without a search.
+export const lastAnswer: { provider: "anthropic" | "gemini" | ""; model: string; webSearch: boolean } = { provider: "", model: "", webSearch: false };
 // Google renames and retires models often, so unless GEMINI_MODEL is set the
 // list comes from the API itself: Pro (rarely on the free tier, fails fast),
 // then the newest Flash, then Flash-Lite.
@@ -134,6 +138,7 @@ async function claude<T>(ask: Ask): Promise<T> {
     if (msg.stop_reason === "refusal") throw new Error("Claude declined the request");
     if (msg.stop_reason === "max_tokens") throw new Error("Claude ran out of output tokens");
     const text = msg.content.map((b) => (b.type === "text" ? b.text : "")).join("");
+    Object.assign(lastAnswer, { provider: "anthropic", model: CLAUDE_MODEL, webSearch: !!ask.webSearch });
     return JSON.parse(text) as T;
   }
   throw new Error("Claude did not finish in 6 turns");
@@ -227,7 +232,9 @@ async function geminiModel<T>(model: string, key: string, ask: Ask): Promise<T> 
     try {
       const out = await call(model, key, body);
       console.log(`[${ask.label}] Gemini ${model} (search ${v.search ? "on" : "off"}, schema ${v.schema ? "enforced" : "in prompt"}): tokens in ${out.usage?.promptTokenCount ?? "?"}, out ${out.usage?.candidatesTokenCount ?? "?"}, free tier`);
-      return parseJson<T>(out.text);
+      const parsed = parseJson<T>(out.text);
+      Object.assign(lastAnswer, { provider: "gemini", model, webSearch: v.search });
+      return parsed;
     } catch (e) {
       last = e;
       // Google Search grounding has its own, smaller free quota: a 429
