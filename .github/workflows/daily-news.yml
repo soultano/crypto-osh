@@ -7,10 +7,14 @@
 # The two GitHub schedules, 06:17 and 09:41 Tashkent, stay as a backup. The script does nothing
 # when today's story is already published, so the channel never gets two.
 # Secrets (repo → Settings → Secrets and variables → Actions):
-#   ANTHROPIC_API_KEY       required
+#   ANTHROPIC_API_KEY       Claude (paid), used first
+#   GEMINI_API_KEY          free Google Gemini key (aistudio.google.com/apikey),
+#                           used when Claude is out of credit (scripts/llm.mts)
 #   TELEGRAM_BOT_TOKEN      optional, for posting to the channel
 #   TELEGRAM_NEWS_CHAT_ID   optional, e.g. @soulweb or -100…
-# Variable (same page, "Variables" tab):
+# Variables (same page, "Variables" tab):
+#   LLM_PROVIDER            optional, auto (default) | anthropic | gemini
+#   GEMINI_MODEL            optional, e.g. gemini-flash-latest
 #   TELEGRAM_NEWS_LANG      optional, uz | ru | en (default uz)
 #   NEWS_EFFORT             optional, low | medium | high (default medium)
 name: Daily news
@@ -48,6 +52,9 @@ jobs:
       - name: Write today's news
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           NEWS_MIN: ${{ inputs.count }}
           NEWS_MAX: ${{ inputs.count }}
           NEWS_FORCE: ${{ inputs.count != '' && '1' || '' }}
