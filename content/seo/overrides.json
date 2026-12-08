@@ -14,6 +14,12 @@
     "since": "2026-12-07",
     "title": "Blockchain experts on Telegram, 12,000 UZS/month"
   },
+  "en/news/2026-12-08-bitcoin-developers-propose-post-quantum-upgrade": {
+    "reason": "Audit: title was 84 characters. Trimmed to 56 characters.",
+    "since": "2026-12-08",
+    "title": "Bitcoin Developers Propose Post-Quantum Security Upgrade",
+    "description": "Bitcoin core developers proposed a network upgrade to protect funds from future quantum computing attacks. Key technical updates."
+  },
   "en/videos": {
     "reason": "Audit: shortened description to 142 chars to prevent Google truncation.",
     "since": "2026-12-08",
@@ -34,6 +40,18 @@
     "reason": "Аудит: title 72 символа, Google обрезает; смысл и цена сохранены",
     "since": "2026-12-07",
     "title": "Блокчейн-эксперты в Telegram, 12 000 сум в месяц"
+  },
+  "ru/news/2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses": {
+    "reason": "Аудит: заголовок 77 символов обрезался в Google. Сокращен до 52 символов.",
+    "since": "2026-12-08",
+    "title": "Binance перевела биткоины на $15 млрд на новые адреса",
+    "description": "Криптобиржа Binance переместила 15 миллиардов долларов в биткоинах на новые холодные кошельки для повышения безопасности пользователей."
+  },
+  "ru/news/2026-12-08-bitcoin-developers-propose-post-quantum-upgrade": {
+    "reason": "Аудит: заголовок 87 символов. Сокращен до 53 символов.",
+    "since": "2026-12-08",
+    "title": "Разработчики Биткоина предложили квантовую защиту сети",
+    "description": "Разработчики Bitcoin представили план обновления сети для защиты от взлома квантовыми компьютерами. Разбор технических подробностей."
   },
   "ru/videos": {
     "reason": "Аудит: устранение дублирования описания раздела о нас и приведение длины к 138 символам.",
@@ -61,6 +79,24 @@
     "since": "2026-12-08",
     "title": "Bitcoin va USDT narxi so'mda bugun",
     "description": "Bitcoin, USDT va boshqa kriptovalyutalarning O'zbekistondagi bugungi narxi. Litsenziyalangan provayderlar kurslari va kalkulyator."
+  },
+  "uz/news/2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses": {
+    "reason": "Аудит: заголовок 90 символов. Сокращен до 58 символов.",
+    "since": "2026-12-08",
+    "title": "Binance $15 mlrdlik bitcoinlarni yangi manzillarga ko'chirdi",
+    "description": "Binance kriptobirjasi foydalanuvchilar xavfsizligini oshirish uchun 15 milliard dollarlik bitcoinlarni yangi hamyonlarga ko'chirdi."
+  },
+  "uz/news/2026-12-08-bitcoin-developers-propose-post-quantum-upgrade": {
+    "reason": "Аудит: заголовок 90 символов. Сокращен до 57 символов.",
+    "since": "2026-12-08",
+    "title": "Bitcoin dasturchilari kvant himoyasi rejasini taklif qildi",
+    "description": "Bitcoin tarmog'ini kvant kompyuterlari buzishidan saqlash uchun yangilanish rejasi e'lon qilindi. Tafsilotlar va O'zbekiston uchun ma'nosi."
+  },
+  "uz/news/2026-12-08-usdt-qanday-sotiladi-kartaga": {
+    "reason": "Аудит: заголовок был 73 символа. Сокращен до 55 символов для устранения обрезки в выдаче.",
+    "since": "2026-12-08",
+    "title": "USDT-ni so'm kartasiga yechish va sotish: 2026 qoidalari",
+    "description": "O'zbekistonda USDT-ni so'm kartasiga qonuniy yechib olish va sotish bo'yicha yo'riqnoma: litsenziyalangan provayderlar va P2P xatarlari."
   },
   "uz/people": {
     "reason": "Audit: description 175 belgidan 138 belgiga qisqartirildi.",

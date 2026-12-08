@@ -69,5 +69,21 @@
       "clicks": 4,
       "impressions": 51
     }
+  },
+  {
+    "date": "2026-12-08",
+    "changes": [
+      "override uz/news/2026-12-08-usdt-qanday-sotiladi-kartaga: USDT-ni so'm kartasiga yechish va sotish: 2026 qoidalari",
+      "override ru/news/2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses: Binance перевела биткоины на $15 млрд на новые адреса",
+      "override uz/news/2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses: Binance $15 mlrdlik bitcoinlarni yangi manzillarga ko'chirdi",
+      "override ru/news/2026-12-08-bitcoin-developers-propose-post-quantum-upgrade: Разработчики Биткоина предложили квантовую защиту сети",
+      "override uz/news/2026-12-08-bitcoin-developers-propose-post-quantum-upgrade: Bitcoin dasturchilari kvant himoyasi rejasini taklif qildi",
+      "override en/news/2026-12-08-bitcoin-developers-propose-post-quantum-upgrade: Bitcoin Developers Propose Post-Quantum Security Upgrade"
+    ],
+    "articles": [],
+    "totals": {
+      "clicks": 4,
+      "impressions": 51
+    }
   }
 ]
