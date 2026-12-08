@@ -1,0 +1,242 @@
+// One switch for the AI that writes the news and runs the SEO agent.
+//
+// LLM_PROVIDER (repo variable), default "auto":
+//   auto       Claude first; if the Anthropic account is out of credit, the
+//              key is missing or rejected, or the API is overloaded, the
+//              same request goes to Google Gemini (free tier).
+//   anthropic  Claude only (the old behaviour).
+//   gemini     Gemini only.
+//
+// Gemini needs GEMINI_API_KEY (a free key from https://aistudio.google.com/apikey,
+// project without billing = free tier, nothing is ever charged).
+// GEMINI_MODEL picks the model; by default the best one the key may use is
+// tried first and the next one on a quota/availability error.
+
+import Anthropic from "@anthropic-ai/sdk";
+
+export type Effort = "low" | "medium" | "high";
+
+export type Ask = {
+  label: string; // "news" | "seo", for the log
+  system: string;
+  user: string;
+  schema: object;
+  effort: Effort;
+  webSearch?: boolean; // the SEO agent looks at who ranks on top
+  maxWebSearches?: number;
+};
+
+const CLAUDE_MODEL = "claude-opus-5-5";
+const GEMINI_MODELS = (process.env.GEMINI_MODEL || "gemini-pro-latest,gemini-flash-latest,gemini-2.5-flash")
+  .split(",")
+  .map((s) => s.trim())
+  .filter(Boolean);
+
+export async function askJson<T>(ask: Ask): Promise<T> {
+  const mode = (process.env.LLM_PROVIDER || "auto").toLowerCase();
+  const hasClaude = !!process.env.ANTHROPIC_API_KEY;
+  const hasGemini = !!process.env.GEMINI_API_KEY;
+
+  if (mode === "gemini") return gemini<T>(ask);
+  if (mode === "anthropic") return claude<T>(ask);
+
+  if (hasClaude) {
+    try {
+      return await claude<T>(ask);
+    } catch (e) {
+      if (!hasGemini || !claudeUnavailable(e)) throw e;
+      console.log(`Claude unavailable (${short(e)}); switching to Gemini.`);
+    }
+  }
+  if (hasGemini) return gemini<T>(ask);
+  throw new Error("No AI provider: set ANTHROPIC_API_KEY or GEMINI_API_KEY");
+}
+
+// Out of credit, bad key, rate/overload: errors the other provider fixes.
+function claudeUnavailable(e: unknown): boolean {
+  const status = (e as { status?: number })?.status;
+  const text = String((e as Error)?.message ?? e);
+  return (
+    /credit balance|billing|quota|overloaded|rate.?limit/i.test(text) ||
+    status === 401 ||
+    status === 402 ||
+    status === 403 ||
+    status === 429 ||
+    status === 529 ||
+    (status !== undefined && status >= 500)
+  );
+}
+
+function short(e: unknown): string {
+  return String((e as Error)?.message ?? e).replace(/\s+/g, " ").slice(0, 160);
+}
+
+// ---------- Claude ----------
+
+async function claude<T>(ask: Ask): Promise<T> {
+  const client = new Anthropic();
+  const messages: Anthropic.Beta.BetaMessageParam[] = [{ role: "user", content: ask.user }];
+  for (let turn = 0; turn < 6; turn++) {
+    const stream = client.beta.messages.stream({
+      model: CLAUDE_MODEL,
+      max_tokens: 64000,
+      betas: ["server-side-fallback-2026-07-01"],
+      fallbacks: "default",
+      thinking: { type: "adaptive" },
+      output_config: { effort: ask.effort, format: { type: "json_schema", schema: ask.schema } },
+      ...(ask.webSearch
+        ? {
+            tools: [
+              {
+                type: "web_search_20260318",
+                name: "web_search",
+                max_uses: ask.maxWebSearches ?? 10,
+                // No user_location: the API does not accept country UZ.
+              },
+            ],
+          }
+        : {}),
+      system: ask.system,
+      messages,
+    } as Parameters<typeof client.beta.messages.stream>[0]);
+    const msg = await stream.finalMessage();
+    const cost = (msg.usage.input_tokens * 4 + msg.usage.output_tokens * 20) / 1e6; // Opus 5.5: $4 / $20 per MTok
+    console.log(`[${ask.label}] Claude tokens: in ${msg.usage.input_tokens}, out ${msg.usage.output_tokens}, effort ${ask.effort}, about $${cost.toFixed(3)}`);
+    if (msg.stop_reason === "pause_turn") {
+      messages.push({ role: "assistant", content: msg.content });
+      continue;
+    }
+    if (msg.stop_reason === "refusal") throw new Error("Claude declined the request");
+    if (msg.stop_reason === "max_tokens") throw new Error("Claude ran out of output tokens");
+    const text = msg.content.map((b) => (b.type === "text" ? b.text : "")).join("");
+    return JSON.parse(text) as T;
+  }
+  throw new Error("Claude did not finish in 6 turns");
+}
+
+// ---------- Gemini ----------
+
+class HttpError extends Error {
+  status: number;
+  constructor(status: number, message: string) {
+    super(message);
+    this.status = status;
+  }
+}
+
+const API = "https://generativelanguage.googleapis.com/v1beta";
+
+async function gemini<T>(ask: Ask): Promise<T> {
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) throw new Error("GEMINI_API_KEY is not set");
+  let last: unknown;
+  for (const model of GEMINI_MODELS) {
+    try {
+      return await geminiModel<T>(model, key, ask);
+    } catch (e) {
+      last = e;
+      const status = (e as HttpError).status;
+      // 404: no such model; 403/429: not on this key's free tier or out of today's quota; 5xx: busy.
+      if (status === 404 || status === 403 || status === 429 || status >= 500 || e instanceof SyntaxError || /empty answer/.test(String(e))) {
+        console.log(`[${ask.label}] Gemini ${model}: ${short(e)}; trying the next model.`);
+        continue;
+      }
+      throw e;
+    }
+  }
+  throw last;
+}
+
+async function geminiModel<T>(model: string, key: string, ask: Ask): Promise<T> {
+  const thinking = { low: 2048, medium: 8192, high: 24576 }[ask.effort];
+  const base = {
+    systemInstruction: { parts: [{ text: ask.system }] },
+    contents: [{ role: "user", parts: [{ text: ask.user }] }],
+  };
+  // Best first: schema-enforced JSON with Google Search; each step down
+  // drops what an older model may refuse, the schema then goes in the prompt.
+  const variants = [
+    { search: !!ask.webSearch, schema: true },
+    { search: !!ask.webSearch, schema: false },
+    { search: false, schema: true },
+  ].filter((v, i, a) => a.findIndex((w) => w.search === v.search && w.schema === v.schema) === i);
+
+  let last: unknown;
+  for (const v of variants) {
+    const body = {
+      ...base,
+      ...(v.schema
+        ? {}
+        : {
+            contents: [
+              {
+                role: "user",
+                parts: [{ text: `${ask.user}\n\nAnswer with one JSON object only (no markdown fence), exactly matching this JSON Schema:\n${JSON.stringify(ask.schema)}` }],
+              },
+            ],
+          }),
+      ...(v.search ? { tools: [{ google_search: {} }] } : {}),
+      generationConfig: {
+        temperature: 0.7,
+        maxOutputTokens: 65536,
+        thinkingConfig: { thinkingBudget: thinking },
+        ...(v.schema ? { responseMimeType: "application/json", responseJsonSchema: ask.schema } : v.search ? {} : { responseMimeType: "application/json" }),
+      },
+    };
+    try {
+      const out = await call(model, key, body);
+      console.log(`[${ask.label}] Gemini ${model} (search ${v.search ? "on" : "off"}, schema ${v.schema ? "enforced" : "in prompt"}): tokens in ${out.usage?.promptTokenCount ?? "?"}, out ${out.usage?.candidatesTokenCount ?? "?"}, free tier`);
+      return parseJson<T>(out.text);
+    } catch (e) {
+      last = e;
+      if ((e as HttpError).status === 400 && !/API_KEY_INVALID|API key not valid/.test(String(e))) {
+        console.log(`[${ask.label}] Gemini ${model} refused this request shape (${short(e)}); simplifying.`);
+        continue;
+      }
+      throw e;
+    }
+  }
+  throw last;
+}
+
+async function call(model: string, key: string, body: object): Promise<{ text: string; usage?: { promptTokenCount?: number; candidatesTokenCount?: number } }> {
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(`${API}/models/${model}:generateContent`, {
+      method: "POST",
+      headers: { "content-type": "application/json", "x-goog-api-key": key },
+      body: JSON.stringify(body),
+      signal: AbortSignal.timeout(600_000),
+    });
+    const raw = await res.text();
+    if (!res.ok) {
+      // A short per-minute limit: wait and retry; a daily one: give up on this model.
+      if ((res.status === 429 || res.status === 503) && attempt < 2 && !/per.?day|PerDay|limit: 0/i.test(raw)) {
+        const wait = 20_000 * (attempt + 1);
+        console.log(`Gemini ${model}: ${res.status}, retrying in ${wait / 1000}s`);
+        await new Promise((r) => setTimeout(r, wait));
+        continue;
+      }
+      throw new HttpError(res.status, `${res.status} ${raw.replace(/\s+/g, " ").slice(0, 300)}`);
+    }
+    const data = JSON.parse(raw);
+    const cand = data.candidates?.[0];
+    const text = (cand?.content?.parts ?? [])
+      .filter((p: { thought?: boolean; text?: string }) => !p.thought && typeof p.text === "string")
+      .map((p: { text: string }) => p.text)
+      .join("");
+    if (!text) throw new Error(`Gemini ${model} gave an empty answer (finish: ${cand?.finishReason ?? data.promptFeedback?.blockReason ?? "?"})`);
+    return { text, usage: data.usageMetadata };
+  }
+}
+
+function parseJson<T>(text: string): T {
+  const t = text.trim().replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, "");
+  try {
+    return JSON.parse(t) as T;
+  } catch {
+    const a = t.indexOf("{");
+    const b = t.lastIndexOf("}");
+    if (a >= 0 && b > a) return JSON.parse(t.slice(a, b + 1)) as T;
+    throw new SyntaxError(`Not JSON: ${t.slice(0, 200)}`);
+  }
+}

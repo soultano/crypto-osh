@@ -24,13 +24,13 @@
 // 4. content/seo/history.json keeps what was changed and the numbers on
 //    that day, so the next runs can judge whether a change worked.
 //
-// Run: ANTHROPIC_API_KEY=... node scripts/seo/agent.mts
+// Run: ANTHROPIC_API_KEY=... and/or GEMINI_API_KEY=... node scripts/seo/agent.mts
 // Env: GOOGLE_SA_JSON, GSC_SITE, GA4_PROPERTY (see google.mts), SITE_URL
 // (default https://www.cryptoosh.uz), SEO_EFFORT (low | medium | high,
 // default high), SEO_NEW_ARTICLES (0–2, default 1), SEO_DRY_RUN=1 to only
 // collect the data into seo-data.json.
 
-import Anthropic from "@anthropic-ai/sdk";
+import { askJson } from "../llm.mts";
 import fs from "node:fs";
 import path from "node:path";
 import { auditSite, suggestions } from "./audit.mts";
@@ -43,7 +43,6 @@ const overridesPath = path.join(root, "content", "seo", "overrides.json");
 const historyPath = path.join(root, "content", "seo", "history.json");
 const reportPath = path.join(root, "seo-report.md");
 const changedPath = path.join(root, "seo-changed.json");
-const MODEL = "claude-opus-5-5";
 const EFFORT = (["low", "medium", "high"] as const).find((e) => e === process.env.SEO_EFFORT) ?? "high";
 const NEW_ARTICLES = Math.max(0, Math.min(2, Number(process.env.SEO_NEW_ARTICLES ?? 1) || 0));
 
@@ -103,7 +102,7 @@ function byPage(rows: GscRow[]): Map<string, { clicks: number; impressions: numb
   return new Map([...m].map(([k, e]) => [k, { clicks: e.clicks, impressions: e.impressions, position: e.impressions ? e.posSum / e.impressions : 0, queries: e.queries }]));
 }
 
-// ---------- Claude ----------
+// ---------- AI (Claude, or free Gemini as fallback: scripts/llm.mts) ----------
 
 const textSchema = {
   type: "object",
@@ -174,7 +173,6 @@ type Out = {
 };
 
 async function think(data: string, tone: string): Promise<Out> {
-  const client = new Anthropic();
   const system = `You are the SEO agent of Crypto Osh (${site}), a site of the crypto community of Uzbekistan in Uzbek (main, /uz), Russian (/ru) and English (/en): daily crypto news about Uzbekistan, how-to guides, live crypto prices in sums (/kurs), USDT/UZS rates of licensed providers, people of the Uzbek blockchain scene, events.
 
 Every day you get the site's search and visitor data. Your job is to bring more people from Google and Yandex, with changes a person reviews in a pull request:
@@ -190,40 +188,7 @@ ${tone}
 
 Uzbek is Latin script. Titles are honest, without clickbait. Do not mention that you are an AI. If the data is too thin to justify a change, change nothing and say so in the report.`;
 
-  const messages: Anthropic.Beta.BetaMessageParam[] = [{ role: "user", content: data }];
-  for (let turn = 0; turn < 6; turn++) {
-    const stream = client.beta.messages.stream({
-      model: MODEL,
-      max_tokens: 64000,
-      betas: ["server-side-fallback-2026-07-01"],
-      fallbacks: "default",
-      thinking: { type: "adaptive" },
-      output_config: { effort: EFFORT, format: { type: "json_schema", schema: outputSchema } },
-      tools: [
-        {
-          type: "web_search_20260318",
-          name: "web_search",
-          max_uses: 10,
-          // No user_location: the API does not accept country UZ. The prompt
-          // asks for results as seen from Uzbekistan instead.
-        },
-      ],
-      system,
-      messages,
-    } as Parameters<typeof client.beta.messages.stream>[0]);
-    const msg = await stream.finalMessage();
-    const cost = (msg.usage.input_tokens * 4 + msg.usage.output_tokens * 20) / 1e6;
-    console.log(`tokens: in ${msg.usage.input_tokens}, out ${msg.usage.output_tokens}, effort ${EFFORT}, about $${cost.toFixed(3)}`);
-    if (msg.stop_reason === "pause_turn") {
-      messages.push({ role: "assistant", content: msg.content });
-      continue;
-    }
-    if (msg.stop_reason === "refusal") throw new Error("Claude declined the request");
-    if (msg.stop_reason === "max_tokens") throw new Error("Claude ran out of output tokens");
-    const text = msg.content.map((b) => (b.type === "text" ? b.text : "")).join("");
-    return JSON.parse(text) as Out;
-  }
-  throw new Error("Claude did not finish in 6 turns");
+  return askJson<Out>({ label: "seo", system, user: data, schema: outputSchema, effort: EFFORT, webSearch: true, maxWebSearches: 10 });
 }
 
 // ---------- main ----------

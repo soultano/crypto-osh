@@ -20,11 +20,11 @@
 // 4. Writes content/articles/<slug>.json and lists the new slugs in
 //    news-new.json for the Telegram step.
 //
-// Run: ANTHROPIC_API_KEY=... node scripts/news/generate.mts
+// Run: ANTHROPIC_API_KEY=... and/or GEMINI_API_KEY=... node scripts/news/generate.mts
 // Env: NEWS_MIN (default 1), NEWS_MAX (default 1), NEWS_FORCE=1, NEWS_DRY_RUN=1 to only
 // print the ranked candidates without calling Claude.
 
-import Anthropic from "@anthropic-ai/sdk";
+import { askJson } from "../llm.mts";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -36,7 +36,6 @@ const outList = path.join(root, "news-new.json");
 const MIN = clampInt(process.env.NEWS_MIN, 1, 1, 10);
 const MAX = clampInt(process.env.NEWS_MAX, 1, MIN, 10);
 const WINDOW_HOURS = 36;
-const MODEL = "claude-opus-5-5";
 // Thinking depth: low | medium (default) | high. Lower is cheaper; set the
 // NEWS_EFFORT repo variable to change it without a code change.
 const EFFORTS = ["low", "medium", "high"] as const;
@@ -247,7 +246,7 @@ function existing(): Article[] {
     .filter((a): a is Article => !!a);
 }
 
-// ---------- Claude ----------
+// ---------- AI (Claude, or free Gemini as fallback: scripts/llm.mts) ----------
 
 const textSchema = {
   type: "object",
@@ -304,8 +303,6 @@ function describe(candidates: Cluster[]): string {
 }
 
 async function write(local: Cluster[], region: Cluster[], world: Cluster[], recentTitles: string[], tone: string): Promise<Out> {
-  const client = new Anthropic();
-
   const system = `You write the daily crypto news for Crypto Osh (cryptoosh.uz), a community of crypto people in Uzbekistan. Our readers want news about Uzbekistan first, then about our Central Asian neighbours. World crypto news is written only on a day without a regional story, and always explains what it means for people in Uzbekistan. Follow this tone of voice guide exactly; it is written in Russian by the founder:\n\n${tone}`;
 
   const user = `Today is ${new Date().toISOString().slice(0, 10)}. Below are today's candidate stories, grouped by story, in three lists: Uzbekistan; Central Asia (Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan); and world crypto media. "outlets" is how many different outlets covered it: that is our measure of popularity.
@@ -332,23 +329,7 @@ World candidates:
 
 ${describe(world) || "(none today)"}`;
 
-  const stream = client.beta.messages.stream({
-    model: MODEL,
-    max_tokens: 64000,
-    betas: ["server-side-fallback-2026-07-01"],
-    fallbacks: "default",
-    thinking: { type: "adaptive" },
-    output_config: { effort: EFFORT, format: { type: "json_schema", schema: outputSchema } },
-    system,
-    messages: [{ role: "user", content: user }],
-  });
-  const msg = await stream.finalMessage();
-  if (msg.stop_reason === "refusal") throw new Error("Claude declined the request");
-  if (msg.stop_reason === "max_tokens") throw new Error("Claude ran out of output tokens");
-  const text = msg.content.map((b) => (b.type === "text" ? b.text : "")).join("");
-  const cost = (msg.usage.input_tokens * 4 + msg.usage.output_tokens * 20) / 1e6; // Opus 5.5: $4 / $20 per MTok
-  console.log(`tokens: in ${msg.usage.input_tokens}, out ${msg.usage.output_tokens}, effort ${EFFORT}, about $${cost.toFixed(3)}`);
-  return JSON.parse(text) as Out;
+  return askJson<Out>({ label: "news", system, user, schema: outputSchema, effort: EFFORT });
 }
 
 // ---------- main ----------

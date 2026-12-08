@@ -5,7 +5,8 @@
 # one new guide in uz/ru/en. The report is the PR description.
 #
 # Secrets (repo → Settings → Secrets and variables → Actions):
-#   ANTHROPIC_API_KEY   required (already set for the news)
+#   ANTHROPIC_API_KEY   Claude (paid), used first
+#   GEMINI_API_KEY      free Gemini key, fallback when Claude is out of credit
 # Google (Search Console + GA4) needs no secret: the job signs in through
 # Workload Identity Federation in Google Cloud project crypto-osh-seo
 # (pool "github", provider "github", allowed only for this repository) as
@@ -13,6 +14,8 @@
 # to Search Console https://cryptoosh.uz/ and https://www.cryptoosh.uz/
 # (both are read and merged) and GA4 property 561607695.
 # Variables (same page, "Variables" tab), all optional:
+#   LLM_PROVIDER        auto (default: Claude, Gemini on a billing error) | anthropic | gemini
+#   GEMINI_MODEL        e.g. gemini-flash-latest (default: best the key may use)
 #   GSC_SITE            e.g. sc-domain:cryptoosh.uz
 #   GA4_PROPERTY        default 561607695
 #   SEO_EFFORT          low | medium | high (default high)
@@ -76,6 +79,9 @@ jobs:
       - name: Run the SEO agent
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GOOGLE_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
           GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
           GSC_SITE: ${{ vars.GSC_SITE }}
