@@ -27,10 +27,30 @@ export type Ask = {
 };
 
 const CLAUDE_MODEL = "claude-opus-5-5";
-const GEMINI_MODELS = (process.env.GEMINI_MODEL || "gemini-pro-latest,gemini-flash-latest,gemini-2.5-flash")
-  .split(",")
-  .map((s) => s.trim())
-  .filter(Boolean);
+// Google renames and retires models often, so unless GEMINI_MODEL is set the
+// list comes from the API itself: Pro (rarely on the free tier, fails fast),
+// then the newest Flash, then Flash-Lite.
+async function geminiModels(key: string): Promise<string[]> {
+  if (process.env.GEMINI_MODEL) return process.env.GEMINI_MODEL.split(",").map((s) => s.trim()).filter(Boolean);
+  const fallback = ["gemini-pro-latest", "gemini-flash-latest", "gemini-3.5-flash-lite", "gemini-flash-lite-latest"];
+  try {
+    const res = await fetch(`${API}/models?pageSize=1000`, { headers: { "x-goog-api-key": key } });
+    if (!res.ok) return fallback;
+    const data = (await res.json()) as { models?: { name: string; supportedGenerationMethods?: string[] }[] };
+    const names = (data.models ?? [])
+      .filter((m) => m.supportedGenerationMethods?.includes("generateContent"))
+      .map((m) => m.name.replace(/^models\//, ""))
+      .filter((n) => /^gemini-\d+(\.\d+)?-(pro|flash|flash-lite)$/.test(n));
+    const ver = (n: string) => Number(n.match(/^gemini-(\d+(?:\.\d+)?)/)![1]);
+    const kind = (n: string) => (n.endsWith("-pro") ? 0 : n.endsWith("-flash") ? 1 : 2);
+    names.sort((a, b) => kind(a) - kind(b) || ver(b) - ver(a));
+    const list = [...new Set(["gemini-pro-latest", ...names.filter((n) => kind(n) === 0).slice(0, 1), ...names.filter((n) => kind(n) === 1).slice(0, 3), "gemini-flash-latest", ...names.filter((n) => kind(n) === 2).slice(0, 2), "gemini-flash-lite-latest"])];
+    console.log(`Gemini models to try: ${list.join(", ")}`);
+    return list;
+  } catch {
+    return fallback;
+  }
+}
 
 export async function askJson<T>(ask: Ask): Promise<T> {
   const mode = (process.env.LLM_PROVIDER || "auto").toLowerCase();
@@ -130,7 +150,7 @@ async function gemini<T>(ask: Ask): Promise<T> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new Error("GEMINI_API_KEY is not set");
   let last: unknown;
-  for (const model of GEMINI_MODELS) {
+  for (const model of await geminiModels(key)) {
     try {
       return await geminiModel<T>(model, key, ask);
     } catch (e) {
@@ -210,13 +230,14 @@ async function call(model: string, key: string, body: object): Promise<{ text: s
     const raw = await res.text();
     if (!res.ok) {
       // A short per-minute limit: wait and retry; a daily one: give up on this model.
-      if ((res.status === 429 || res.status === 503) && attempt < 2 && !/per.?day|PerDay|limit: 0/i.test(raw)) {
-        const wait = 20_000 * (attempt + 1);
+      if ((res.status === 429 || res.status === 503) && attempt < 4 && !/per.?day|PerDay|limit: 0/i.test(raw)) {
+        const wait = 30_000 * (attempt + 1);
         console.log(`Gemini ${model}: ${res.status}, retrying in ${wait / 1000}s`);
         await new Promise((r) => setTimeout(r, wait));
         continue;
       }
-      throw new HttpError(res.status, `${res.status} ${raw.replace(/\s+/g, " ").slice(0, 300)}`);
+      const quota = [...raw.matchAll(/"quotaId":\s*"([^"]+)"/g)].map((m) => m[1]).join(", ");
+      throw new HttpError(res.status, `${res.status}${quota ? ` [quota: ${quota}]` : ""} ${raw.replace(/\s+/g, " ").slice(0, 300)}`);
     }
     const data = JSON.parse(raw);
     const cand = data.candidates?.[0];
