@@ -1,0 +1,58 @@
+{
+  "slug": "2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses",
+  "date": "2026-12-08T06:08:30+05:00",
+  "tags": [
+    "bitcoin",
+    "binance",
+    "security",
+    "quantum"
+  ],
+  "sources": [
+    {
+      "name": "CryptoSlate",
+      "url": "https://cryptoslate.com/nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash/"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears"
+    },
+    {
+      "name": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/crypto-news/bitcoin-isnt-broken-strive-bitmine-buy-dip-ai-quantum-fears-batter-crypto/"
+    },
+    {
+      "name": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum"
+    }
+  ],
+  "uz": {
+    "title": "Binance 15 mlrd dollarlik bitkoinni yangi, himoyalangan manzillarga ko'chirdi",
+    "summary": "Binance taxminan 340 525 BTC'ni (qariyb 15 mlrd dollar) ochiq kaliti blokcheynda hech qachon ko'rinmagan sakkizta yangi manzilga o'tkazdi. Sabab: o'tgan haftadagi sun'iy intellekt va kvant hisoblash bilan bog'liq shifrlash qo'rquvi.",
+    "body": [
+      "Galaxy Research ma'lumotiga ko'ra, Binance taxminan 340 525 BTC'ni sakkizta yangi SegWit manzilga ko'chirdi. Bu manzillarning ochiq kaliti hali blokcheynda paydo bo'lmagan. Galaxy yozishicha, bundan oldin dastlabki konchilardan biri ham tangalarini shunday manzilga o'tkazgan. Bitkoin narxi o'tgan hafta AQSh hukumatining shifrlash haqidagi ogohlantirishidan keyin qulagandan beri bu eng katta ehtiyot chorasi.",
+      "Binance shuningdek sohani sun'iy intellekt va kvant kompyuterlari tahdidiga tayyorlash uchun kamida 10 mln dollar ajratishini aytdi. Changpeng Zhao (CZ) tushish paytida bitkoin sotib olishda davom etganini bildirdi. Strive va Bitmine kompaniyalari ham zaxiralarini ko'paytirdi.",
+      "Bozordagi zarar katta. CryptoSlate hisobiga ko'ra, 3–5 dekabr kunlari harakatlangan tangalar bo'yicha bitkoinga kiritilgan qariyb 1 trln dollar hozir zararda turibdi."
+    ],
+    "take": "Agar bitkoiningiz o'z hamyoningizda bo'lsa, bitta manzildan qayta-qayta foydalanmang: yangi manzil ochiq kalitni oshkor qilmaydi, Binance ham aynan shunga tayangan. Telegram'da \"kvant himoyasiga ko'chirib beramiz\" degan xizmatlar chiqsa, seed-frazangizni hech kimga bermang, bu firibgarlarning yangi bahonasi bo'lishi mumkin. Kripto sotib olish va sotishni esa O'zbekistonda NAPP litsenziyasiga ega provayderlar orqali qiling."
+  },
+  "ru": {
+    "title": "Binance перевела биткоины на $15 млрд на новые защищённые адреса",
+    "summary": "Binance перевела около 340 525 BTC (почти $15 млрд) на восемь новых адресов, чей публичный ключ ни разу не появлялся в блокчейне. Причина — страх перед уязвимостями шифрования из-за ИИ и квантовых компьютеров.",
+    "body": [
+      "По данным Galaxy Research, Binance переложила около 340 525 BTC на восемь новых SegWit-адресов. Публичные ключи этих адресов ещё не светились в блокчейне. До Binance так же поступил один из ранних майнеров, пишет Galaxy. Это крупнейший такой перенос с прошлой недели, когда цена биткоина рухнула после предупреждения властей США о шифровании.",
+      "Кроме того, Binance пообещала выделить минимум $10 млн, чтобы помочь отрасли подготовиться к угрозам со стороны ИИ и квантовых компьютеров. Чанпэн Чжао (CZ) сказал, что продолжал покупать биткоин на падении. Компании Strive и Bitmine тоже нарастили свои запасы.",
+      "Потери на рынке большие. По подсчёту CryptoSlate, по монетам, которые двигались 3–5 декабря, в минусе сейчас почти $1 трлн вложенных в биткоин денег."
+    ],
+    "take": "Если биткоин лежит у вас в собственном кошельке, не используйте один и тот же адрес по много раз: новый адрес не раскрывает публичный ключ, на этом и построен шаг Binance. Если в Telegram начнут предлагать «перенос на квантово-защищённый кошелёк», никому не давайте сид-фразу, это удобный повод для мошенников. Покупать и продавать крипту в Узбекистане можно только через провайдеров с лицензией НАПП."
+  },
+  "en": {
+    "title": "Binance moves $15 billion in bitcoin to fresh, better-protected addresses",
+    "summary": "Binance moved about 340,525 BTC, worth nearly $15 billion, into eight new addresses whose public keys have never appeared on-chain, amid fears that AI and quantum computing could break encryption.",
+    "body": [
+      "According to Galaxy Research, Binance shifted about 340,525 BTC into eight new SegWit addresses whose public keys have not yet been exposed on the blockchain. Galaxy said an early miner had done the same before Binance. It is the largest move of this kind since last week, when bitcoin's price crashed after a US government warning about cryptography.",
+      "Binance also pledged at least $10 million to help the industry prepare for threats from AI and quantum computers. Changpeng Zhao (CZ) said he kept buying bitcoin during the drop. Strive and Bitmine also added to their holdings.",
+      "The losses are large. CryptoSlate counts nearly $1 trillion invested in bitcoin now sitting at a loss, based on coins that moved between December 3 and 5."
+    ],
+    "take": "If you keep bitcoin in your own wallet, avoid reusing the same address: a fresh address keeps the public key hidden, which is exactly what Binance relied on. If someone on Telegram offers to move your coins to a \"quantum-safe wallet\", never share your seed phrase, as this is an easy new pretext for scammers. In Uzbekistan, buy and sell crypto only through NAPP-licensed providers."
+  }
+}
