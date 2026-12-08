@@ -1,0 +1,77 @@
+{
+  "slug": "2026-12-08-usdt-qanday-sotiladi-kartaga",
+  "date": "2026-12-08T13:20:00+05:00",
+  "tags": [
+    "qollanma",
+    "usdt",
+    "kurs",
+    "p2p"
+  ],
+  "sources": [
+    {
+      "name": "Spot.uz: В Узбекистане начала работу совместная платформа Coinpay и Binance",
+      "url": "https://www.spot.uz/ru/2025/01/28/binance-start/"
+    },
+    {
+      "name": "Spot.uz: Интервью Binance об Узбекистане",
+      "url": "https://www.spot.uz/ru/2025/03/19/binance-uz/"
+    },
+    {
+      "name": "vc.ru: Криптобиржи Узбекистана, лицензии и ограничения площадок",
+      "url": "https://vc.ru/crypto/3019067-kriptobirzhi-uzbekistana-ploshchadki-dlya-treydinga-s-uzs-i-p2p"
+    },
+    {
+      "name": "Lex.uz: ПП-3832 от 03.07.2018 (редакция УП-140 от 18.09.2024)",
+      "url": "https://lex.uz/acts/3806048"
+    },
+    {
+      "name": "Lex.uz (O'RQ-899)",
+      "url": "https://www.lex.uz/docs/6763849"
+    }
+  ],
+  "ru": {
+    "title": "Как продать USDT в Узбекистане и вывести сумы на карту",
+    "summary": "Законно только через провайдера с лицензией НАПП: продаёте USDT в приложении или в офисе и получаете сумы на карту или наличными. Где курс продажи выше, что с Binance и чем опасен P2P.",
+    "body": [
+      "Где продать USDT законно? Только у национальных провайдеров с лицензией НАПП: на криптобиржах и в криптомагазинах. Продажа «с рук» в Telegram или в P2P-разделе зарубежной биржи по закону ЗРУ-899 запрещена. Курсы продажи у лицензированных сервисов мы каждый день собираем в таблице на странице «Курс».",
+      "Как продать по шагам? Сначала сравните в таблице колонку «продажа»: это сколько сумов вы получите за 1 USDT. Потом пройдите в выбранном сервисе проверку личности по паспорту или ID-карте. Дальше переведите USDT на адрес, который даст сервис, обязательно в той же сети (TRC-20, ERC-20, TON и так далее): при ошибке в сети деньги можно потерять. Продайте USDT и выведите сумы на карту, оформленную на ваше имя. У Asterium, Voluto и Unexpay в Ташкенте есть офисы, где обмен делают и наличными, адреса тоже на странице «Курс».",
+      "Насколько отличается курс продажи? Заметно. Утром 8 декабря 2026 года за 1 USDT давали от 12 000 сумов в tcrypto до 12 101,96 сума в Asterium. На 1000 USDT это почти 102 тысячи сумов разницы. Курс меняется несколько раз в день, поэтому смотрите таблицу прямо перед сделкой.",
+      "Сколько теряется, если купить и сразу продать? Столько, сколько составляет разница между курсом покупки и продажи у одного сервиса. В то же утро она была от 230 сумов на 1 USDT в Voluto до 775 сумов в tcrypto. Для 1000 USDT это от 230 до 775 тысяч сумов, поэтому гонять USDT туда-обратно ради мелкой выгоды невыгодно.",
+      "Можно ли продать USDT через Binance? Да, но только через официальный шлюз CoinPay (coinpay.uz/binance). С 28 января 2025 года резиденты пополняют и выводят сумы через банковские карты именно так (Spot.uz). Отдельного приложения нет: торгуют в обычном Binance, а сумы проходят через CoinPay. Сделки в разделе Binance P2P по-прежнему нарушают закон.",
+      "А Bybit, OKX и другие зарубежные биржи? Лицензии в Узбекистане у них нет. Сайты зарубежных бирж в стране блокируют с августа 2022 года, а Binance в 2024 году НАПП оштрафовало на 102 млн сумов за работу без лицензии (Spot.uz). Bybit, по данным vc.ru, сама внесла Узбекистан в список стран, где не обслуживает пользователей.",
+      "Почему не продать в P2P, если там дают больше? Продажа без лицензии — это правонарушение по статье 155-4 КоАО: суды назначают арест до 15 суток и конфискуют телефон. Вторая беда — «треугольник»: покупатель платит вам деньгами, украденными у другого человека, и вашу карту блокирует банк. Как это бывает, мы разбирали в статье о незаконном P2P.",
+      "Нужно ли платить налог с продажи? Нет. До 1 января 2029 года операции с криптоактивами не облагаются налогом, ни для физлиц, ни для компаний (постановление ПП-3832 в редакции указа УП-140). Подробно в гайде о налогах на крипту."
+    ],
+    "take": "Перед продажей открывайте таблицу на странице «Курс» и смотрите колонку продажи, а не покупки: сервис с самой дешёвой покупкой редко даёт лучшую цену продажи. Утром 8 декабря лучшую продажу давал Asterium, но курс меняется каждый день."
+  },
+  "uz": {
+    "title": "O'zbekistonda USDT qanday sotiladi va so'm kartaga yechiladi",
+    "summary": "Qonuniy yo'li faqat NAPP litsenziyasi bor provayder orqali: USDT'ni ilovada yoki ofisda sotasiz, so'mni kartaga yoki naqd olasiz. Qayerda sotish kursi yuqori, Binance bilan nima gap va P2P nimasi bilan xavfli.",
+    "body": [
+      "USDT'ni qonuniy qayerda sotish mumkin? Faqat NAPP litsenziyasiga ega milliy provayderlarda: kripto-birjalar va kripto-do'konlarda. O'RQ-899 qonuniga ko'ra, Telegram'da yoki xorijiy birjaning P2P bo'limida qo'lma-qo'l sotish taqiqlangan. Litsenziyali servislarning sotish kursini har kuni «Kurs» sahifasidagi jadvalga yig'amiz.",
+      "Qadamma-qadam qanday sotiladi? Avval jadvaldagi «sotish» ustunini solishtiring: bu 1 USDT uchun qancha so'm olishingiz. Keyin tanlangan servisda pasport yoki ID-karta bilan shaxsingizni tasdiqlang. So'ng USDT'ni servis bergan manzilga albatta o'sha tarmoqda (TRC-20, ERC-20, TON va boshqalar) o'tkazing: tarmoqni adashtirsangiz, pul yo'qolishi mumkin. USDT'ni soting va so'mni o'z nomingizdagi kartaga yeching. Asterium, Voluto va Unexpay'ning Toshkentda ofislari bor, u yerda naqd pulga ham almashtirib berishadi, manzillar ham «Kurs» sahifasida.",
+      "Sotish kursi qanchalik farq qiladi? Sezilarli. 2026 yil 8 dekabr ertalab 1 USDT uchun tcrypto'da 12 000 so'm, Asterium'da 12 101,96 so'm berishgan. 1000 USDT'da bu deyarli 102 ming so'm farq. Kurs kuniga bir necha marta o'zgaradi, shuning uchun jadvalni bitimdan oldin ko'ring.",
+      "Sotib olib darhol sotsam, qancha yo'qotaman? Bir servisdagi sotib olish va sotish kursi o'rtasidagi farqcha. O'sha kuni ertalab u Voluto'da 1 USDT uchun 230 so'mdan tcrypto'da 775 so'mgacha bo'lgan. 1000 USDT uchun bu 230 mingdan 775 ming so'mgacha, shuning uchun kichik foyda uchun USDT'ni u yoqdan bu yoqqa haydash zarar.",
+      "USDT'ni Binance orqali sotsa bo'ladimi? Ha, lekin faqat rasmiy CoinPay shlyuzi orqali (coinpay.uz/binance). 2025 yil 28 yanvardan rezidentlar so'mni bank kartalari orqali aynan shu yo'l bilan kiritadi va yechadi (Spot.uz). Alohida ilova yo'q: savdo oddiy Binance'da bo'ladi, so'm esa CoinPay orqali o'tadi. Binance P2P bo'limidagi bitimlar hamon qonunni buzadi.",
+      "Bybit, OKX va boshqa xorijiy birjalar-chi? Ularning O'zbekistonda litsenziyasi yo'q. Xorijiy birjalarning saytlari 2022 yil avgustdan bloklanadi, Binance'ni esa NAPP 2024 yilda litsenziyasiz ishlagani uchun 102 mln so'm jarimaga tortgan (Spot.uz). Vc.ru ma'lumotiga ko'ra, Bybit O'zbekistonni o'zi xizmat ko'rsatmaydigan davlatlar ro'yxatiga kiritgan.",
+      "P2P'da ko'proq berishsa, nega u yerda sotmaslik kerak? Litsenziyasiz sotish MJtKning 155-4 moddasi bo'yicha huquqbuzarlik: sudlar 15 sutkagacha qamoq tayinlaydi va telefonni musodara qiladi. Ikkinchi xavf «uchburchak» sxemasi: xaridor sizga boshqa odamdan o'g'irlangan pulni to'laydi va bank kartangizni bloklaydi. Bu qanday bo'lishini noqonuniy P2P haqidagi maqolada yozganmiz.",
+      "Sotuvdan soliq to'lash kerakmi? Yo'q. 2029 yil 1 yanvargacha kripto-aktivlar bilan operatsiyalar jismoniy shaxslar uchun ham, kompaniyalar uchun ham soliqqa tortilmaydi (PF-140 tahriridagi PQ-3832 qarori). Batafsil kriptoga soliq haqidagi qo'llanmada."
+    ],
+    "take": "Sotishdan oldin «Kurs» sahifasidagi jadvalni oching va sotib olish emas, sotish ustuniga qarang: eng arzon sotadigan servis kamdan-kam hollarda eng yaxshi sotish narxini beradi. 8 dekabr ertalab eng yaxshi sotish kursi Asterium'da edi, lekin kurs har kuni o'zgaradi."
+  },
+  "en": {
+    "title": "How to sell USDT in Uzbekistan and cash out to a card",
+    "summary": "The legal way is a NAPP-licensed provider only: sell USDT in the app or at an office and get som on your card or in cash. Where the sell rate is higher, what about Binance, and why P2P is risky.",
+    "body": [
+      "Where can I sell USDT legally in Uzbekistan? Only at national providers licensed by NAPP: crypto exchanges and crypto shops. Selling hand to hand on Telegram or in a foreign exchange's P2P section is banned under law ZRU-899. We collect the licensed services' sell rates every day in the table on our rates page.",
+      "How do I sell, step by step? First compare the \"sell\" column in the table: it shows how many som you get for 1 USDT. Then verify your identity at the chosen service with a passport or ID card. Send USDT to the address the service gives you, on the same network (TRC-20, ERC-20, TON and so on): a network mismatch can lose the funds. Sell the USDT and withdraw som to a card in your own name. Asterium, Voluto and Unexpay have offices in Tashkent that also exchange for cash; the addresses are on the rates page too.",
+      "How much do sell rates differ? Noticeably. On the morning of 8 December 2026, 1 USDT fetched from 12,000 som at tcrypto to 12,101.96 som at Asterium. On 1,000 USDT that is almost 102,000 som. Rates change several times a day, so check the table right before the deal.",
+      "How much do I lose if I buy and sell straight away? The gap between one service's buy and sell rates. That same morning it ranged from 230 som per USDT at Voluto to 775 som at tcrypto. For 1,000 USDT that is 230,000 to 775,000 som, so flipping USDT back and forth for a small gain does not pay.",
+      "Can I sell USDT through Binance? Yes, but only through the official CoinPay gateway (coinpay.uz/binance). Since 28 January 2025 residents deposit and withdraw som by bank card this way (Spot.uz). There is no separate app: you trade in regular Binance and the som go through CoinPay. Deals in the Binance P2P section still break the law.",
+      "What about Bybit, OKX and other foreign exchanges? They hold no licence in Uzbekistan. Foreign exchange websites have been blocked in the country since August 2022, and in 2024 NAPP fined Binance 102 million som for operating without a licence (Spot.uz). According to vc.ru, Bybit itself added Uzbekistan to the list of countries it does not serve.",
+      "Why not sell on P2P if the price is better? Selling without a licence is an offence under Article 155-4 of the Administrative Code: courts give up to 15 days of arrest and confiscate the phone. The second danger is the \"triangle\" scheme: the buyer pays you with money stolen from someone else, and the bank freezes your card. Our article on illegal P2P shows how it plays out.",
+      "Do I pay tax when I sell? No. Until 1 January 2029 crypto-asset operations are not taxed, for individuals or companies (Resolution PP-3832 as amended by Decree UP-140). See our crypto tax guide for details."
+    ],
+    "take": "Before you sell, open the table on the rates page and look at the sell column, not the buy one: the cheapest place to buy rarely pays the most when you sell. On the morning of 8 December the best sell rate was at Asterium, but it changes every day."
+  }
+}

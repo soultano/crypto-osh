@@ -102,18 +102,6 @@ export default async function LocaleLayout({
         },
         sameAs: sameAsLinks,
       },
-      {
-        "@type": "FAQPage",
-        "@id": `${site.url}/${locale}/#faq`,
-        mainEntity: t.business.faq.map((item) => ({
-          "@type": "Question",
-          name: item.q,
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: item.a,
-          },
-        })),
-      },
     ],
   };
 

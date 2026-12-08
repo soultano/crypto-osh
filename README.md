@@ -29,6 +29,8 @@ npm run build && npm start
 | Платная группа: страница «Комьюнити» | `content/community-page.ts` (полоса и блок внизу — `content/community.ts`) |
 | Тон голоса для новостей | `scripts/news/tone.md` |
 | Title/description, подобранные SEO-агентом | `content/seo/overrides.json` (удалить запись = вернуть исходный текст) |
+| Гайды (тег `qollanma`): частые вопросы | поле `faq` в файле статьи; абзацы вида «Вопрос? Ответ.» тоже попадают в разметку FAQPage |
+| `/llms.txt` и `/llms-full.txt` для ChatGPT и других ИИ | собираются сами при деплое из гайдов, новостей и курса USDT: `lib/llms.ts` |
 | Монеты на странице курса | `lib/prices-live.ts` → `coins` |
 | Видео (YouTube ID и подписи) | `lib/site.ts` → `videos` |
 | Фото | `public/photos`, пути в `lib/site.ts` → `photos` |
