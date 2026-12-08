@@ -1,0 +1,24 @@
+name: tmp GA4 report
+on:
+  push:
+    branches: [claude/project-thread-0937ha]
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - id: google
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/239460673128/locations/global/workloadIdentityPools/github/providers/github
+          service_account: seo-agent@crypto-osh-seo.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/webmasters.readonly,https://www.googleapis.com/auth/analytics.readonly
+          create_credentials_file: false
+      - run: node scripts/tmp/ga4-report.mjs
+        env: { T: "${{ steps.google.outputs.access_token }}" }
