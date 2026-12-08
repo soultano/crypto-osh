@@ -199,7 +199,7 @@ async function geminiModel<T>(model: string, key: string, ask: Ask): Promise<T> 
       generationConfig: {
         temperature: 0.7,
         maxOutputTokens: 65536,
-        thinkingConfig: { thinkingBudget: thinking },
+        thinkingConfig: { thinkingBudget: thinking, includeThoughts: true },
         ...(v.schema ? { responseMimeType: "application/json", responseJsonSchema: ask.schema } : v.search ? {} : { responseMimeType: "application/json" }),
       },
     };
@@ -221,12 +221,24 @@ async function geminiModel<T>(model: string, key: string, ask: Ask): Promise<T> 
 
 async function call(model: string, key: string, body: object): Promise<{ text: string; usage?: { promptTokenCount?: number; candidatesTokenCount?: number } }> {
   for (let attempt = 0; ; attempt++) {
-    const res = await fetch(`${API}/models/${model}:generateContent`, {
-      method: "POST",
-      headers: { "content-type": "application/json", "x-goog-api-key": key },
-      body: JSON.stringify(body),
-      signal: AbortSignal.timeout(600_000),
-    });
+    // Streamed (SSE) with thought summaries on, so bytes keep flowing while
+    // the model thinks: a plain request sent nothing for 5+ minutes and
+    // Node's fetch gave up waiting for the headers.
+    let res: Response;
+    try {
+      res = await fetch(`${API}/models/${model}:streamGenerateContent?alt=sse`, {
+        method: "POST",
+        headers: { "content-type": "application/json", "x-goog-api-key": key },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(900_000),
+      });
+    } catch (e) {
+      if (attempt < 2) {
+        console.log(`Gemini ${model}: network error (${short(e)}), retrying`);
+        continue;
+      }
+      throw new HttpError(599, `network: ${short(e)}`);
+    }
     const raw = await res.text();
     if (!res.ok) {
       // A short per-minute limit: wait and retry; a daily one: give up on this model.
@@ -239,14 +251,22 @@ async function call(model: string, key: string, body: object): Promise<{ text: s
       const quota = [...raw.matchAll(/"quotaId":\s*"([^"]+)"/g)].map((m) => m[1]).join(", ");
       throw new HttpError(res.status, `${res.status}${quota ? ` [quota: ${quota}]` : ""} ${raw.replace(/\s+/g, " ").slice(0, 300)}`);
     }
-    const data = JSON.parse(raw);
-    const cand = data.candidates?.[0];
-    const text = (cand?.content?.parts ?? [])
-      .filter((p: { thought?: boolean; text?: string }) => !p.thought && typeof p.text === "string")
-      .map((p: { text: string }) => p.text)
-      .join("");
-    if (!text) throw new Error(`Gemini ${model} gave an empty answer (finish: ${cand?.finishReason ?? data.promptFeedback?.blockReason ?? "?"})`);
-    return { text, usage: data.usageMetadata };
+    let text = "";
+    let finish = "";
+    let usage: { promptTokenCount?: number; candidatesTokenCount?: number } | undefined;
+    let block = "";
+    for (const line of raw.split("\n")) {
+      if (!line.startsWith("data:")) continue;
+      const chunk = JSON.parse(line.slice(5));
+      const cand = chunk.candidates?.[0];
+      for (const p of cand?.content?.parts ?? []) if (!p.thought && typeof p.text === "string") text += p.text;
+      if (cand?.finishReason) finish = cand.finishReason;
+      if (chunk.usageMetadata) usage = chunk.usageMetadata;
+      if (chunk.promptFeedback?.blockReason) block = chunk.promptFeedback.blockReason;
+    }
+    if (!text) throw new Error(`Gemini ${model} gave an empty answer (finish: ${finish || block || "?"})`);
+    if (finish && finish !== "STOP") console.log(`Gemini ${model}: finish reason ${finish}`);
+    return { text, usage };
   }
 }
 
