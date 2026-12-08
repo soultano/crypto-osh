@@ -24,6 +24,8 @@ export type Ask = {
   // tokens per minute; Claude always gets the full one.
   userCompact?: string;
   schema: object;
+  // Rejects a lazy answer (e.g. an empty report) so Gemini's next model tries.
+  accept?: (out: unknown) => string | null;
   effort: Effort;
   webSearch?: boolean; // the SEO agent looks at who ranks on top
   maxWebSearches?: number;
@@ -153,9 +155,18 @@ async function gemini<T>(ask: Ask): Promise<T> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new Error("GEMINI_API_KEY is not set");
   let last: unknown;
+  let weak: T | undefined;
   for (const model of await geminiModels(key)) {
     try {
-      return await geminiModel<T>(model, key, ask);
+      const out = await geminiModel<T>(model, key, ask);
+      const problem = ask.accept?.(out);
+      if (problem) {
+        weak ??= out;
+        last = new Error(`Gemini ${model}: weak answer (${problem})`);
+        console.log(`[${ask.label}] ${String((last as Error).message)}; trying the next model.`);
+        continue;
+      }
+      return out;
     } catch (e) {
       last = e;
       const status = (e as HttpError).status;
@@ -166,6 +177,10 @@ async function gemini<T>(ask: Ask): Promise<T> {
       }
       throw e;
     }
+  }
+  if (weak !== undefined) {
+    console.log(`[${ask.label}] No model gave a full answer; using the first weak one.`);
+    return weak;
   }
   throw last;
 }
