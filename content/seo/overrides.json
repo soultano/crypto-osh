@@ -14,6 +14,18 @@
     "since": "2026-12-07",
     "title": "Blockchain experts on Telegram, 12,000 UZS/month"
   },
+  "en/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds": {
+    "reason": "Audit: title was 81 characters. Shortened to fit search snippet limits.",
+    "since": "2026-12-09",
+    "title": "Ethereum Foundation Advises Withdrawing from Tornado Cash",
+    "description": "The Ethereum Foundation urged users to withdraw their assets from the Tornado Cash mixer. Key security warnings and legal context."
+  },
+  "en/news/2026-12-07-why-bitcoin-crashed-ai-quantum-encryption-fears": {
+    "reason": "Audit: title was 96 characters and description 184 characters. Trimmed for Google SERP.",
+    "since": "2026-12-09",
+    "title": "Why Bitcoin Crashed: AI and Quantum Encryption Fears",
+    "description": "Bitcoin price dropped sharply amid fears of AI and quantum computing breaking encryption algorithms. Market impact and key facts."
+  },
   "en/news/2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses": {
     "reason": "Audit: title was 86 characters, description 196 characters. Trimmed both.",
     "since": "2026-12-09",
@@ -67,6 +79,18 @@
     "reason": "Аудит: title 72 символа, Google обрезает; смысл и цена сохранены",
     "since": "2026-12-07",
     "title": "Блокчейн-эксперты в Telegram, 12 000 сум в месяц"
+  },
+  "ru/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds": {
+    "reason": "Аудит: заголовок был 85 знаков. Сокращен до 58 знаков.",
+    "since": "2026-12-09",
+    "title": "Ethereum Foundation призвал забрать активы из Tornado Cash",
+    "description": "Разработчики Ethereum Foundation рекомендуют вывести средства из миксера Tornado Cash. Причины предупреждения и юридические последствия."
+  },
+  "ru/news/2026-12-07-why-bitcoin-crashed-ai-quantum-encryption-fears": {
+    "reason": "Аудит: заголовок 96 знаков и description 195 сокращены под стандарты сниппетов.",
+    "since": "2026-12-09",
+    "title": "Почему рухнул биткоин: страхи перед ИИ и квантами",
+    "description": "Биткоин резко упал из-за опасений уязвимости шифрования перед ИИ и квантовыми вычислениями. Что произошло на рынке и чего ждать дальше."
   },
   "ru/news/2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses": {
     "reason": "Аудит: заголовок 77 символов обрезался в Google. Сокращен до 52 символов.",
@@ -127,6 +151,18 @@
     "since": "2026-12-08",
     "title": "Bitcoin va USDT narxi so'mda bugun",
     "description": "Bitcoin, USDT va boshqa kriptovalyutalarning O'zbekistondagi bugungi narxi. Litsenziyalangan provayderlar kurslari va kalkulyator."
+  },
+  "uz/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds": {
+    "reason": "Audit: sarlavha 107 belgi va tavsif 184 belgi qidiruv talablariga moslandi.",
+    "since": "2026-12-09",
+    "title": "Ethereum Foundation: Tornado Cash'dan mablag'ni yeching",
+    "description": "Ethereum Foundation Tornado Cash foydalanuvchilariga o'z mablag'larini zudlik bilan yechib olishni tavsiya qildi. Xavflar va tafsilotlar."
+  },
+  "uz/news/2026-12-07-why-bitcoin-crashed-ai-quantum-encryption-fears": {
+    "reason": "Audit: sarlavha 112 belgi va tavsif 214 belgi qidiruv talablariga moslandi.",
+    "since": "2026-12-09",
+    "title": "Bitkoin nega quladi: sun'iy intellekt va kvant xavfi",
+    "description": "Bitkoin kursi sun'iy intellekt va kvant kompyuterlari tahdidi sabab keskin tushdi. Bozor xavotirlari va O'zbekiston uchun tahlil."
   },
   "uz/news/2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses": {
     "reason": "Аудит: заголовок 90 символов. Сокращен до 58 символов.",

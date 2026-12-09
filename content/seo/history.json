@@ -120,5 +120,24 @@
       "clicks": 4,
       "impressions": 51
     }
+  },
+  {
+    "date": "2026-12-09",
+    "changes": [
+      "override ru/news/2026-12-07-why-bitcoin-crashed-ai-quantum-encryption-fears: Почему рухнул биткоин: страхи перед ИИ и квантами",
+      "override uz/news/2026-12-07-why-bitcoin-crashed-ai-quantum-encryption-fears: Bitkoin nega quladi: sun'iy intellekt va kvant xavfi",
+      "override en/news/2026-12-07-why-bitcoin-crashed-ai-quantum-encryption-fears: Why Bitcoin Crashed: AI and Quantum Encryption Fears",
+      "override ru/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds: Ethereum Foundation призвал забрать активы из Tornado Cash",
+      "override uz/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds: Ethereum Foundation: Tornado Cash'dan mablag'ni yeching",
+      "override en/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds: Ethereum Foundation Advises Withdrawing from Tornado Cash",
+      "new guide 2026-12-09-p2p-kripto-ozbekiston-qoidalari for \"p2p kripto o'zbekiston\""
+    ],
+    "articles": [
+      "2026-12-09-p2p-kripto-ozbekiston-qoidalari"
+    ],
+    "totals": {
+      "clicks": 4,
+      "impressions": 51
+    }
   }
 ]

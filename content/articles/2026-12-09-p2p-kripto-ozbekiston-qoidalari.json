@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-09-p2p-kripto-ozbekiston-qoidalari",
+  "date": "2026-12-09T21:56:20+05:00",
+  "tags": [
+    "qollanma",
+    "p2p",
+    "napp",
+    "qonunchilik"
+  ],
+  "sources": [
+    {
+      "name": "NAPP: Elektron litsenziyalar reyestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "Daryo: ILMA Binance va Telegram’da kriptosavdo qilish tartibini tushuntirdi",
+      "url": "https://daryo.uz/2026/02/12/ilma-binance-va-telegramda-kriptosavdo-qilish-tartibini-tushuntirdi-p2p-operatsiyalar-qonunbuzarlik-hisoblanadi/"
+    },
+    {
+      "name": "Crypto Osh: Noqonuniy P2P-savdo O'zbekistonda: tahdidlar, tekshiruvlar va sud jarayoni",
+      "url": "https://www.cryptoosh.uz/uz/news/2026-10-16-illegal-p2p-crypto-trading-uzbekistan"
+    }
+  ],
+  "uz": {
+    "title": "O'zbekistonda P2P kripto savdosi: qonunlar, xavflar va qoidalar",
+    "summary": "O'zbekistonda xorijiy birjalar va Telegram orqali P2P kripto savdosi nega taqiqlangan? NAPP talablari, MJtK 155-4-modda choralari va rasmiy xizmatlar ro'yxati.",
+    "body": [
+      "O'zbekistonda xorijiy birjalarda P2P savdosi qonuniymi? Yo'q, xorijiy platformalar yoki Telegram orqali qo'ldan kriptovalyuta oldi-sotdi qilish qonunbuzarlik hisoblanadi. 2023-yil 1-yanvardan boshlab fuqarolar kripto-aktivlar bilan bog'liq amallarni faqat litsenziyaga ega milliy provayderlar orqali bajarishi shart. 2024-yil 19-aprelda kuchga kirgan O'RQ-899 qonuniga muvofiq, kripto savdosi faqat litsenziyalangan milliy provayderlar — birjalar va do'konlar orqali amalga oshiriladi.",
+      "Binance va Telegram orqali qanday savdo qilishga ruxsat berilgan? NAPP tushuntirishicha, jismoniy shaxslarga Binance platformasida faqat mahalliy litsenziat CoinPay sahifasidagi havola orqali ishlashga ruxsat etiladi. Telegram'da esa kriptodepozitariy litsenziyasiga ega TGHAMYON boshqaruvidagi Wallet xizmatidan foydalanish mumkin. Barcha mablag' kiritish va yechish amallari integratsiya qilingan milliy to'lov tizimlari hamda bank kartalari orqali so'mda o'tkazilishi shart. To'g'ridan-to'g'ri P2P savdosi esa qonunbuzarlik sanaladi.",
+      "Huquq-tartibot organlari noqonuniy savdoni qanday aniqlaydi? Amaliyotda IIV Kiberxavfsizlik markazi, DXX va Bosh prokuratura uchta usulni qo'llaydi. Birinchisi — e'lonlar bo'yicha nazorat xaridi («operativ eksperiment»). Ikkinchisi — Uzcard va Humo kartalaridagi shubhali to'lovlar oqimini monitoring qilish. Uchinchisi — blokcheyn orqali noqonuniy mablag'lar zanjirini tahlil qilish.",
+      "Noqonuniy P2P savdosi uchun qanday ma'muriy jazo bor? Ma'muriy javobgarlik to'g'risidagi kodeksning 155-4-moddasiga binoan, litsenziyasiz kripto-aktivlar aylanmasi uchun sudlar 15 sutkagacha ma'muriy qamoq jazosini tayinlaydi. Savdoda foydalanilgan telefon, kompyuter kabi vositalar hamda bank kartalari davlat hisobiga musodara qilinadi.",
+      "Qachon jinoiy javobgarlik kelib chiqadi? Bir yil ichida ma'muriy jazodan so'ng huquqbuzarlik takrorlansa yoki savdo yirik miqdorda bo'lsa, Jinoyat kodeksining 278-8-moddasi qo'llaniladi. Bu modda bo'yicha 3 yilgacha ozodlikdan mahrum qilish jazosi belgilangan. Jinoyat alohida yirik miqdorda yoki uyushgan guruh tomonidan sodir etilsa, 3 yildan 5 yilgacha qamoq jazosi beriladi.",
+      "Qaysi mahalliy provayderlar orqali qonuniy savdo qilish mumkin? Savdo va saqlash amallari faqat NAPP reyestridagi litsenziyalangan kompaniyalar orqali yuritiladi. Bugungi kunda ASTERIUM (bizning hamkorimiz) va COINPAY rasmiy kriptobirja litsenziyasiga ega. Kripto-do'konlar toifasida PAYNET CRYPTO va UNEX PAYMENTS faoliyat ko'rsatmoqda. CRYPTO EXPRESS, CRYPTOCORP, C-CASH va T-FIRM litsenziyalari esa 6 oyga to'xtatilgan.",
+      "Kripto kurslarini qayerda kuzatish mumkin? Mahalliy litsenziyalangan provayderlar va bozor ko'rsatkichlarini solishtirish uchun saytimizning /kurs sahifasiga kiring."
+    ],
+    "take": "Chet el birjalarida yoki messenjerlarda P2P orqali USDT ayirboshlash O'zbekistonda 15 sutkagacha qamoq va texnika musodarasiga olib keladi. Savdoni faqat NAPP litsenziyasiga ega mahalliy birjalar va do'konlar orqali amalga oshiring."
+  },
+  "ru": {
+    "title": "P2P крипта в Узбекистане: закон, риски и правила",
+    "summary": "Почему P2P-сделки на зарубежных биржах и в Telegram запрещены в Узбекистане? Требования НАПП, статья 155-4 КоАО и реестр официальных сервисов.",
+    "body": [
+      "Законна ли P2P-торговля на зарубежных биржах в Узбекистане? Нет, покупка и продажа криптоактивов с рук на иностранных площадках или через Telegram считается правонарушением. С 1 января 2023 года граждане обязаны проводить любые операции с криптовалютой исключительно через лицензированных национальных провайдеров. Закон ЗРУ-899, вступивший в силу 19 апреля 2024 года, разрешает торговлю криптоактивами только через национальные криптобиржи и криптомагазины.",
+      "Как разрешено работать через Binance и Telegram? НАПП разъяснило: физические лица вправе совершать операции на Binance строго через партнерскую ссылку местного лицензиата CoinPay. В Telegram легально работает сервис Wallet под управлением обладателя лицензии криптодепозитария TGHAMYON. Ввод и вывод средств разрешены только в сумах через банковские карты и национальные платежные системы. Прямые P2P-сделки остаются под запретом.",
+      "Как правоохранительные органы выявляют незаконный P2P-обмен? Центр кибербезопасности МВД, СГБ и Генеральная прокуратура применяют три метода. Первый — проверочные закупки по объявлениям («оперативный эксперимент»). Второй — мониторинг подозрительных потоков переводов на картах Uzcard и Humo. Третий — отслеживание цепочек криптоактивов через блокчейн.",
+      "Какое административное наказание предусмотрено за P2P-торговлю? По статье 155-4 Кодекса об административной ответственности за оборот криптоактивов без лицензии суды назначают до 15 суток административного ареста. Использованные телефоны, компьютеры и банковские карты конфискуются в доход государства как орудия правонарушения.",
+      "В каких случаях наступает уголовная ответственность? При повторном нарушении в течение года после административного взыскания либо при сделках в крупном размере применяется статья 278-8 Уголовного кодекса. Она предусматривает до 3 лет лишения свободы. При сделках в особо крупном размере или в составе организованной группы срок составляет от 3 до 5 лет.",
+      "Через каких местных провайдеров можно работать легально? Сделки разрешены строго через компании из реестра НАПП. Лицензии криптобиржи имеют наш партнер ASTERIUM и компания COINPAY. В категории криптомагазинов работают PAYNET CRYPTO и UNEX PAYMENTS. Лицензии криптомагазинов CRYPTO EXPRESS, CRYPTOCORP, C-CASH и T-FIRM приостановлены на 6 месяцев.",
+      "Где проверять актуальные курсы? Котировки лицензированных провайдеров и ориентиры в сумах смотрите на нашей странице /kurs."
+    ],
+    "take": "P2P-торговля на зарубежных платформах и в Telegram влечет в Узбекистане до 15 суток ареста с изъятием техники. Проводите сделки исключительно через лицензированные НАПП национальные биржи и криптомагазины."
+  },
+  "en": {
+    "title": "P2P Crypto in Uzbekistan: Laws, Risks and Rules",
+    "summary": "Why foreign P2P crypto trading and Telegram desk deals are illegal in Uzbekistan. Official NAPP rules, Article 155-4 penalties and licensed providers.",
+    "body": [
+      "Is P2P crypto trading on foreign platforms legal in Uzbekistan? No, peer-to-peer crypto transactions conducted on foreign platforms or via Telegram are illegal. Since January 1, 2023, citizens must conduct all crypto asset operations exclusively through licensed national providers. Under Law LRU-899, which took effect on April 19, 2024, crypto asset trading is permitted only through licensed national crypto exchanges and crypto shops.",
+      "How is trading permitted on Binance and Telegram? NAPP clarified that individuals may transact on Binance solely via the dedicated link provided by local licensee CoinPay. On Telegram, users may legitimately use the Wallet service operated by licensed crypto depository TGHAMYON. All fiat deposits and withdrawals must occur in Uzbek sums via integrated national payment systems and bank cards, while direct P2P order-book trading remains banned.",
+      "How do law enforcement agencies detect illegal P2P trades? The Cyber Security Center of the MIA, the State Security Service, and the General Prosecutor's Office rely on three methods. First, sting purchases via public listings. Second, real-time monitoring of suspicious transfer patterns across Uzcard and Humo cards. Third, tracing unlawful transaction flows on the blockchain.",
+      "What administrative penalties apply to illegal P2P trading? Under Article 155-4 of the Code of Administrative Responsibility, conducting unlicensed crypto transactions carries up to 15 days of administrative detention. Smartphones, laptops, and bank cards used in the transactions are confiscated by the state.",
+      "When does criminal liability apply? If an individual repeats the violation within one year of an administrative penalty, or if transaction volumes reach large amounts, Article 278-8 of the Criminal Code applies. It imposes up to 3 years of imprisonment, increasing to 3 to 5 years for especially large amounts or organized group activity.",
+      "Which domestic providers are officially licensed? All crypto trades must proceed through companies in the NAPP registry. Crypto exchange licences are held by our partner ASTERIUM and by COINPAY. Active crypto shops include PAYNET CRYPTO and UNEX PAYMENTS. Crypto shop licences for CRYPTO EXPRESS, CRYPTOCORP, C-CASH, and T-FIRM are suspended for six months.",
+      "Where can current crypto exchange rates be monitored? Compare rates from licensed domestic providers and general market indicators on our /kurs page."
+    ],
+    "take": "Using foreign P2P markets or Telegram bots in Uzbekistan leads to up to 15 days of detention and device confiscation. Execute all crypto operations exclusively through NAPP-licensed national exchanges and shops."
+  }
+}
