@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-09-sec-proposes-crypto-custody-rules-for-brokers",
+  "date": "2026-12-09T06:09:40+05:00",
+  "tags": [
+    "sec",
+    "regulation",
+    "custody",
+    "bitcoin"
+  ],
+  "sources": [
+    {
+      "name": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/regulation-and-legal/sec-proposes-sweeping-crypto-custody-rules-for-broker-dealers/"
+    },
+    {
+      "name": "U.Today",
+      "url": "https://u.today/sec-moves-to-unlock-crypto-custody"
+    },
+    {
+      "name": "BeInCrypto",
+      "url": "https://beincrypto.com/sec-broker-dealer-crypto-custody-rules/"
+    },
+    {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities"
+    }
+  ],
+  "uz": {
+    "title": "AQSH regulyatori brokerlarga kriptovalyuta saqlashga ruxsat bermoqchi",
+    "summary": "AQSH qimmatli qog‘ozlar va birjalar komissiyasi an’anaviy brokerlik kompaniyalariga mijozlarning kriptovalyutalarini o‘z hisoblarida saqlashga ruxsat beruvchi qoidalarni taklif qildi.",
+    "body": [
+      "Yangi taklif litsenziyalangan brokerlarga bitkoin va tokenlashtirilgan qimmatli qog‘ozlarni o‘zlarining asosiy kompaniyasi ichida saqlash imkonini beradi. Hozirda Robinhood kabi platformalar kripto savdosini o‘ziga qarashli alohida sho‘ba korxonalar orqali yuritmoqda.",
+      "SEC rahbari Pol Atkins sug‘urta masalasiga oydinlik kiritdi. Qimmatli qog‘oz sanalmaydigan kriptoaktivlar SIPA qonuni himoyasiga kirmaydi. Ushbu qonun broker bankrot bo‘lganda mijozga 500 ming dollargacha to‘lab beradi, ammo kripto egalari bunday kompensatsiyani ololmaydi."
+    ],
+    "take": "O‘zbekistonliklar uchun bu yangilik chet el brokerlariga yo‘l ochmaydi. Mamlakatimiz qonunlari bo‘yicha kriptovalyutani faqat NAPP litsenziyasiga ega bo‘lgan mahalliy servislar orqali saqlash va sotish mumkin, xorijiy brokerlarda hisob ochish esa aktivlarni muzlatish xavfini oshiradi."
+  },
+  "ru": {
+    "title": "SEC предложила разрешить брокерам хранить криптовалюту клиентов",
+    "summary": "Комиссия по ценным бумагам и биржам США предложила правила, которые позволят классическим брокерам хранить криптовалюту клиентов внутри регулируемых фирм.",
+    "body": [
+      "Предложение SEC разрешает лицензированным брокерским фирмам держать биткоин и токенизированные ценные бумаги внутри своей основной структуры. Сейчас брокеры вроде Robinhood проводят такие операции через дочерние компании, например Robinhood Crypto.",
+      "Глава регулятора Пол Аткинс уточнил важное ограничение. Криптовалюты без статуса ценных бумаг не подпадают под защиту закона SIPA. Этот закон гарантирует клиентам возврат до 500 000 долларов при банкротстве брокера, но на криптоактивы страховка не распространяется."
+    ],
+    "take": "Для жителей Узбекистана эти правила ничего на практике не меняют. По нашему закону покупать и хранить цифровые активы разрешено только через провайдеров с лицензией НАПП, а иностранные брокерские счета не защищают крипту от блокировок."
+  },
+  "en": {
+    "title": "US SEC proposes rules allowing broker-dealers to custody crypto",
+    "summary": "The US Securities and Exchange Commission proposed rules that would let traditional broker-dealers custody cryptocurrencies alongside conventional securities.",
+    "body": [
+      "Under the proposal, regulated brokerages can hold bitcoin and tokenized securities within their core business rather than pushing users to separate affiliates. Retail platforms like Robinhood currently keep customer coins in dedicated crypto units that sit outside standard brokerage protections.",
+      "SEC Chairman Paul Atkins noted that cryptocurrencies that are not securities will remain outside the Securities Investor Protection Act. The SIPA program covers up to $500,000 in securities and cash if a firm collapses, so brokerage customers holding crypto will not receive that federal safety net."
+    ],
+    "take": "For crypto holders in Uzbekistan, this US rule change offers no direct benefit. Uzbek law requires residents to buy, sell, and custody crypto only through providers licensed by NAPP, so holding digital assets with foreign brokerages remains both non-compliant and vulnerable to sudden account freezes."
+  }
+}
