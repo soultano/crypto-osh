@@ -85,5 +85,21 @@
       "clicks": 4,
       "impressions": 51
     }
+  },
+  {
+    "date": "2026-12-09",
+    "changes": [
+      "override uz/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers: SEC brokerlarga kriptovalyuta saqlashga ruxsat bermoqchi",
+      "override ru/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers: SEC предложила брокерам хранить криптоактивы клиентов",
+      "override en/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers: SEC Proposes Customer Crypto Custody Rules for Brokers",
+      "override uz/news/2026-12-08-mayning-ozbekistonda-qoidalar: (title kept)",
+      "override ru/news/2026-12-08-mayning-ozbekistonda-qoidalar: (title kept)",
+      "override uz/news/2026-12-08-kripto-soliq-ozbekistonda: (title kept)"
+    ],
+    "articles": [],
+    "totals": {
+      "clicks": 4,
+      "impressions": 50
+    }
   }
 ]

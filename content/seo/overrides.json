@@ -20,6 +20,12 @@
     "title": "Bitcoin Developers Propose Post-Quantum Security Upgrade",
     "description": "Bitcoin core developers proposed a network upgrade to protect funds from future quantum computing attacks. Key technical updates."
   },
+  "en/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers": {
+    "reason": "Audit: title was 76 characters, trimmed to 53 chars to prevent SERP truncation.",
+    "since": "2026-12-09",
+    "title": "SEC Proposes Customer Crypto Custody Rules for Brokers",
+    "description": "The US SEC proposed rules allowing registered broker-dealers to custody crypto assets for institutional and retail clients."
+  },
   "en/videos": {
     "reason": "Audit: shortened description to 142 chars to prevent Google truncation.",
     "since": "2026-12-08",
@@ -52,6 +58,17 @@
     "since": "2026-12-08",
     "title": "Разработчики Биткоина предложили квантовую защиту сети",
     "description": "Разработчики Bitcoin представили план обновления сети для защиты от взлома квантовыми компьютерами. Разбор технических подробностей."
+  },
+  "ru/news/2026-12-08-mayning-ozbekistonda-qoidalar": {
+    "reason": "Аудит: description был 182 знака. Сокращен до 137 знаков.",
+    "since": "2026-12-09",
+    "description": "Правила майнинга в Узбекистане: работа только на солнечной энергии, регистрация в НАПП, тарифы на электричество и штрафы за нарушения."
+  },
+  "ru/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers": {
+    "reason": "Аудит: заголовок был 76 знаков. Укорочен до 53 знаков под сниппеты поисковиков.",
+    "since": "2026-12-09",
+    "title": "SEC предложила брокерам хранить криптоактивы клиентов",
+    "description": "Американская комиссия SEC представила новые правила кастодиального хранения криптовалют для брокеров. Что меняется на рынке."
   },
   "ru/videos": {
     "reason": "Аудит: устранение дублирования описания раздела о нас и приведение длины к 138 символам.",
@@ -92,11 +109,27 @@
     "title": "Bitcoin dasturchilari kvant himoyasi rejasini taklif qildi",
     "description": "Bitcoin tarmog'ini kvant kompyuterlari buzishidan saqlash uchun yangilanish rejasi e'lon qilindi. Tafsilotlar va O'zbekiston uchun ma'nosi."
   },
+  "uz/news/2026-12-08-kripto-soliq-ozbekistonda": {
+    "reason": "Аудит: description был 205 знаков. Сокращен до 127 знаков.",
+    "since": "2026-12-09",
+    "description": "O'zbekistonda jismoniy shaxslarning kriptovalyuta daromadiga soliq to'lash qoidalari, amaldagi imtiyozlar va НАПП talablari."
+  },
+  "uz/news/2026-12-08-mayning-ozbekistonda-qoidalar": {
+    "reason": "Аудит: description был 215 символов. Сокращен до 133 знаков.",
+    "since": "2026-12-09",
+    "description": "O'zbekistonda kriptovalyuta mayningi: ruxsat etilgan tartib, quyosh panellari talabi, litsenziya va noqonuniy mayning jarimalari."
+  },
   "uz/news/2026-12-08-usdt-qanday-sotiladi-kartaga": {
     "reason": "Аудит: заголовок был 73 символа. Сокращен до 55 символов для устранения обрезки в выдаче.",
     "since": "2026-12-08",
     "title": "USDT-ni so'm kartasiga yechish va sotish: 2026 qoidalari",
     "description": "O'zbekistonda USDT-ni so'm kartasiga qonuniy yechib olish va sotish bo'yicha yo'riqnoma: litsenziyalangan provayderlar va P2P xatarlari."
+  },
+  "uz/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers": {
+    "reason": "Аудит: заголовок был 82 знака, description 183 знака. Сокращено для мобильной выдачи Google.",
+    "since": "2026-12-09",
+    "title": "SEC brokerlarga kriptovalyuta saqlashga ruxsat bermoqchi",
+    "description": "AQSH SEC komissiyasi litsenziyalangan brokerlarga mijozlar kripto aktivlarini saqlash qoidalarini yengillashtirishni taklif qildi."
   },
   "uz/people": {
     "reason": "Audit: description 175 belgidan 138 belgiga qisqartirildi.",
