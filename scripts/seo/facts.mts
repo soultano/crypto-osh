@@ -285,7 +285,7 @@ type Verdict = { names: { name: string; kind: string; in_pack: boolean }[]; clai
 const norm = (s: string) => s.toLowerCase().replace(/[^a-zа-яё0-9]+/gi, "");
 
 export async function verify(draft: Draft, pack: FactPack): Promise<string[]> {
-  const system = `You are a strict fact-checker for crypto guides about Uzbekistan. You compare a guide with a fact pack and report, without fixing anything. A claim is "supported" only if the pack states it; general explanations (what KYC is, how an order book works) count as supported when they are common knowledge and name no company, number or law. Treat the NAPP registry in the pack as the only authority on who holds which licence.`;
+  const system = `You are a strict fact-checker for crypto guides about Uzbekistan. You compare a guide with a fact pack and report, without fixing anything. A claim is "supported" only if the pack states it; general explanations (what KYC is, how an order book works) count as supported when they are common knowledge and name no company, number or law. Treat the NAPP registry in the pack as the only authority on who holds which licence. A claim that presents something as current when the pack shows it changed (a licence annulled or suspended, a law replaced, an older article overtaken by a newer one) is "contradicted".`;
   const user = `Guide (JSON):\n${JSON.stringify({ uz: draft.uz, ru: draft.ru, en: draft.en })}\n\nFact pack:\n${packText(pack)}`;
   const v = await askJson<Verdict>({ label: "guide-check", system, user, schema: verdictSchema, effort: "medium" });
 
