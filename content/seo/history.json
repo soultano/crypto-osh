@@ -101,5 +101,24 @@
       "clicks": 4,
       "impressions": 50
     }
+  },
+  {
+    "date": "2026-12-09",
+    "changes": [
+      "override ru/news/2026-12-08-usdt-qanday-sotiladi-kartaga: (title kept)",
+      "override en/news/2026-12-08-usdt-qanday-sotiladi-kartaga: (title kept)",
+      "override en/news/2026-12-08-mayning-ozbekistonda-qoidalar: (title kept)",
+      "override ru/news/2026-12-08-kripto-soliq-ozbekistonda: (title kept)",
+      "override en/news/2026-12-08-kripto-soliq-ozbekistonda: (title kept)",
+      "override en/news/2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses: Binance Moves $15B Bitcoin to New Cold Wallets",
+      "new guide 2026-12-09-binance-ozbekistonda-ishlaydimi-qonuniymi for \"binance o'zbekiston\""
+    ],
+    "articles": [
+      "2026-12-09-binance-ozbekistonda-ishlaydimi-qonuniymi"
+    ],
+    "totals": {
+      "clicks": 4,
+      "impressions": 51
+    }
   }
 ]

@@ -14,11 +14,32 @@
     "since": "2026-12-07",
     "title": "Blockchain experts on Telegram, 12,000 UZS/month"
   },
+  "en/news/2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses": {
+    "reason": "Audit: title was 86 characters, description 196 characters. Trimmed both.",
+    "since": "2026-12-09",
+    "title": "Binance Moves $15B Bitcoin to New Cold Wallets",
+    "description": "Binance moved $15 billion worth of bitcoin to new cold storage addresses to enhance user security. Details on the transaction."
+  },
   "en/news/2026-12-08-bitcoin-developers-propose-post-quantum-upgrade": {
     "reason": "Audit: title was 84 characters. Trimmed to 56 characters.",
     "since": "2026-12-08",
     "title": "Bitcoin Developers Propose Post-Quantum Security Upgrade",
     "description": "Bitcoin core developers proposed a network upgrade to protect funds from future quantum computing attacks. Key technical updates."
+  },
+  "en/news/2026-12-08-kripto-soliq-ozbekistonda": {
+    "reason": "Audit: description was 173 characters, trimmed for search snippet.",
+    "since": "2026-12-09",
+    "description": "Taxation rules for cryptocurrency income in Uzbekistan: tax exemptions for individuals, legal regulations and NAPP requirements."
+  },
+  "en/news/2026-12-08-mayning-ozbekistonda-qoidalar": {
+    "reason": "Audit: description was 202 characters, trimmed for search snippet.",
+    "since": "2026-12-09",
+    "description": "Legal crypto mining rules in Uzbekistan: solar power requirements, NAPP registration, electricity tariffs and penalties for illegal operations."
+  },
+  "en/news/2026-12-08-usdt-qanday-sotiladi-kartaga": {
+    "reason": "Audit: description was 194 characters, trimmed for search snippet.",
+    "since": "2026-12-09",
+    "description": "Guide on selling USDT in Uzbekistan and withdrawing UZS to Uzcard or Humo cards through licensed providers, along with P2P safety risks."
   },
   "en/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers": {
     "reason": "Audit: title was 76 characters, trimmed to 53 chars to prevent SERP truncation.",
@@ -59,10 +80,20 @@
     "title": "Разработчики Биткоина предложили квантовую защиту сети",
     "description": "Разработчики Bitcoin представили план обновления сети для защиты от взлома квантовыми компьютерами. Разбор технических подробностей."
   },
+  "ru/news/2026-12-08-kripto-soliq-ozbekistonda": {
+    "reason": "Audit: description was 173 characters, trimmed for search snippet.",
+    "since": "2026-12-09",
+    "description": "Правила налогообложения криптовалюты в Узбекистане для физических лиц: действующие льготы, нормативная база и требования НАПП."
+  },
   "ru/news/2026-12-08-mayning-ozbekistonda-qoidalar": {
     "reason": "Аудит: description был 182 знака. Сокращен до 137 знаков.",
     "since": "2026-12-09",
     "description": "Правила майнинга в Узбекистане: работа только на солнечной энергии, регистрация в НАПП, тарифы на электричество и штрафы за нарушения."
+  },
+  "ru/news/2026-12-08-usdt-qanday-sotiladi-kartaga": {
+    "reason": "Audit: description was 184 characters, trimmed for search snippet.",
+    "since": "2026-12-09",
+    "description": "Пошаговое руководство по продаже USDT в Узбекистане: вывод сумов на карты Uzcard и Humo, выбор лицензированных провайдеров и риски P2P-сделок."
   },
   "ru/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers": {
     "reason": "Аудит: заголовок был 76 знаков. Укорочен до 53 знаков под сниппеты поисковиков.",
