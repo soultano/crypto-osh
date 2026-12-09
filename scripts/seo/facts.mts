@@ -8,8 +8,9 @@
 // 1. research(): a fact pack from free sources, no key needed:
 //    - the NAPP licence registry, read live from napp.uz (the snapshot in
 //      content/seo/licensed-providers.json when the site does not answer);
-//    - DuckDuckGo's HTML results for the guide's query, and the text of the
-//      top pages (official and news sites first);
+//    - DuckDuckGo's HTML results for the guide's query (Bing's when DuckDuckGo
+//      does not answer), and the text of the top pages (official and news
+//      sites first);
 //    - Tavily search, if TAVILY_API_KEY is set (free plan: 1000 searches a
 //      month, https://app.tavily.com, no card);
 //    - notes a person (or a bot) put in content/seo/research/*.md.
@@ -96,7 +97,45 @@ function host(u: string): string {
   }
 }
 
-async function duckduckgo(q: string): Promise<{ title: string; url: string; snippet: string }[]> {
+type Hit = { title: string; url: string; snippet: string };
+
+// DuckDuckGo sometimes drops the connection from a GitHub runner: one retry,
+// then Bing's plain results page.
+async function webSearch(q: string): Promise<Hit[]> {
+  for (let i = 0; i < 2; i++) {
+    const r = await duckduckgo(q);
+    if (r.length) return r;
+    await new Promise((res) => setTimeout(res, 3000));
+  }
+  return bing(q);
+}
+
+async function bing(q: string): Promise<Hit[]> {
+  const html = await get(`https://www.bing.com/search?q=${encodeURIComponent(q)}&setlang=ru&cc=UZ`);
+  if (!html) return [];
+  const out: Hit[] = [];
+  for (const block of html.split(/<li class="b_algo"/).slice(1)) {
+    const a = block.match(/<h2[^>]*>\s*<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/);
+    if (!a) continue;
+    let url = a[1].replace(/&amp;/g, "&");
+    // Bing wraps links as bing.com/ck/a?...&u=a1<base64url of the target>
+    const wrapped = url.match(/[?&]u=a1([^&]+)/);
+    if (wrapped) {
+      try {
+        url = Buffer.from(wrapped[1].replace(/-/g, "+").replace(/_/g, "/"), "base64").toString("utf8");
+      } catch {
+        continue;
+      }
+    }
+    if (!/^https?:\/\//.test(url) || /bing\.com|microsoft\.com/.test(host(url))) continue;
+    const p = block.match(/<p[^>]*>([\s\S]*?)<\/p>/);
+    out.push({ url, title: htmlToText(a[2]), snippet: p ? htmlToText(p[1]) : "" });
+  }
+  console.log(`facts: Bing "${q}": ${out.length} results`);
+  return out;
+}
+
+async function duckduckgo(q: string): Promise<Hit[]> {
   const html = await get(`https://html.duckduckgo.com/html/?q=${encodeURIComponent(q)}&kl=ru-ru`);
   if (!html) return [];
   const out: { title: string; url: string; snippet: string }[] = [];
@@ -162,7 +201,7 @@ export async function research(query: string, extra: string[] = []): Promise<Fac
   const found = new Map<string, { title: string; url: string; snippet: string }>();
   const tav: Source[] = [];
   for (const q of queries) {
-    for (const r of await duckduckgo(q)) if (!found.has(r.url)) found.set(r.url, r);
+    for (const r of await webSearch(q)) if (!found.has(r.url)) found.set(r.url, r);
     tav.push(...(await tavily(q)));
     if (found.size >= 12) break;
   }
