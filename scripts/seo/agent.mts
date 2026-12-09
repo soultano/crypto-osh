@@ -34,6 +34,7 @@ import { askJson, lastAnswer } from "../llm.mts";
 import fs from "node:fs";
 import path from "node:path";
 import { auditSite, suggestions } from "./audit.mts";
+import { factCheckedGuide } from "./facts.mts";
 import { analytics, searchConsole, type GscRow } from "./google.mts";
 
 const root = process.cwd();
@@ -345,14 +346,27 @@ async function main() {
 
   const taken = new Set(all.map((a) => a.slug));
   const created: string[] = [];
-  // A guide states licences, laws and company names: without a web search
-  // that day (Gemini's free search quota is small) the model writes them
-  // from memory and gets them wrong, so no guide is published then.
-  if (lastAnswer.webSearch === false && out.new_articles?.length) {
-    console.log(`Skipping ${out.new_articles.length} new guide(s): ${lastAnswer.model} answered without a web search.`);
-    out.report_ru = `${out.report_ru.trim()}\n\n_Новый гайд сегодня не опубликован: модель ${lastAnswer.model} отвечала без поиска в интернете, а факты о лицензиях и законах нужно сверять с источниками._`;
-    out.new_articles = [];
+  // A guide states licences, laws and company names, and a model without a
+  // web search that day writes them from memory (Gemini's free search quota
+  // is small). Every guide is therefore rewritten from a fact pack (the NAPP
+  // registry read live, free web search, our own notes) and checked claim by
+  // claim against it; one that still fails is not published (facts.mts).
+  if (lastAnswer.webSearch === false) console.log(`${lastAnswer.model} answered without a web search: guides depend on the fact pack.`);
+  const checked: typeof out.new_articles = [];
+  const factLog: string[] = [];
+  for (const a of (out.new_articles ?? []).slice(0, NEW_ARTICLES)) {
+    if (!validText(a.uz) || !validText(a.ru) || !validText(a.en)) continue;
+    try {
+      const r = await factCheckedGuide(a, tone);
+      factLog.push(`- ${a.slug}: ${r.log.join("; ")}`);
+      if (r.guide) checked.push(r.guide);
+    } catch (e) {
+      console.log(`fact check of ${a.slug} failed: ${String(e).slice(0, 300)}`);
+      factLog.push(`- ${a.slug}: проверка фактов не выполнилась (${String((e as Error)?.message ?? e).slice(0, 150)}), гайд не опубликован`);
+    }
   }
+  if (factLog.length) out.report_ru = `${out.report_ru.trim()}\n\n**Проверка фактов в гайдах** (модель писала ${lastAnswer.webSearch ? "с поиском" : "без поиска"}):\n${factLog.join("\n")}`;
+  out.new_articles = checked;
   for (const a of (out.new_articles ?? []).slice(0, NEW_ARTICLES)) {
     if (!validText(a.uz) || !validText(a.ru) || !validText(a.en)) {
       console.log(`skip malformed guide ${a.slug}`);

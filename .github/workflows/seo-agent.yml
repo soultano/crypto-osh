@@ -7,6 +7,9 @@
 # Secrets (repo → Settings → Secrets and variables → Actions):
 #   ANTHROPIC_API_KEY   Claude (paid), used first
 #   GEMINI_API_KEY      free Gemini key, fallback when Claude is out of credit
+#   TAVILY_API_KEY      optional, free web search for fact-checking guides
+#                       (1000 searches a month, https://app.tavily.com);
+#                       without it DuckDuckGo and the NAPP registry are used
 # Google (Search Console + GA4) needs no secret: the job signs in through
 # Workload Identity Federation in Google Cloud project crypto-osh-seo
 # (pool "github", provider "github", allowed only for this repository) as
@@ -80,6 +83,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GOOGLE_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
