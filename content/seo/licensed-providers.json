@@ -1,0 +1,30 @@
+{
+  "_about": "Snapshot of the NAPP registry of crypto-asset service licences (https://napp.uz/ru/pages/erlsp), read 2026-12-08. The SEO agent re-reads the live page on every run and falls back to this file; guides are fact-checked against both. 'brand' is the name people know the service by on the site (content/usdt-providers.json).",
+  "source": "https://napp.uz/ru/pages/erlsp",
+  "checked": "2026-12-08",
+  "active": [
+    { "entity": "ASTERIUM", "brand": "Asterium", "licences": [["crypto exchange", "CE #0006", "2026-04-02"], ["crypto depository", "CD #0007", "2026-04-02"], ["crypto shop", "CS #0017", "2026-04-02"]] },
+    { "entity": "COINPAY", "brand": "Binance (CoinPay)", "licences": [["crypto exchange", "CE #0007", "2026-10-12"], ["crypto shop", "CS #0020", "2026-10-12"]] },
+    { "entity": "PAYNET CRYPTO", "brand": "Voluto", "licences": [["crypto depository", "CD #0002", "2023-11-13"], ["crypto shop", "CS #0006", "2023-08-08"]] },
+    { "entity": "UNEX PAYMENTS", "brand": "Unexpay", "licences": [["crypto shop", "CS #0018", "2026-06-24"]] },
+    { "entity": "C-BASE", "licences": [["crypto shop", "CS #0015", "2023-07-24"]] },
+    { "entity": "T-REX", "licences": [["crypto shop", "CS #0010", "2023-09-11"]] },
+    { "entity": "CITY PAY GATE", "licences": [["crypto depository", "CD #0004", "2025-02-24"], ["crypto shop", "CS #0012", "2025-02-24"]] },
+    { "entity": "NAQD-EX", "licences": [["crypto shop", "CS #0019", "2026-08-06"]] },
+    { "entity": "MONETEX", "licences": [["crypto shop", "CS #0021", "2026-10-26"]] },
+    { "entity": "C-STORE", "licences": [["crypto shop", "CS #0022", "2026-11-09"]] },
+    { "entity": "LOCKTON HUB", "licences": [["crypto depository", "CD #0001", "2023-06-21"]] },
+    { "entity": "JAPAN DXT", "licences": [["crypto depository", "CD #0003", "2024-04-30"]] },
+    { "entity": "TGHAMYON", "licences": [["crypto depository", "CD #0006", "2025-07-18"]] }
+  ],
+  "suspended": [
+    { "entity": "CRYPTO EXPRESS", "licence": "CS #0003", "note": "suspended for six months from 2026-06-01" },
+    { "entity": "CRYPTOCORP", "licence": "CS #0007", "note": "suspended for six months from 2026-10-01" },
+    { "entity": "C-CASH", "licence": "CS #0008", "note": "suspended for six months from 2026-10-01" },
+    { "entity": "T-FIRM", "licence": "CS #0009", "note": "suspended for six months from 2026-10-01" },
+    { "entity": "CRYPTO MAGNAT", "licence": "CS #0016", "note": "suspended for six months from 2026-09-01" }
+  ],
+  "no_longer_licensed": [
+    { "entity": "KOBEA GROUP", "brand": "UzNEX", "note": "the first crypto exchange of Uzbekistan; its licence was annulled in May 2026 and the exchange closed (kun.uz, 2026-05-28)" }
+  ]
+}
