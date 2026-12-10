@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-10-asterium-tokens-uzbek-equities-mirasmanda",
+  "date": "2026-12-10T07:15:25+05:00",
+  "tags": [
+    "uzbekistan",
+    "tokenization",
+    "asterium"
+  ],
+  "sources": [
+    {
+      "name": "The Defiant",
+      "url": "https://thedefiant.io/news/tradfi-and-fintech/asterium-list-tokens-backed-uzbek-equities-mirasmanda-blockchain"
+    }
+  ],
+  "uz": {
+    "title": "Asterium Mirasmanda blokcheynida O'zbekiston aksiyalariga bog'langan to'rtta tokenni chiqaradi",
+    "summary": "Asterium kompaniyasi o'zining Mirasmanda blokcheynida O'zbekiston aksiyalari bilan ta'minlangan to'rtta investitsiya tokenini chiqarishga tayyorlanmoqda.",
+    "body": [
+      "Asterium platformasi O'zbekiston kompaniyalari aksiyalari bilan ta'minlangan to'rtta yangi investitsiya tokenini ro'yxatga kiritadi. Barcha aktivlar kompaniya yaratgan xususiy Mirasmanda blokcheynida ishlaydi.",
+      "Yangi tokenlar tarmoqdagi mavjud aktivlar ro'yxatini kengaytiradi. Mirasmanda blokcheyni ayni paytda O'zbekistonning maxsus huquqiy rejimi doirasida sinovdan o'tayotgan steyblkoin loyihasiga ham texnik xizmat ko'rsatmoqda."
+    ],
+    "take": "Mahalliy aksiyalarning tokenlashuvi oddiy fuqarolarga korxonalar ulushini to'g'ridan-to'g'ri raqamli hamyon orqali sotib olish yo'lini ochishi mumkin. Agar regulyator tajriba loyihasidan so'ng bunga to'liq ruxsat bersa, an'anaviy brokerlik hisoblariga ehtiyoj kamayadi. Hozircha ushbu to'rtta aktiv aynan qaysi kompaniyalar hisobiga chiqarilishini kuzatib borish lozim."
+  },
+  "ru": {
+    "title": "Asterium выпустит токены на акции узбекистанских компаний в блокчейне Mirasmanda",
+    "summary": "Компания Asterium готовит листинг четырех инвестиционных токенов, обеспеченных акциями предприятий Узбекистана, в своей сети Mirasmanda.",
+    "body": [
+      "Asterium готовит листинг четырех инвестиционных токенов, привязанных к акциям узбекистанских компаний. Торги пройдут в собственной блокчейн-сети Mirasmanda, которую разработала сама площадка.",
+      "Выпуск токенизированных акций расширит список доступных инструментов на этой платформе. Сеть Mirasmanda также обеспечивает работу пилотного проекта национального стейблкоина в рамках специального правового режима Узбекистана."
+    ],
+    "take": "Токенизация узбекистанских акций дает возможность покупать доли в местном бизнесе напрямую через цифровые кошельки. Если регуляторная песочница НАПП подтвердит успешность эксперимента, торговать ценными бумагами можно будет без посредничества традиционных брокеров. Перед входом в такие активы стоит дождаться раскрытия списка эмитентов и выяснить, какие именно четыре предприятия стоят за выпуском."
+  },
+  "en": {
+    "title": "Asterium to list four tokens backed by Uzbek equities on Mirasmanda blockchain",
+    "summary": "Asterium plans to list four investment tokens backed by shares of Uzbek companies on its proprietary Mirasmanda blockchain.",
+    "body": [
+      "Asterium is preparing to add four investment tokens backed by Uzbek equities to its platform. The assets will run on Mirasmanda, a proprietary blockchain network built by the company.",
+      "The new tokens will expand the range of digital assets supported on the network. Mirasmanda also provides technical infrastructure for a stablecoin pilot operating under the special legal sandbox regime in Uzbekistan."
+    ],
+    "take": "Tokenized domestic shares can offer local investors a way to hold equity in domestic companies directly through digital wallets. If the regulatory sandbox approves wider public access, residents will be able to trade local corporate assets without traditional brokerage accounts. The key detail to watch next is which specific companies back these four tokens."
+  }
+}
