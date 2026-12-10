@@ -48,6 +48,7 @@ on:
         default: ""
 
 permissions:
+  actions: read
   contents: write
   pull-requests: write
   id-token: write
@@ -57,7 +58,30 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # GitHub's schedule here often fires many hours late, so a daily Claude
+  # Code task also starts the agent at 09:47 Tashkent when nothing ran yet.
+  # A late scheduled run then skips itself if today's run already succeeded,
+  # so the agent works (and spends) once a day.
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.today.outputs.run }}
+    steps:
+      - id: today
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          start=$(date -u -d "TZ=\"Asia/Tashkent\" $(TZ=Asia/Tashkent date +%F) 00:00" +%FT%TZ)
+          done=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/seo-agent.yml/runs?per_page=20&status=success" \
+            --jq "[.workflow_runs[] | select((.event == \"schedule\" or .event == \"workflow_dispatch\") and .created_at >= \"$start\")] | length")
+          echo "successful daily runs since $start: $done"
+          if [ "${done:-0}" -gt 0 ]; then echo "run=false" >> "$GITHUB_OUTPUT"; else echo "run=true" >> "$GITHUB_OUTPUT"; fi
+
   seo:
+    needs: check
+    if: needs.check.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
