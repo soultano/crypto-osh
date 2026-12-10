@@ -59,6 +59,12 @@
     "title": "SEC Proposes Customer Crypto Custody Rules for Brokers",
     "description": "The US SEC proposed rules allowing registered broker-dealers to custody crypto assets for institutional and retail clients."
   },
+  "en/news/2026-12-10-asterium-tokens-uzbek-equities-mirasmanda": {
+    "reason": "Audit: title was 91 characters. Shortened to 49 characters to fit SERP snippets.",
+    "since": "2026-12-10",
+    "title": "Asterium to Tokenize Uzbek Equities on Mirasmanda",
+    "description": "Asterium is tokenizing shares of Uzbekistan companies on the Mirasmanda blockchain. Key details on the project and capital markets impact."
+  },
   "en/videos": {
     "reason": "Audit: shortened description to 142 chars to prevent Google truncation.",
     "since": "2026-12-08",
@@ -79,6 +85,12 @@
     "reason": "Аудит: title 72 символа, Google обрезает; смысл и цена сохранены",
     "since": "2026-12-07",
     "title": "Блокчейн-эксперты в Telegram, 12 000 сум в месяц"
+  },
+  "ru/news/2026-12-06-openai-anthropic-say-encryption-flaws-no-immediate-threat": {
+    "reason": "Audit: заголовок 78 символов и description 178 знаков сокращены до 57 и 135 символов.",
+    "since": "2026-12-10",
+    "title": "OpenAI и Anthropic: ИИ не взломает шифрование криптовалют",
+    "description": "OpenAI и Anthropic заявили, что уязвимости шифрования не несут сиюминутной угрозы для блокчейна. Позиция разработчиков и реакция рынка."
   },
   "ru/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds": {
     "reason": "Аудит: заголовок был 85 знаков. Сокращен до 58 знаков.",
@@ -125,6 +137,12 @@
     "title": "SEC предложила брокерам хранить криптоактивы клиентов",
     "description": "Американская комиссия SEC представила новые правила кастодиального хранения криптовалют для брокеров. Что меняется на рынке."
   },
+  "ru/news/2026-12-10-asterium-tokens-uzbek-equities-mirasmanda": {
+    "reason": "Audit: заголовок был 93 символа. Сокращен до 51 символа под стандарт Google.",
+    "since": "2026-12-10",
+    "title": "Asterium токенизирует акции Узбекистана в Mirasmanda",
+    "description": "Asterium выпустит токены на акции узбекистанских компаний в блокчейне Mirasmanda. Детали проекта и значение для фондового рынка страны."
+  },
   "ru/videos": {
     "reason": "Аудит: устранение дублирования описания раздела о нас и приведение длины к 138 символам.",
     "since": "2026-12-08",
@@ -151,6 +169,12 @@
     "since": "2026-12-08",
     "title": "Bitcoin va USDT narxi so'mda bugun",
     "description": "Bitcoin, USDT va boshqa kriptovalyutalarning O'zbekistondagi bugungi narxi. Litsenziyalangan provayderlar kurslari va kalkulyator."
+  },
+  "uz/news/2026-12-04-kazakhstan-to-sell-government-bonds-as-tokens-2027": {
+    "reason": "Audit: заголовок был 103 символа, description 174 знака. Приведено к лимитам поисковиков.",
+    "since": "2026-12-10",
+    "title": "Qozog'iston 2027 yilda davlat obligatsiyalarini tokenlaydi",
+    "description": "Qozog'iston 2027 yildan davlat obligatsiyalarini tokenlar ko'rinishida chiqarishni rejalashtirmoqda. Qo'shni davlat tajribasi va tahlil."
   },
   "uz/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds": {
     "reason": "Audit: sarlavha 107 belgi va tavsif 184 belgi qidiruv talablariga moslandi.",
@@ -192,11 +216,23 @@
     "title": "USDT-ni so'm kartasiga yechish va sotish: 2026 qoidalari",
     "description": "O'zbekistonda USDT-ni so'm kartasiga qonuniy yechib olish va sotish bo'yicha yo'riqnoma: litsenziyalangan provayderlar va P2P xatarlari."
   },
+  "uz/news/2026-12-09-p2p-kripto-ozbekiston-qoidalari": {
+    "reason": "Audit: заголовок был 76 символов, сокращен до 53 символов для поисковой выдачи.",
+    "since": "2026-12-10",
+    "title": "O'zbekistonda P2P kripto savdosi: qoidalar va xavflar",
+    "description": "O'zbekistonda jismoniy shaxslar o'rtasida P2P kriptovalyuta savdosi qoidalari, qonuniy cheklovlar, firibgarlik xavflari va НАПП talablari."
+  },
   "uz/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers": {
     "reason": "Аудит: заголовок был 82 знака, description 183 знака. Сокращено для мобильной выдачи Google.",
     "since": "2026-12-09",
     "title": "SEC brokerlarga kriptovalyuta saqlashga ruxsat bermoqchi",
     "description": "AQSH SEC komissiyasi litsenziyalangan brokerlarga mijozlar kripto aktivlarini saqlash qoidalarini yengillashtirishni taklif qildi."
+  },
+  "uz/news/2026-12-10-asterium-tokens-uzbek-equities-mirasmanda": {
+    "reason": "Audit: заголовок был 107 символов, обрезан Google SERP. Сокращен до 59 символов.",
+    "since": "2026-12-10",
+    "title": "Asterium Mirasmanda blokcheynida aksiyalarni tokenlashtiradi",
+    "description": "Asterium O'zbekiston kompaniyalari aksiyalarini Mirasmanda blokcheynida tokenlashtiradi. Loyiha tafsilotlari va mahalliy bozorga ta'siri."
   },
   "uz/people": {
     "reason": "Audit: description 175 belgidan 138 belgiga qisqartirildi.",

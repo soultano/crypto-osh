@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-10-kriptovalyuta-nima-oddiy-tilda",
+  "date": "2026-12-10T09:47:49+05:00",
+  "tags": [
+    "qollanma",
+    "boshlovchilarga",
+    "kriptovalyuta",
+    "qonun"
+  ],
+  "sources": [
+    {
+      "name": "NAPP — O'zbekiston Respublikasi Istiqbolli loyihalar milliy agentligi",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "Oqila Computer — Kriptovalyuta nima va nima uchun kerak",
+      "url": "https://oqila.uz/kriptovalyuta-nima-va-nima-uchun-kerak"
+    },
+    {
+      "name": "Vikipediya — Kriptovalyuta",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D0%BF%D1%82%D0%BE%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%D0%B0"
+    }
+  ],
+  "uz": {
+    "title": "Kriptovalyuta nima: yangi boshlovchilar uchun amaliy qo'llanma",
+    "summary": "Kriptovalyutaning ishlash mexanizmi, blokcheyn asosi va O'zbekistonda litsenziyalangan provayderlar orqali ishlash bo'yicha tushunarli qo'llanma.",
+    "body": [
+      "Kriptovalyuta nima? Bu jismoniy shaklga ega bo'lmagan, faqat raqamli tizimlarda aylanadigan pul birligidir. Oddiy pullar davlat markaziy banklari tomonidan chiqariladi va hisoblari tijorat banklarida yuritiladi. Kriptovalyutalarda esa markaziy boshqaruvchi idora yo'q: operatsiyalar markazlashmagan hisob-kitob protokollari orqali avtomatik tarzda qayd etiladi.",
+      "Blokcheyn qanday ishlaydi? Blokcheyn — bu ma'lumotlar zanjiridan iborat taqsimlangan ommaviy daftar. Har bir o'tkazma maxsus shifrlash usullari bilan bloklarga yig'iladi va oldingi yozuvlarga ulanadi. Tizim tasdiqlangan operatsiyalarni o'zgartirish yoki bitta raqamli belgini ikki marta sarflash imkonini bermaydi. Tranzaksiyalar to'g'ridan-to'g'ri ishtirokchilar o'rtasida o'tadi va ularni bekor qilishning imkoni bo'lmaydi.",
+      "Qaysi kriptovalyutalar eng mashhur? Birinchi va eng yirik markazlashmagan kriptovalyuta — 2009-yilda ishga tushirilgan Bitcoin. Bozor amaliyotida shartnomalarni dasturlash imkonini beruvchi Ethereum hamda AQSH dollariga bog'langan USDT (Tether) kabi stabil tokenlar keng qo'llaniladi. Ularning hozirgi narxlarini /kurs sahifamiz orqali kuzatishingiz mumkin.",
+      "Aktivlar qayerda saqlanadi? Kriptovalyuta maxsus raqamli hamyonlarda saqlanadi. Hamyon manziliga kirish faqat foydalanuvchining shaxsiy maxfiy kaliti orqali ta'minlanadi. Agar maxfiy kalit yo'qolsa yoki begonalarga berilsa, aktivlarni qaytarib olish texnik jihatdan imkonsiz bo'lib qoladi.",
+      "O'zbekistonda qaysi platformalar litsenziyaga ega? Mamlakatimizda kripto-aktivlar aylanmasini Istiqbolli loyihalar milliy agentligi (НАПП) tartibga soladi va litsenziyalaydi. Rasmiy reyestrga ko'ra, bizning hamkorimiz Asterium hamda CoinPay kripto-birja litsenziyasiga ega. Kripto-do'kon sifatida Voluto (PAYNET CRYPTO) va Unexpay (UNEX PAYMENTS) ro'yxatdan o'tgan. CRYPTO EXPRESS, CRYPTOCORP, C-CASH va T-FIRM litsenziyalari esa 2026-yilda olti oyga to'xtatilgan.",
+      "Qonuniy talablar va soliqlarni qayerdan tekshirish kerak? O'zbekiston hududida kripto-aktivlar bilan ishlash, to'lovlar qilish va soliq majburiyatlari bo'yicha eng so'nggi normativ hujjatlarni lex.uz bazasidan hamda НАПП rasmiy saytidagi normativ-huquqiy hujjatlar bo'limidan tekshirish lozim.",
+      "Firibgarlardan qanday himoyalanish kerak? Shaxsiy hamyoningiz kalitlari va tasdiqlash kodlarini hech qachon boshqalarga bermang. Ijtimoiy tarmoqlarda kafolatlangan yuqori daromad va'da qiluvchi soxta treyderlar bilan hisob-kitob qilmang va faqat faoliyati to'xtatilmagan rasmiy litsenziyali provayderlardan foydalaning."
+    ],
+    "take": "Kriptovalyuta — markaziy boshqaruvchisiz ishlaydigan raqamli aktiv. Tranzaksiyalarni faqat НАПП reyestridagi faol litsenziyaga ega birja va do'konlar orqali amalga oshiring, qonuniy me'yorlarni lex.uz orqali tekshiring va shaxsiy kalitlaringizni hech kimga bermang."
+  },
+  "ru": {
+    "title": "Что такое криптовалюта: практическое руководство для начинающих",
+    "summary": "Принцип работы криптовалют, основы блокчейна и список официально лицензированных НАПП провайдеров в Узбекистане.",
+    "body": [
+      "Что такое криптовалюта? Это цифровая валюта, учет которой ведет децентрализованная система без участия центрального банка или единого администратора. Физических банкнот или монет у нее нет. Все балансы и операции фиксируются программным протоколом в распределенной сети.",
+      "Как устроен блокчейн? Блокчейн работает как открытая распределенная база данных или бухгалтерская книга. Переводы группируются в блоки и последовательно связываются между собой с помощью криптографических методов. За счет этого в сети исключена проблема двойного расходования средств, а подтвержденную транзакцию нельзя стереть или изменить задним числом.",
+      "Какие криптовалюты существуют? Первой децентрализованной монетой стал Биткоин, созданный в 2009 году. Помимо него распространены сеть Ethereum с поддержкой смарт-контрактов и расчетный стейблкоин USDT (Tether). Актуальную стоимость криптовалют смотрите на нашей странице /kurs.",
+      "Где хранятся цифровые активы? Монеты учитываются на адресах в цифровых кошельках. Распоряжаться балансом может исключительно владелец закрытого ключа или сид-фразы. В блокчейне нет службы поддержки: если закрытый ключ утерян или украден, восстановить доступ к монетам невозможно.",
+      "Кто имеет лицензию в Узбекистане? Оборот криптоактивов в стране регулирует Национальное агентство перспективных проектов (НАПП). По государственному реестру статус криптобиржи имеют наш партнер Asterium и CoinPay. В статусе криптомагазина работают Voluto (PAYNET CRYPTO) и Unexpay (UNEX PAYMENTS). Лицензии CRYPTO EXPRESS, CRYPTOCORP, C-CASH и T-FIRM в 2026 году были приостановлены агентством на шесть месяцев.",
+      "Где проверять законы и правила? Все действующие ограничения на использование криптоактивов, порядок операций и правила налогообложения следует проверять в официальной базе lex.uz и в разделе документов на сайте napp.uz.",
+      "Как защитить свои средства? Никогда не передавайте закрытые ключи и пароли посторонним лицам. Избегайте предложений о гарантированной прибыли в мессенджерах и проверяйте статус лицензии любой платформы в реестре НАПП перед отправкой денег."
+    ],
+    "take": "Криптовалюта представляет собой независимый цифровой актив на базе блокчейна. В Узбекистане работайте только с лицензированными НАПП сервисами, проверяйте законы на lex.uz и держите ключи от кошелька в тайне."
+  },
+  "en": {
+    "title": "What is cryptocurrency: practical guide for beginners",
+    "summary": "Understand how cryptocurrency works, how blockchain secures transactions, and how to verify licensed providers in Uzbekistan.",
+    "body": [
+      "What is cryptocurrency? It is a digital currency managed by a decentralized protocol rather than a central bank or corporate intermediary. It has no physical cash form; balances are represented as numeric entries recorded across an automated, distributed computer network.",
+      "How does blockchain work? A blockchain functions as a distributed, tamper-resistant ledger. Transactions are cryptographically verified, grouped into sequential blocks, and permanently recorded. This structure prevents double spending and ensures that confirmed transactions cannot be altered or reversed.",
+      "What are the major cryptocurrencies? Bitcoin was the first decentralized cryptocurrency, launched in 2009. Other widely adopted assets include Ethereum, which supports smart contracts, and USDT (Tether), which is pegged to the US dollar. You can follow real-time prices on our /kurs page.",
+      "Where are crypto assets stored? Cryptocurrencies are held in digital wallets protected by public and private cryptographic keys. Access to wallet funds is restricted strictly to whoever holds the private key; if this key is exposed or lost, the funds cannot be recovered.",
+      "Which providers are licensed in Uzbekistan? The crypto-asset industry is regulated by the National Agency for Perspective Projects (NAPP). Under the NAPP electronic register, our partner Asterium and CoinPay hold crypto exchange licences. Active crypto shop licences are held by Voluto (PAYNET CRYPTO) and Unexpay (UNEX PAYMENTS), while licences for CRYPTO EXPRESS, CRYPTOCORP, C-CASH, and T-FIRM were suspended for six months in 2026.",
+      "Where can you check legal requirements? Specific legal provisions, transaction rules, and tax mandates governing crypto operations in Uzbekistan should be verified on lex.uz and on the official NAPP portal at napp.uz.",
+      "How can you prevent loss and fraud? Keep your private keys and recovery seeds strictly confidential. Steer clear of social media promoters promising guaranteed returns, and verify that any counterparty maintains an active licence on the NAPP registry before transferring funds."
+    ],
+    "take": "Cryptocurrency is a decentralized digital asset running on transparent blockchain networks. In Uzbekistan, use only active providers registered with NAPP, consult lex.uz for legal rules, and never share your private wallet keys."
+  }
+}

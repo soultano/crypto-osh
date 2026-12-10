@@ -139,5 +139,24 @@
       "clicks": 4,
       "impressions": 51
     }
+  },
+  {
+    "date": "2026-12-10",
+    "changes": [
+      "override uz/news/2026-12-10-asterium-tokens-uzbek-equities-mirasmanda: Asterium Mirasmanda blokcheynida aksiyalarni tokenlashtiradi",
+      "override ru/news/2026-12-10-asterium-tokens-uzbek-equities-mirasmanda: Asterium токенизирует акции Узбекистана в Mirasmanda",
+      "override en/news/2026-12-10-asterium-tokens-uzbek-equities-mirasmanda: Asterium to Tokenize Uzbek Equities on Mirasmanda",
+      "override uz/news/2026-12-09-p2p-kripto-ozbekiston-qoidalari: O'zbekistonda P2P kripto savdosi: qoidalar va xavflar",
+      "override ru/news/2026-12-06-openai-anthropic-say-encryption-flaws-no-immediate-threat: OpenAI и Anthropic: ИИ не взломает шифрование криптовалют",
+      "override uz/news/2026-12-04-kazakhstan-to-sell-government-bonds-as-tokens-2027: Qozog'iston 2027 yilda davlat obligatsiyalarini tokenlaydi",
+      "new guide 2026-12-10-kriptovalyuta-nima-oddiy-tilda for \"kriptovalyuta nima\""
+    ],
+    "articles": [
+      "2026-12-10-kriptovalyuta-nima-oddiy-tilda"
+    ],
+    "totals": {
+      "clicks": 7,
+      "impressions": 62
+    }
   }
 ]
