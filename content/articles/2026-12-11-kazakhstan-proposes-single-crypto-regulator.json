@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-11-kazakhstan-proposes-single-crypto-regulator",
+  "date": "2026-12-11T01:09:19+05:00",
+  "tags": [
+    "kazakhstan",
+    "regulation",
+    "tokenization"
+  ],
+  "sources": [
+    {
+      "name": "Tengrinews",
+      "url": "https://tengrinews.kz/kazakhstan_news/v-kazahstane-predlojili-sozdat-novyiy-gosorgan-614928/"
+    }
+  ],
+  "uz": {
+    "title": "Qozog'istonda kripto sohasi uchun yagona davlat organi tuzish taklif qilindi",
+    "summary": "Qozog'iston parlamenti deputati Yuriy Li raqamli aktivlarni tartibga soluvchi yagona idora tuzish va qonunchilikdagi bo'shliqlarni bartaraf etishni so'radi.",
+    "body": [
+      "Qozog'iston parlamenti yig'ilishida kripto sohasini nazorat qiluvchi alohida davlat organini tuzish taklifi bildirildi. Bu haqda deputat Yuriy Li Milliy bank raisi Timur Suleymenov nomiga yuborilgan so'rovida ma'lum qildi.",
+      "Deputatlar fikricha, raqamli aktivlar aylanmasida vujudga kelgan huquqiy bo'shliqlar tokenizatsiya rivojiga to'sqinlik qilmoqda va investorlar ishonchini pasaytirmoqda. Shu sababli Milliy bankdan qonunchilikdagi kamchiliklarni bartaraf etish bo'yicha birlashgan reja taqdim etish talab qilindi."
+    ],
+    "take": "O'zbekistonda bu sohani boshidan buyon yagona organ sifatida NAPR boshqarib kelmoqda. Agar Qozog'iston ham shunday modelga o'tsa, ikki davlat o'rtasida ishlaydigan loyihalar uchun umumiy talablar aniqroq bo'ladi."
+  },
+  "ru": {
+    "title": "В Казахстане предложили создать единый госорган для крипторынка",
+    "summary": "Депутат Юрий Ли направил запрос главе Нацбанка с предложением создать единый регулятор цифровых активов и закрыть пробелы в законах.",
+    "body": [
+      "На заседании Курултая в Казахстане предложили учредить единый государственный орган для регулирования криптоиндустрии. Депутат Юрий Ли озвучил соответствующий запрос на имя председателя Национального банка Тимура Сулейменова.",
+      "Депутаты отметили, что в обороте цифровых активов возник правовой вакуум. По их оценке, пробелы в правилах мешают развитию токенизации и снижают доверие инвесторов к местному рынку. Парламентарии попросили Нацбанк представить консолидированный план по исправлению ситуации."
+    ],
+    "take": "В Узбекистане весь крипторынок ведет один орган — НАПП. Казахстан движется к похожей схеме, что со временем упростит работу сервисов между нашими странами."
+  },
+  "en": {
+    "title": "Kazakhstan Lawmaker Proposes Single Regulator for Crypto Industry",
+    "summary": "Kazakh lawmaker Yuri Li asked the central bank to create a unified state agency for digital assets and address regulatory gaps.",
+    "body": [
+      "A member of Kazakhstan's Kurultai proposed establishing a single government agency to regulate the cryptocurrency industry. Lawmaker Yuri Li raised the request during a parliamentary session in an official inquiry to National Bank Chairman Timur Suleimenov.",
+      "Lawmakers said regulatory gaps in digital asset trading have created a legal vacuum that slows down tokenization and harms investor confidence. The inquiry urged the central bank to present a consolidated plan to resolve these issues."
+    ],
+    "take": "Uzbekistan already oversees its crypto market through a single body, NAPP. If Kazakhstan adopts a similar centralized structure, rules for companies operating across both markets will become much more predictable."
+  }
+}
