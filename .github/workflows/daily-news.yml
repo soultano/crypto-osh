@@ -2,9 +2,11 @@
 # else the day's biggest world crypto story), commits it to main so Vercel
 # redeploys the site, then posts it to the Telegram channel as plain text
 # with a link to the site and no link preview.
-# Started every morning at 06:07 Tashkent by a Claude Code scheduled task
+# Started every morning at 07:41 Tashkent by a Claude Code scheduled task
 # (workflow_dispatch), because GitHub's own schedule runs hours late here.
-# The two GitHub schedules, 06:17 and 09:41 Tashkent, stay as a backup. The script does nothing
+# The two GitHub schedules, 07:53 and 08:37 Tashkent, stay as a backup. A
+# scheduled run that GitHub starts outside 07:00–10:59 Tashkent does nothing,
+# so a late run never posts to the channel at night. The script does nothing
 # when today's story is already published, so the channel never gets two.
 # Secrets (repo → Settings → Secrets and variables → Actions):
 #   ANTHROPIC_API_KEY       Claude (paid), used first
@@ -21,8 +23,8 @@ name: Daily news
 
 on:
   schedule:
-    - cron: "17 1 * * *"
-    - cron: "41 4 * * *"
+    - cron: "53 2 * * *"
+    - cron: "37 3 * * *"
   workflow_dispatch:
     inputs:
       count:
@@ -59,7 +61,13 @@ jobs:
           NEWS_MAX: ${{ inputs.count }}
           NEWS_FORCE: ${{ inputs.count != '' && '1' || '' }}
           NEWS_EFFORT: ${{ vars.NEWS_EFFORT }}
-        run: node scripts/news/generate.mts
+        run: |
+          hour=$(TZ=Asia/Tashkent date +%-H)
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$hour" -lt 7 ] || [ "$hour" -gt 10 ]; }; then
+            echo "Scheduled run started at ${hour}h Tashkent, outside the 07–10 posting window; skipping."
+            exit 0
+          fi
+          node scripts/news/generate.mts
 
       - name: Commit and push
         id: push
