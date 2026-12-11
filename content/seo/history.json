@@ -177,5 +177,24 @@
       "clicks": 9,
       "impressions": 69
     }
+  },
+  {
+    "date": "2026-12-11",
+    "changes": [
+      "override ru/news/2026-12-05-bitcoin-crashes-below-42000-lowest-since-2024: Биткоин упал ниже $42 000: причины и обвал рынка",
+      "override uz/news/2026-12-05-bitcoin-crashes-below-42000-lowest-since-2024: Bitkoin $42 000 dan pastga tushdi: sabablar va tahlil",
+      "override en/news/2026-12-05-bitcoin-crashes-below-42000-lowest-since-2024: Bitcoin Crashes Below $42,000: Market Drop Analysis",
+      "override ru/news/2026-12-03-nsa-urges-faster-post-quantum-encryption-shift: АНБ США призвало ускорить переход на квантовую защиту",
+      "override uz/news/2026-12-03-nsa-urges-faster-post-quantum-encryption-shift: AQSH milliy xavfsizlik agentligi kvant himoyasini so'radi",
+      "override ru/news/2026-11-25-where-usdt-cheaper-uzbekistan: Где дешевле купить USDT в Узбекистане: сравнение курсов",
+      "new guide 2026-12-11-ton-kriptovalyuta-ozbekistonda for \"ton narxi uzbekistonda\""
+    ],
+    "articles": [
+      "2026-12-11-ton-kriptovalyuta-ozbekistonda"
+    ],
+    "totals": {
+      "clicks": 9,
+      "impressions": 69
+    }
   }
 ]

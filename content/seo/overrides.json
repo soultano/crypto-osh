@@ -14,6 +14,12 @@
     "since": "2026-12-07",
     "title": "Blockchain experts on Telegram, 12,000 UZS/month"
   },
+  "en/news/2026-12-05-bitcoin-crashes-below-42000-lowest-since-2024": {
+    "reason": "Audit: title 80 chars and description 186 chars truncated in SERP.",
+    "since": "2026-12-11",
+    "title": "Bitcoin Crashes Below $42,000: Market Drop Analysis",
+    "description": "Bitcoin fell to its lowest level since 2024. Key market drivers, liquidation details and what it means for crypto traders."
+  },
   "en/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds": {
     "reason": "Audit: title was 81 characters. Shortened to fit search snippet limits.",
     "since": "2026-12-09",
@@ -92,11 +98,29 @@
     "since": "2026-12-07",
     "title": "Блокчейн-эксперты в Telegram, 12 000 сум в месяц"
   },
+  "ru/news/2026-11-25-where-usdt-cheaper-uzbekistan": {
+    "reason": "Audit: title 77 chars truncated in SERP.",
+    "since": "2026-12-11",
+    "title": "Где дешевле купить USDT в Узбекистане: сравнение курсов",
+    "description": "Сравнение курсов USDT у лицензированных провайдеров НАПП в Узбекистане: как безопасно купить крипто-доллар с минимальной комиссией."
+  },
+  "ru/news/2026-12-03-nsa-urges-faster-post-quantum-encryption-shift": {
+    "reason": "Audit: title 91 chars and description 277 chars truncated in SERP.",
+    "since": "2026-12-11",
+    "title": "АНБ США призвало ускорить переход на квантовую защиту",
+    "description": "Агентство национальной безопасности США рекомендует перейти на постквантовое шифрование для защиты блокчейна и цифровых систем."
+  },
   "ru/news/2026-12-04-kazakhstan-to-sell-government-bonds-as-tokens-2027": {
     "reason": "Audit: заголовок был 88 знаков, укорочен до 47 знаков под лимиты поисковых сниппетов.",
     "since": "2026-12-11",
     "title": "Казахстан токенизирует гособлигации к 2027 году",
     "description": "Казахстан готовится выпустить государственные облигации в виде цифровых токенов к 2027 году. Разбор планов соседней страны."
+  },
+  "ru/news/2026-12-05-bitcoin-crashes-below-42000-lowest-since-2024": {
+    "reason": "Audit: title 71 chars and description 191 chars truncated in SERP.",
+    "since": "2026-12-11",
+    "title": "Биткоин упал ниже $42 000: причины и обвал рынка",
+    "description": "Цена биткоина опустилась до минимума с 2024 года. Разбор причин падения рынка криптовалют и рекомендации для инвесторов в Узбекистане."
   },
   "ru/news/2026-12-06-openai-anthropic-say-encryption-flaws-no-immediate-threat": {
     "reason": "Audit: заголовок 78 символов и description 178 знаков сокращены до 57 и 135 символов.",
@@ -194,11 +218,23 @@
     "title": "Bitcoin va USDT narxi so'mda bugun",
     "description": "Bitcoin, USDT va boshqa kriptovalyutalarning O'zbekistondagi bugungi narxi. Litsenziyalangan provayderlar kurslari va kalkulyator."
   },
+  "uz/news/2026-12-03-nsa-urges-faster-post-quantum-encryption-shift": {
+    "reason": "Audit: title 108 chars and description 308 chars truncated in SERP.",
+    "since": "2026-12-11",
+    "title": "AQSH milliy xavfsizlik agentligi kvant himoyasini so'radi",
+    "description": "AQSH ANB-si blokcheyn va raqamli tizimlarni kvant kompyuterlari xavfidan saqlash uchun shifrlashni yangilashni tavsiya qildi."
+  },
   "uz/news/2026-12-04-kazakhstan-to-sell-government-bonds-as-tokens-2027": {
     "reason": "Audit: заголовок был 103 символа, description 174 знака. Приведено к лимитам поисковиков.",
     "since": "2026-12-10",
     "title": "Qozog'iston 2027 yilda davlat obligatsiyalarini tokenlaydi",
     "description": "Qozog'iston 2027 yildan davlat obligatsiyalarini tokenlar ko'rinishida chiqarishni rejalashtirmoqda. Qo'shni davlat tajribasi va tahlil."
+  },
+  "uz/news/2026-12-05-bitcoin-crashes-below-42000-lowest-since-2024": {
+    "reason": "Audit: title 91 chars and description 235 chars truncated in SERP.",
+    "since": "2026-12-11",
+    "title": "Bitkoin $42 000 dan pastga tushdi: sabablar va tahlil",
+    "description": "Bitcoin narxi 2024 yildan berki eng past darajaga tushdi. Bozor qulashi sabablari va O'zbekiston foydalanuvchilari uchun tahlil."
   },
   "uz/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds": {
     "reason": "Audit: sarlavha 107 belgi va tavsif 184 belgi qidiruv talablariga moslandi.",

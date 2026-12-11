@@ -1,0 +1,60 @@
+{
+  "slug": "2026-12-11-ton-kriptovalyuta-ozbekistonda",
+  "date": "2026-12-11T14:31:49+05:00",
+  "tags": [
+    "qollanma",
+    "ton",
+    "toncoin",
+    "telegram",
+    "kurs"
+  ],
+  "sources": [
+    {
+      "name": "Электронный реестр лицензий НАПП",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "OKX: Конвертация TON в UZS",
+      "url": "https://www.okx.com/ru/convert/ton-to-uzs"
+    }
+  ],
+  "uz": {
+    "title": "TON narxi O'zbekistonda: qonuniy xarid va qoidalar",
+    "summary": "O'zbekistonda TON narxi qanday shakllanishi, Telegram hamyonlari va aktivni faqat NAPP litsenziyasiga ega xizmatlar orqali olish qoidalari haqida.",
+    "body": [
+      "TON nima va u Telegram bilan qanday bog'langan? TON blokcheyni The Open Network tarmog'iga tegishli bo'lib, uning ichki hisob-kitob vositasi Toncoin (TON) hisoblanadi. Aktiv Telegram ilovalari, botlar, mini-ilovalar va tarmoqdagi tranzaksiyalar to'lovlari (gas) uchun keng qo'llaniladi. Tarmoqda USDT kabi steyblkoinlar ham aylanadi.",
+      "TON narxi so'mda nimaga bog'liq va uni qayerdan kuzatish mumkin? TON/UZS kursi xalqaro bozorlardagi talab va taklif, global savdo hajmlari hamda O'zbekiston so'mining holatiga qarab o'zgaradi. Shuningdek, mahalliy provayderlar xizmat haqi va spred hisobga olinadi. Aniq va yangilangan ko'rsatkichlarni bilish uchun narxlarni /kurs sahifamizdan tekshiring.",
+      "O'zbekistonda TON aktivini qanday provayderlar orqali olish mumkin? Mamlakatimizda kripto-aktivlar oldi-sotdisi faqat NAPP litsenziyasiga ega bo'lgan subyektlar orqali amalga oshiriladi. Masalan, hamkorimiz Asterium kripto-birjasi va kripto-do'koni, CoinPay (Binance bilan bog'liq) yoki Voluto (Paynet Crypto) kabi faol litsenziyali provayderlardan foydalanish lozim.",
+      "Telegram ichidagi Wallet va boshqa hamyonlar xavfsizmi? NAPP elektron reyestrida TGHAMYON (Wallet Global Ventures Limited) kripto-depozitariy litsenziyasiga ega kompaniya sifatida ro'yxatdan o'tgan. Hamyonlardan foydalanganda begona botlarga shaxsiy kalitlarni kiritmaslik va shubhali havolalarga aldanmaslik kerak.",
+      "Telegram guruhlaridagi P2P savdosi nega xavfli? Litsenziyasiz shaxslar yoki norasmiy guruhlar orqali kartadan kartaga o'tkazma qilib TON olish qonunbuzarlik hisoblanadi. Bunday bitimlar firibgarlikka duch kelish va hisoblarning bloklanish xavfini oshiradi.",
+      "Qonuniy talablar va javobgarlik bo'yicha nimani bilish zarur? O'zbekistonda kripto aylanmasi qat'iy tartibga solingan va noqonuniy savdo uchun choralar ko'zda tutilgan. Jarimalar va amaldagi me'yoriy hujjatlarning to'liq matnini mustaqil ravishda lex.uz portalidan tekshirish tavsiya etiladi."
+    ],
+    "take": "TON bilan ishlashda tekinga token va'da qiluvchi Telegram botlaridan saqlaning, joriy kursni /kurs sahifasida kuzatib boring va barcha operatsiyalarni faqat NAPP reyestridagi Asterium kabi rasmiy provayderlar orqali bajaring."
+  },
+  "ru": {
+    "title": "Курс TON в Узбекистане: легальная покупка и риски",
+    "summary": "Разбираем, от чего зависит курс TON к суму, как безопасно пользоваться Telegram-кошельками и почему покупать актив нужно только через провайдеров НАПП.",
+    "body": [
+      "Что такое TON и как он связан с мессенджером Telegram? Блокчейн The Open Network использует монету Toncoin (TON) как расчетную единицу сети. Токен обеспечивает оплату комиссий за транзакции (gas), задействован в Telegram-ботах, мини-приложениях и поддерживает переводы стейблкоинов вроде USDT внутри сети TON.",
+      "От чего зависит курс TON в сумах и где его смотреть? Котировка пары TON/UZS формируется на основе рыночного спроса и предложения на глобальных площадках, объемов торгов и курса узбекского сума. В обменных сервисах на цену также влияет локальная комиссия. Актуальные значения всегда можно проверить в нашем разделе /kurs.",
+      "Где легально покупать TON в Узбекистане? По правилам республики операции с крипто-активами проводятся исключительно через лицензированных НАПП провайдеров. К активным лицензиатам относятся криптобиржа и криптомагазин нашего партнера Asterium, биржа CoinPay, а также криптомагазин Voluto (PAYNET CRYPTO).",
+      "Безопасны ли кошельки TON и бот Wallet в Telegram? В реестре НАПП действует крипто-депозитарий TGHAMYON, учрежденный Wallet Global Ventures Limited. При работе с любыми некастодиальными или встроенными кошельками критически важно не передавать секретные фразы посторонним и не переходить по сомнительным ссылкам.",
+      "Чем опасен P2P-обмен TON через Telegram-каналы? Сделки с рук по переводу сумов на банковские карты вне правового поля запрещены. Пользователь рискует столкнуться с мошенниками, потерять средства или получить блокировку карты из-за сомнительного происхождения денег.",
+      "Какие требования закона действуют в отношении оборота крипты? В Узбекистане деятельность без лицензии НАПП преследуется по закону. Чтобы изучить конкретные статьи правонарушений и регламенты для физических лиц, проверяйте актуальные акты на lex.uz."
+    ],
+    "take": "Не доверяйте сомнительным розыгрышам в Telegram, следите за котировками на /kurs и совершайте сделки с TON только через легальных провайдеров из реестра НАПП, таких как Asterium."
+  },
+  "en": {
+    "title": "TON Price in Uzbekistan: Legal Buying and Rules",
+    "summary": "Understand how the TON to UZS rate works, Telegram wallet options, and why Toncoin must be purchased strictly through NAPP-licensed services.",
+    "body": [
+      "What is TON and how is it integrated with Telegram? Toncoin (TON) is the native cryptocurrency of The Open Network. It serves as gas for transaction fees and powers Telegram-based bots, mini-apps, and network ecosystems that also support stablecoins such as USDT.",
+      "What factors determine the TON price in UZS? The TON/UZS exchange rate is driven by international market supply and demand, aggregated trade volume (VWAP), and the strength of the Uzbek som. Local platform markups and spreads also apply. You can track real-time rates on our /kurs page.",
+      "Where can you legally purchase TON in Uzbekistan? Crypto-asset transactions in Uzbekistan must be conducted via service providers registered with NAPP. Active licensees include our partner Asterium (crypto exchange and crypto shop), CoinPay, and Voluto (PAYNET CRYPTO).",
+      "Are Telegram wallets and TON storage solutions safe? The official NAPP licence registry lists TGHAMYON (owned by Wallet Global Ventures Limited) as an active crypto depository. Users should exercise caution, protect secret recovery phrases, and beware of scam giveaways promising free tokens.",
+      "What are the risks of P2P trading in unofficial Telegram chats? Buying TON through direct card-to-card transfers in unverified Telegram groups bypasses local regulation. Such transfers carry severe fraud risks, payment disputes, and possible bank account freezes.",
+      "What legal requirements apply to crypto operations? Operating outside the authorized framework is unlawful in Uzbekistan. For detailed legal provisions and applicable regulations, verify the official documentation directly on lex.uz."
+    ],
+    "take": "Avoid clicking suspicious token giveaway links on Telegram, check current prices at /kurs, and trade TON only through authorized NAPP providers like Asterium."
+  }
+}
