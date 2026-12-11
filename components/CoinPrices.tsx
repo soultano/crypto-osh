@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { coinBySymbol } from "@/content/coins";
 import { pricesText } from "@/content/news";
 import type { Locale } from "@/lib/i18n";
 import { fmtUsd, fmtUzs, type Prices } from "@/lib/prices";
@@ -17,18 +19,24 @@ export function CoinPrices({ prices, locale, limit }: { prices: Prices; locale: 
           </tr>
         </thead>
         <tbody>
-          {prices.coins.slice(0, limit).map((c) => (
-            <tr key={c.symbol}>
-              <th scope="row">
+          {prices.coins.slice(0, limit).map((c) => {
+            const page = coinBySymbol(c.symbol);
+            const label = (
+              <>
                 <strong>{c.symbol}</strong> <span className="muted">{c.name}</span>
-              </th>
+              </>
+            );
+            return (
+            <tr key={c.symbol}>
+              <th scope="row">{page ? <Link href={`/${locale}/kurs/${page.slug}`}>{label}</Link> : label}</th>
               <td>{fmtUzs(c.uzs)}</td>
               <td>{fmtUsd(c.usd)}</td>
               <td className={c.change24h === null ? "" : c.change24h >= 0 ? "up" : "down"}>
                 {c.change24h === null ? "—" : `${c.change24h >= 0 ? "+" : ""}${c.change24h.toFixed(2)}%`}
               </td>
             </tr>
-          ))}
+            );
+          })}
         </tbody>
       </table>
     </div>

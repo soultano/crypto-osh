@@ -3796,3 +3796,61 @@ main:has(.cm-page) > #community {
     padding-right: 20px;
   }
 }
+
+/* Coin pages: /kurs/<coin> */
+.crumbs a {
+  color: inherit;
+}
+.coin-answer {
+  font-size: clamp(1.4rem, 4vw, 2.2rem);
+  margin: 0.4em 0 0.3em;
+}
+.coin-answer small {
+  font-size: 0.55em;
+  white-space: nowrap;
+}
+.coin-answer .up,
+.coin-links .up {
+  color: var(--up, #16a34a);
+}
+.coin-answer .down {
+  color: var(--down, #dc2626);
+}
+.coin-tables {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  margin-bottom: 1.5rem;
+}
+.coin-tables caption {
+  text-align: left;
+  padding: 0.8rem 1rem 0.4rem;
+}
+.prices th a {
+  color: inherit;
+  text-decoration: none;
+}
+.prices th a:hover strong {
+  text-decoration: underline;
+}
+.coin-links {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  margin-bottom: 2rem;
+}
+.coin-links a {
+  display: flex;
+  flex-direction: column;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--line, rgba(127, 127, 127, 0.25));
+  border-radius: 12px;
+  text-decoration: none;
+  color: inherit;
+}
+.coin-links span {
+  font-size: 0.85em;
+  opacity: 0.75;
+}
