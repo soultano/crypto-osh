@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-12-o-zbekistonda-kriptovalyuta-saqlash-qoidalari",
+  "date": "2026-12-12T00:45:01+05:00",
+  "tags": [
+    "qollanma",
+    "qonun",
+    "xavfsizlik",
+    "hamyon"
+  ],
+  "sources": [
+    {
+      "name": "NAPP litsenziyalar reyestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "PQ-3926-son qaror (Lex.uz)",
+      "url": "https://lex.uz/ru/docs/-3891616"
+    },
+    {
+      "name": "Spot.uz: Kripto-aktivlar qonunchiligi",
+      "url": "https://www.spot.uz/oz/2026/03/03/payment-cryptocurrencies/"
+    }
+  ],
+  "uz": {
+    "title": "O‘zbekistonda kriptovalyuta saqlash qoidalari",
+    "summary": "O‘zbekistonda kriptovalyutani shaxsiy hamyonlarda va NAPP litsenziyasiga ega depozitariylarda saqlash qonuniy asoslari hamda cheklovlar.",
+    "body": [
+      "O‘zbekistonda kriptovalyuta saqlash mumkinmi? Ha, qonunchilik fuqarolarga kripto-aktivlarga egalik qilishni va ularni saqlashni taqiqlamaydi. Biroq oldi-sotdi operatsiyalari faqat Istiqbolli loyihalar milliy agentligi (NAPP) tomonidan berilgan litsenziyaga ega provayderlar orqali amalga oshirilishi shart.",
+      "Qaysi depozitariylar va birjalar rasmiy litsenziyaga ega? Mablag‘larni mahalliy darajada saqlash uchun NAPP reyestridagi litsenziyali subyektlardan foydalanish mumkin. Bular qatoriga hamkorimiz Asterium (birja CE #0006 va depozitariy CD #0007), Lockton Hub (CD #0001), Paynet Crypto (Voluto, CD #0002), City Pay Gate (CD #0004), TGHamyon (CD #0006) hamda CoinPay birjasi (CE #0007) kiradi.",
+      "Shaxsiy va apparat hamyonlardan foydalanish mumkinmi? Aktivlarni Ledger kabi shaxsiy apparat yoki dasturiy hamyonlarda saqlash taqiqlanmagan. Bunday shaxsiy hamyonlarda kalitlarga faqat foydalanuvchi egalik qiladi va xavfsizlik uchun to‘liq o‘zi javobgar bo‘ladi.",
+      "Kriptovalyuta bilan to‘lov qilish mumkinmi? Yo‘q, O‘zbekiston hududida kripto-aktivlar qonuniy to‘lov vositasi hisoblanmaydi. Tovar va xizmatlar uchun to‘lovlar faqat milliy valyutada amalga oshiriladi, istisno holatlari haqida lex.uz orqali ma’lumot olish mumkin.",
+      "Kripto-aktivlar aylanmasiga soliq solinadimi? PQ-3926-son qarorga ko‘ra, jismoniy va yuridik shaxslarning kripto-aktivlar aylanmasi bilan bog‘liq operatsiyalari soliq solish obyekti hisoblanmaydi va ushbu operatsiyalardan olingan daromadlar soliq bazasiga kiritilmaydi.",
+      "Litsenziyasiz shaxslar bilan ayirboshlash xavfi nimada? Kriptovalyutani litsenziyasiz shaxslar orqali ayirboshlash yoki noqonuniy P2P sxemalarida qatnashish javobgarlikka sabab bo‘ladi. Tegishli choralar va qonun talablari bilan lex.uz saytida tanishish lozim.",
+      "Litsenziyasiz xorijiy platformalarda mablag‘ saqlash xavflimi? NAPP litsenziyasiga ega bo‘lmagan xorijiy platformalarga kirish O‘zbekistonda cheklangan. Bunday platformalarda aktivlar bloklanishi xavfi mavjud va ular mahalliy qonunchilik bilan himoyalanmaydi."
+    ],
+    "take": "Kriptovalyutani shaxsiy hamyonda yoki NAPP litsenziyasiga ega depozitariylarda (masalan, Asterium) saqlash qonuniydir. Kriptodan to‘lov vositasi sifatida foydalanmang va aktivlarni naqdlashtirishda noqonuniy P2P o‘rniga faqat rasmiy reyestrdagi platformalarni tanlang."
+  },
+  "ru": {
+    "title": "Правила хранения криптовалюты в Узбекистане",
+    "summary": "Законность хранения криптоактивов в Узбекистане: личные кошельки, реестр депозитариев НАПП и установленные ограничения.",
+    "body": [
+      "Можно ли хранить криптовалюту в Узбекистане? Да, законодательство не запрещает гражданам владеть криптовалютой и хранить ее. Однако совершать операции купли-продажи разрешено исключительно через провайдеров, получивших лицензию Национального агентства перспективных проектов (НАПП).",
+      "Какие депозитарии и биржи имеют официальную лицензию? Хранить активы внутри страны можно у участников с лицензиями НАПП. Среди них наш партнер Asterium (биржа CE #0006 и депозитарий CD #0007), Lockton Hub (CD #0001), Paynet Crypto (Voluto, CD #0002), City Pay Gate (CD #0004), TGHamyon (CD #0006), а также криптобиржа CoinPay (CE #0007).",
+      "Разрешено ли использовать личные кошельки? Держать активы на личных аппаратных или программных устройствах, таких как Ledger, законом не запрещено. В этом случае приватные ключи находятся у владельца, и ответственность за сохранность монет лежит на нем.",
+      "Можно ли расплачиваться криптовалютой? Нет, на территории Узбекистана криптоактивы не являются расчетным средством. Единственное законное средство платежа — сум, а точные нормы законодательства и возможные исключения проверяются на lex.uz.",
+      "Облагаются ли операции с криптовалютой налогом? Согласно постановлению ПП-3926, операции физических и юридических лиц, связанные с оборотом криптоактивов, не являются объектом налогообложения, а полученные доходы не включаются в налоговую базу.",
+      "Чем опасен нелегальный обмен? Сделки с криптовалютой через нелицензированных посредников и незаконный P2P-обмен влекут за собой ответственность. Ознакомиться с конкретными правовыми нормами можно на lex.uz.",
+      "Опасно ли хранить активы на нелицензированных площадках? Доступ к зарубежным платформам без лицензии НАПП на территории республики ограничен. Хранение средств на таких ресурсах несет риски блокировки без правовой защиты в Узбекистане."
+    ],
+    "take": "Хранить криптовалюту на личных кошельках или в депозитариях с лицензией НАПП (например, Asterium) законно. Не используйте крипту для оплаты покупок и не меняйте монеты с рук — работайте только с сервисами из официального реестра."
+  },
+  "en": {
+    "title": "Rules for holding cryptocurrency in Uzbekistan",
+    "summary": "Legal framework for holding crypto assets in Uzbekistan: personal wallets, NAPP-licensed depositories, and local restrictions.",
+    "body": [
+      "Is it legal to hold cryptocurrency in Uzbekistan? Yes, domestic legislation does not prohibit individuals from owning and storing digital assets. However, buying and selling crypto assets must be conducted strictly through service providers licensed by NAPP.",
+      "Which depositories and exchanges are officially licensed? Regulated custody within the country is available through NAPP licensees. These include our partner Asterium (exchange CE #0006, depository CD #0007), Lockton Hub (CD #0001), Paynet Crypto (Voluto, CD #0002), City Pay Gate (CD #0004), TGHamyon (CD #0006), and CoinPay exchange (CE #0007).",
+      "Can you store crypto on personal wallets? Keeping funds in self-custody software or hardware wallets like Ledger is permissible. The user retains complete control over private keys and remains fully responsible for asset protection.",
+      "Can cryptocurrency be used for payments? No, crypto assets are not accepted as legal tender in Uzbekistan. The Uzbek som remains the only authorized currency for settling goods and services; legal details can be reviewed on lex.uz.",
+      "Are crypto asset transactions taxed? According to Presidential Resolution PP-3926, operations of legal entities and individuals associated with the turnover of crypto assets are not taxable, and revenues derived from such transactions are excluded from the tax base.",
+      "What are the risks of unlicensed exchange? Conducting crypto transactions with unlicensed intermediaries or participating in illegal P2P operations breaches the law. Exact penalties and legal requirements should be checked on lex.uz.",
+      "Is it risky to hold crypto on unlicensed foreign platforms? Access to foreign crypto services without a NAPP licence is restricted in Uzbekistan. Keeping funds on these venues carries freeze risks without recourse under national law."
+    ],
+    "take": "Holding cryptocurrency on personal wallets or in NAPP-licensed depositories like Asterium is legal. Avoid using crypto for direct payments and convert assets only through licensed platforms from the official registry rather than illegal P2P channels."
+  }
+}

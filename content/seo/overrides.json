@@ -14,6 +14,18 @@
     "since": "2026-12-07",
     "title": "Blockchain experts on Telegram, 12,000 UZS/month"
   },
+  "en/news/2026-11-22-tashkent-call-centres-576000-crypto-72-detained": {
+    "reason": "Audit: title was 104 chars and description 259 chars, truncated in SERP.",
+    "since": "2026-12-12",
+    "title": "Tashkent Raids 3 Call Centres in $576K Crypto Scam",
+    "description": "Uzbek law enforcement busted three underground call centres in Tashkent with a $576,000 crypto volume, detaining 72 suspects."
+  },
+  "en/news/2026-11-25-where-usdt-cheaper-uzbekistan": {
+    "reason": "Audit: title was 92 chars and description 192 chars, truncated in SERP.",
+    "since": "2026-12-12",
+    "title": "Cheapest USDT Rates in Uzbekistan: Exchange Review",
+    "description": "Comparing USDT rates and commissions across licensed crypto platforms in Uzbekistan to help you buy stablecoins safely and legally."
+  },
   "en/news/2026-12-05-bitcoin-crashes-below-42000-lowest-since-2024": {
     "reason": "Audit: title 80 chars and description 186 chars truncated in SERP.",
     "since": "2026-12-11",
@@ -97,6 +109,12 @@
     "reason": "Аудит: title 72 символа, Google обрезает; смысл и цена сохранены",
     "since": "2026-12-07",
     "title": "Блокчейн-эксперты в Telegram, 12 000 сум в месяц"
+  },
+  "ru/news/2026-11-22-tashkent-call-centres-576000-crypto-72-detained": {
+    "reason": "Audit: title was 102 chars and description 256 chars, truncated in SERP.",
+    "since": "2026-12-12",
+    "title": "В Ташкенте накрыли 3 колл-центра с оборотом $576 000",
+    "description": "МВД и СГБ ликвидировали три подпольных колл-центра в Ташкенте с криптооборотом $576 000. Задержаны 72 человека, изъята техника."
   },
   "ru/news/2026-11-25-where-usdt-cheaper-uzbekistan": {
     "reason": "Audit: title 77 chars truncated in SERP.",
@@ -218,6 +236,18 @@
     "title": "Bitcoin va USDT narxi so'mda bugun",
     "description": "Bitcoin, USDT va boshqa kriptovalyutalarning O'zbekistondagi bugungi narxi. Litsenziyalangan provayderlar kurslari va kalkulyator."
   },
+  "uz/news/2026-11-22-tashkent-call-centres-576000-crypto-72-detained": {
+    "reason": "Audit: title was 115 chars and description 288 chars, truncated in SERP.",
+    "since": "2026-12-12",
+    "title": "Toshkentda 3 ta noqonuniy koll-markaz fosh etildi",
+    "description": "IIV va DXX Toshkentda 576 000 dollarlik aylanmaga ega 3 ta noqonuniy koll-markazni aniqladi. 72 kishi qo'lga olindi."
+  },
+  "uz/news/2026-11-25-where-usdt-cheaper-uzbekistan": {
+    "reason": "Audit: title was 72 chars and description 198 chars, truncated in SERP.",
+    "since": "2026-12-12",
+    "title": "O'zbekistonda arzon USDT qayerda: kurslar tahlili",
+    "description": "O'zbekistonda USDT sotib olish narxlari: НАПП litsenziyasiga ega provayderlar kurslari, komissiyalar va xavfsiz ayirboshlash yo'llari."
+  },
   "uz/news/2026-12-03-nsa-urges-faster-post-quantum-encryption-shift": {
     "reason": "Audit: title 108 chars and description 308 chars truncated in SERP.",
     "since": "2026-12-11",
@@ -235,6 +265,12 @@
     "since": "2026-12-11",
     "title": "Bitkoin $42 000 dan pastga tushdi: sabablar va tahlil",
     "description": "Bitcoin narxi 2024 yildan berki eng past darajaga tushdi. Bozor qulashi sabablari va O'zbekiston foydalanuvchilari uchun tahlil."
+  },
+  "uz/news/2026-12-06-openai-anthropic-say-encryption-flaws-no-immediate-threat": {
+    "reason": "Audit: title was 92 chars and description 215 chars, truncated in SERP.",
+    "since": "2026-12-12",
+    "title": "OpenAI va Anthropic: sun'iy intellekt xavf tug'dirmaydi",
+    "description": "OpenAI hamda Anthropic shifrlashdagi zaifliklar blokcheyn va kripto aktivlarga bevosita xavf solmasligini ma'lum qildi."
   },
   "uz/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds": {
     "reason": "Audit: sarlavha 107 belgi va tavsif 184 belgi qidiruv talablariga moslandi.",

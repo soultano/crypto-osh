@@ -196,5 +196,31 @@
       "clicks": 9,
       "impressions": 69
     }
+  },
+  {
+    "date": "2026-12-12",
+    "changes": [
+      "override ru/news/2026-11-22-tashkent-call-centres-576000-crypto-72-detained: В Ташкенте накрыли 3 колл-центра с оборотом $576 000",
+      "override uz/news/2026-11-22-tashkent-call-centres-576000-crypto-72-detained: Toshkentda 3 ta noqonuniy koll-markaz fosh etildi",
+      "override en/news/2026-11-22-tashkent-call-centres-576000-crypto-72-detained: Tashkent Raids 3 Call Centres in $576K Crypto Scam",
+      "override uz/news/2026-11-25-where-usdt-cheaper-uzbekistan: O'zbekistonda arzon USDT qayerda: kurslar tahlili",
+      "override en/news/2026-11-25-where-usdt-cheaper-uzbekistan: Cheapest USDT Rates in Uzbekistan: Exchange Review",
+      "override uz/news/2026-12-06-openai-anthropic-say-encryption-flaws-no-immediate-threat: OpenAI va Anthropic: sun'iy intellekt xavf tug'dirmaydi",
+      "new guide 2026-12-12-o-zbekistonda-kriptovalyuta-saqlash-qoidalari for \"o zbekistonda kriptovalyuta saqlash mumkinmi\""
+    ],
+    "articles": [
+      "2026-12-12-o-zbekistonda-kriptovalyuta-saqlash-qoidalari"
+    ],
+    "totals": {
+      "clicks": 9,
+      "impressions": 69
+    },
+    "pages": {
+      "uz/news/2026-11-22-tashkent-call-centres-576000-crypto-72-detained": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 10
+      }
+    }
   }
 ]
