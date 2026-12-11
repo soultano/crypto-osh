@@ -253,10 +253,10 @@ const textSchema = {
   additionalProperties: false,
   required: ["title", "summary", "body", "take"],
   properties: {
-    title: { type: "string", description: "Headline, up to ~90 characters, no clickbait." },
+    title: { type: "string", description: "Headline of at most 60 characters (Google cuts longer ones). Leads with the most concrete fact: a number, a place, who did what. Specific and curious, never clickbait or a question." },
     summary: { type: "string", description: "One or two sentences: what happened. Used as the meta description." },
-    body: { type: "array", items: { type: "string" }, description: "2–4 short paragraphs with the facts and numbers." },
-    take: { type: "string", description: "2–4 sentences: what this means for people in Uzbekistan." },
+    body: { type: "array", items: { type: "string" }, description: "3–5 short paragraphs. The first one is the hook: the single most striking fact, with a number in som where there is money involved. Then the facts and numbers, then context (what happened before, how it compares)." },
+    take: { type: "string", description: "2–4 sentences: what this means for people in Uzbekistan, with one concrete thing the reader can check or do." },
   },
 } as const;
 
@@ -302,10 +302,28 @@ function describe(candidates: Cluster[]): string {
     .join("\n\n");
 }
 
+// Today's dollar rate and a few coin prices, so a story can say what a sum
+// means in som ("$2 million, about 24 billion so'm") without guessing.
+function somFacts(): string {
+  try {
+    const snap = JSON.parse(fs.readFileSync(path.join(root, "content", "prices-snapshot.json"), "utf8")) as {
+      usdUzs: number | null;
+      coins: Record<string, { usd: number }>;
+    };
+    if (!snap.usdUzs) return "";
+    const r = Math.round(snap.usdUzs);
+    const coin = (s: string) => (snap.coins[s] ? `1 ${s} = $${Math.round(snap.coins[s].usd).toLocaleString("en-US")} ≈ ${Math.round(snap.coins[s].usd * r).toLocaleString("en-US")} som` : "");
+    const list = ["BTC", "ETH", "TON"].map(coin).filter(Boolean).join("; ");
+    return ` Numbers for som conversions (use them when a story mentions dollar sums; round sensibly): Central Bank rate 1 USD = ${r.toLocaleString("en-US")} som${list ? `; ${list}` : ""}.`;
+  } catch {
+    return "";
+  }
+}
+
 async function write(local: Cluster[], region: Cluster[], world: Cluster[], recentTitles: string[], tone: string): Promise<Out> {
   const system = `You write the daily crypto news for Crypto Osh (cryptoosh.uz), a community of crypto people in Uzbekistan. Our readers want news about Uzbekistan first, then about our Central Asian neighbours. World crypto news is written only on a day without a regional story, and always explains what it means for people in Uzbekistan. Follow this tone of voice guide exactly; it is written in Russian by the founder:\n\n${tone}`;
 
-  const user = `Today is ${new Date().toISOString().slice(0, 10)}. Below are today's candidate stories, grouped by story, in three lists: Uzbekistan; Central Asia (Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan); and world crypto media. "outlets" is how many different outlets covered it: that is our measure of popularity.
+  const user = `Today is ${new Date().toISOString().slice(0, 10)}.${somFacts()} Below are today's candidate stories, grouped by story, in three lists: Uzbekistan; Central Asia (Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan); and world crypto media. "outlets" is how many different outlets covered it: that is our measure of popularity.
 
 We publish ${MAX === 1 ? "exactly one story a day" : `${MIN}–${MAX} stories today`}. Choose in this order:
 1. A real Uzbekistan crypto, blockchain or web3 story: regulation, NAPP, licences, exchanges, P2P, mining, scams and arrests, taxes, banks and cards, big local deals.
