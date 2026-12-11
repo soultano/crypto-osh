@@ -158,5 +158,24 @@
       "clicks": 7,
       "impressions": 62
     }
+  },
+  {
+    "date": "2026-12-11",
+    "changes": [
+      "override ru/news/2026-12-11-kazakhstan-proposes-single-crypto-regulator: В Казахстане хотят создать единый крипторегулятор",
+      "override uz/news/2026-12-11-kazakhstan-proposes-single-crypto-regulator: Qozog'istonda yagona kripto regulyator taklif qilindi",
+      "override en/news/2026-12-11-kazakhstan-proposes-single-crypto-regulator: Kazakhstan Proposes Single Crypto Regulatory Agency",
+      "override ru/news/2026-12-10-kriptovalyuta-nima-oddiy-tilda: Что такое криптовалюта: базовый гид для новичка",
+      "override uz/news/2026-12-10-kriptovalyuta-nima-oddiy-tilda: Kriptovalyuta nima: yangi boshlovchilar uchun qo'llanma",
+      "override ru/news/2026-12-04-kazakhstan-to-sell-government-bonds-as-tokens-2027: Казахстан токенизирует гособлигации к 2027 году",
+      "new guide 2026-12-11-kripto-dokonlar-ozbekistonda-qoidalar for \"kripto do'kon o'zbekiston\""
+    ],
+    "articles": [
+      "2026-12-11-kripto-dokonlar-ozbekistonda-qoidalar"
+    ],
+    "totals": {
+      "clicks": 9,
+      "impressions": 69
+    }
   }
 ]

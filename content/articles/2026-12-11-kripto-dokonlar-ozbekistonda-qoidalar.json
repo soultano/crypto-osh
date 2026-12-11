@@ -1,0 +1,69 @@
+{
+  "slug": "2026-12-11-kripto-dokonlar-ozbekistonda-qoidalar",
+  "date": "2026-12-11T09:50:39+05:00",
+  "tags": [
+    "qollanma",
+    "kripto-dokon",
+    "napp",
+    "toshkent"
+  ],
+  "sources": [
+    {
+      "name": "Kripto-aktivlar aylanmasi sohasidagi litsenziyalar reyestri (NAPP)",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "Kripto-doʻkon faoliyatini amalga oshirish qoidalari (Lex.uz № 3395)",
+      "url": "https://lex.uz/uz/docs/-6266755"
+    },
+    {
+      "name": "Kripto-doʻkon faoliyatini tashkil etish tartibi (Gov.uz)",
+      "url": "https://gov.uz/oz/advice/777/document/2805"
+    }
+  ],
+  "uz": {
+    "title": "Kripto-do'kon O'zbekistonda: qonuniy almashish qoidalari",
+    "summary": "O'zbekistonda litsenziyalangan kripto-do'konlar orqali kriptovalyutani so'm va chet el valyutasida sotib olish hamda sotish tartibi.",
+    "body": [
+      "Kripto-do'kon nima va u qanday ishlaydi? O'zbekistonda kripto-do'kon — bu jismoniy shaxslarga kripto-aktivlarni sotib olish va sotish xizmatlarini ko'rsatadigan litsenziyali yuridik shaxs. Ular faoliyatini elektron platforma yoki maxsus savdo obyekti (oflayn ofis) orqali yuritadi. Sohada litsenziyalarni Istiqbolli loyihalar milliy agentligi (NAPP) beradi va ularning ro'yxatini rasmiy reyestrda yuritadi.",
+      "Elektron platforma orqali qanday operatsiyalar ruxsat etilgan? Kripto-do'konning sayti yoki ilovasi orqali jismoniy shaxslar bank o'tkazmalari yordamida milliy valyutada kriptovalyuta sotib olishi yoki sotishi mumkin. Chet ellik mijozlar esa elektron platformada bank o'tkazmasi orqali xorijiy valyutada bitim tuzish huquqiga ega.",
+      "Savdo obyekti orqali naqd pulda qanday savdo qilinadi? Kripto-do'konning savdo obyektida jismoniy shaxslar bank o'tkazmasi orqali so'mga kripto-aktiv sotib olishi mumkin. Shuningdek, mijozlar naqd so'm yoki naqd xorijiy valyutada kriptovalyuta xarid qilish huquqiga ega. Biroq kripto-aktivni naqd pulga sotish faqat milliy valyutada (so'mda) amalga oshiriladi.",
+      "Qaysi operatsiyalar qat'iyan taqiqlangan? Qoidalar bo'yicha anonim kripto-aktivlar hamda o'zaro o'zgarmas tokenlar (NFT) bilan oldi-sotdi qilish taqiqlanadi. Bundan tashqari, O'zbekiston rezidentlari chiqargan kripto-aktivlar bilan bitim tuzish, identifikatsiyadan o'tmagan mijozlarga xizmat ko'rsatish va mijoz mablag'larini kripto-do'konda saqlash mumkin emas.",
+      "Mijozlardan qanday ma'lumotlar talab etiladi? Kripto-do'konda shaxsni majburiy identifikatsiyalash shart. Buning uchun mijoz shaxsni tasdiqlovchi hujjat, JShShIR va aloqa ma'lumotlarini taqdim etadi. Hujjatsiz yoki anonim tarzda bitim tuzishga qonunchilik yo'l qo'ymaydi.",
+      "Qaysi kripto-do'konlar amaldagi litsenziyaga ega? NAPP reyestrida faol kripto-do'konlar sifatida hamkorimiz Asterium, Binance'ning mahalliy hamkori CoinPay, Voluto (PAYNET CRYPTO), Unexpay (UNEX PAYMENTS), C-BASE, T-REX, CITY PAY GATE, NAQD-EX, MONETEX va C-STORE ko'rsatilgan. CRYPTO EXPRESS, CRYPTOCORP, C-CASH, T-FIRM va CRYPTO MAGNAT litsenziyalari esa vaqtincha to'xtatilgan.",
+      "Litsenziyasiz savdo uchun qanday javobgarlik bor? O'zbekistonda litsenziyasiz kripto xizmatlarini ko'rsatish yoki noqonuniy vositachilar orqali savdo qilish taqiqlangan. Noqonuniy faoliyat uchun qonunda ma'muriy va jinoiy choralar belgilangan, aniq moddalar va javobgarlik shartlarini lex.uz orqali tekshirish lozim.",
+      "Kurslar va komissiyalarni qayerda solishtirish mumkin? Har bir litsenziyali servis o'z narxlari va komissiyalarini mustaqil belgilaydi. Amaldagi narxlarni taqqoslash uchun saytimizning /kurs bo'limiga kiring."
+    ],
+    "take": "Kripto-aktivlarni naqd yoki kartaga xavfsiz almashish uchun faqat NAPP reyestridagi faol litsenziyaga ega kripto-do'konlardan foydalaning."
+  },
+  "ru": {
+    "title": "Криптомагазин в Узбекистане: правила и легальный обмен",
+    "summary": "Как работают лицензированные криптомагазины в Узбекистане, правила покупки и продажи криптовалюты за сумы и наличную валюту.",
+    "body": [
+      "Что такое криптомагазин и как он работает? В законодательстве Узбекистана криптомагазин — это юридическое лицо с лицензией, предоставляющее услуги по покупке и продаже цифровых активов физическим лицам. Деятельность ведется через электронную платформу либо через стационарную торговую точку. Лицензированием занимается Национальное агентство перспективных проектов (НАПП), публикуя данные в электронном реестре.",
+      "Какие операции разрешены через электронную платформу? На сайте или в мобильном приложении криптомагазина физические лица могут покупать и продавать криптовалюту за национальную валюту через банковские переводы. Иностранные граждане имеют право совершать сделки купли-продажи через платформу в иностранной валюте безналичным путем.",
+      "Как проходят сделки за наличные через торговую точку? В физическом торговом объекте криптомагазина клиенты могут приобрести криптовалюту по безналичному расчету в сумах. Также разрешена покупка активов за наличные сумы или наличную иностранную валюту. Продажа крипто-активов клиентами в торговой точке допускается исключительно за национальную валюту.",
+      "Какие операции категорически запрещены? Закон запрещает любые операции с анонимными крипто-активами и невзаимозаменяемыми токенами (NFT). Под запретом также находятся сделки с активами, выпущенными резидентами Узбекистана, обслуживание клиентов без обязательной идентификации и хранение денежных средств клиентов непосредственно в криптомагазине.",
+      "Какие требования предъявляются к клиентам? Анонимный обмен невозможен. Клиент обязан пройти идентификацию личности: предоставить паспорт или ID-карту, ПИНФЛ и контактные данные в соответствии с установленным регламентом.",
+      "У каких криптомагазинов есть действующая лицензия? Согласно реестру НАПП, действующие лицензии криптомагазина имеют наш партнер Asterium, местный партнер Binance сервис CoinPay, Voluto (PAYNET CRYPTO), Unexpay (UNEX PAYMENTS), а также C-BASE, T-REX, CITY PAY GATE, NAQD-EX, MONETEX и C-STORE. Лицензии сервисов CRYPTO EXPRESS, CRYPTOCORP, C-CASH, T-FIRM и CRYPTO MAGNAT временно приостановлены.",
+      "Какая ответственность грозит за нелегальные сделки? Работа крипто-обменников без лицензии и участие в незаконном обороте активов влекут за собой установленные меры ответственности. Точные санкции и статьи законодательства проверяйте на правовом портале lex.uz.",
+      "Где сравнивать курсы и комиссии? Каждый сервис рассчитывает курс и комиссионные сборы самостоятельно. Актуальные котировки лицензированных провайдеров всегда доступны на странице /kurs."
+    ],
+    "take": "Обменивайте активы только через компании с активной лицензией из реестра НАПП, чтобы не рисковать деньгами и не нарушать законодательство."
+  },
+  "en": {
+    "title": "Crypto Stores in Uzbekistan: Legal Regulations and Rules",
+    "summary": "How licensed crypto stores operate in Uzbekistan, exchange rules for UZS, and requirements for cash and bank transactions.",
+    "body": [
+      "What is a crypto store and how does it work? Under Uzbek law, a crypto store is a licensed company providing retail crypto asset purchase and sale services to individuals. They operate via electronic platforms, physical trading locations, or both. Licensing and oversight are handled by the National Agency for Perspective Projects (NAPP), which logs all valid entries in its electronic registry.",
+      "What transactions are allowed via an electronic platform? On a crypto store's website or application, resident individuals can buy and sell crypto assets in national currency (UZS) via bank transfers. Non-resident individuals can buy and sell digital assets in foreign currencies through bank transfers.",
+      "How do cash transactions work at physical branches? At an official physical branch, customers can buy crypto assets via UZS bank transfers or by paying cash in national or foreign currency. However, selling crypto assets back to the store for cash is legally restricted to national currency only.",
+      "Which operations are strictly prohibited? Regulations ban transactions involving anonymous cryptocurrencies and non-fungible tokens (NFTs). In addition, trading crypto assets issued by residents of Uzbekistan, transacting with unverified clients, and storing customer funds directly in the crypto store are not permitted.",
+      "What requirements apply to customers? Mandatory identity verification is required for all clients prior to completing transactions. Customers must submit a national identity card or passport, their PINFL number, and contact details.",
+      "Which crypto stores hold active licenses? According to the NAPP registry, active crypto store licenses are held by our partner Asterium, Binance's local partner CoinPay, Voluto (PAYNET CRYPTO), Unexpay (UNEX PAYMENTS), as well as C-BASE, T-REX, CITY PAY GATE, NAQD-EX, MONETEX, and C-STORE. Licences for CRYPTO EXPRESS, CRYPTOCORP, C-CASH, T-FIRM, and CRYPTO MAGNAT remain suspended.",
+      "What is the penalty for unlicensed operations? Conducting digital asset trading without a NAPP license is illegal in Uzbekistan. Penalties and legal consequences are regulated under national codes; check lex.uz for specific legal articles and conditions.",
+      "Where can you check rates and fees? Licensed providers set their own trading fees and exchange spreads. To track and compare real-time figures across Uzbek providers, visit our /kurs page."
+    ],
+    "take": "Execute digital asset trades strictly through providers holding an active license in the NAPP registry to ensure full compliance and financial security."
+  }
+}

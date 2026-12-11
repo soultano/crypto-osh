@@ -65,6 +65,12 @@
     "title": "Asterium to Tokenize Uzbek Equities on Mirasmanda",
     "description": "Asterium is tokenizing shares of Uzbekistan companies on the Mirasmanda blockchain. Key details on the project and capital markets impact."
   },
+  "en/news/2026-12-11-kazakhstan-proposes-single-crypto-regulator": {
+    "reason": "Audit: title was 78 characters, shortened to 51 characters to fit SERP display limits.",
+    "since": "2026-12-11",
+    "title": "Kazakhstan Proposes Single Crypto Regulatory Agency",
+    "description": "Kazakhstan proposed creating a unified state agency to regulate crypto assets, digital mining and exchanges. Key details."
+  },
   "en/videos": {
     "reason": "Audit: shortened description to 142 chars to prevent Google truncation.",
     "since": "2026-12-08",
@@ -85,6 +91,12 @@
     "reason": "Аудит: title 72 символа, Google обрезает; смысл и цена сохранены",
     "since": "2026-12-07",
     "title": "Блокчейн-эксперты в Telegram, 12 000 сум в месяц"
+  },
+  "ru/news/2026-12-04-kazakhstan-to-sell-government-bonds-as-tokens-2027": {
+    "reason": "Audit: заголовок был 88 знаков, укорочен до 47 знаков под лимиты поисковых сниппетов.",
+    "since": "2026-12-11",
+    "title": "Казахстан токенизирует гособлигации к 2027 году",
+    "description": "Казахстан готовится выпустить государственные облигации в виде цифровых токенов к 2027 году. Разбор планов соседней страны."
   },
   "ru/news/2026-12-06-openai-anthropic-say-encryption-flaws-no-immediate-threat": {
     "reason": "Audit: заголовок 78 символов и description 178 знаков сокращены до 57 и 135 символов.",
@@ -142,6 +154,18 @@
     "since": "2026-12-10",
     "title": "Asterium токенизирует акции Узбекистана в Mirasmanda",
     "description": "Asterium выпустит токены на акции узбекистанских компаний в блокчейне Mirasmanda. Детали проекта и значение для фондового рынка страны."
+  },
+  "ru/news/2026-12-10-kriptovalyuta-nima-oddiy-tilda": {
+    "reason": "Audit: заголовок был 76 знаков, сокращен до 47 знаков для полного отображения в поисковой выдаче.",
+    "since": "2026-12-11",
+    "title": "Что такое криптовалюта: базовый гид для новичка",
+    "description": "Как устроена криптовалюта, чем она отличается от сумов на карте и как безопасно начать работу в Узбекистане по правилам НАПП."
+  },
+  "ru/news/2026-12-11-kazakhstan-proposes-single-crypto-regulator": {
+    "reason": "Audit: заголовок был 76 символов, сокращен до 49 символов для предотвращения обрезки в сниппете Google.",
+    "since": "2026-12-11",
+    "title": "В Казахстане хотят создать единый крипторегулятор",
+    "description": "В Казахстане предложили создать отдельное ведомство для комплексного регулирования криптоактивов и майнинга. Анализ инициативы."
   },
   "ru/videos": {
     "reason": "Аудит: устранение дублирования описания раздела о нас и приведение длины к 138 символам.",
@@ -233,6 +257,18 @@
     "since": "2026-12-10",
     "title": "Asterium Mirasmanda blokcheynida aksiyalarni tokenlashtiradi",
     "description": "Asterium O'zbekiston kompaniyalari aksiyalarini Mirasmanda blokcheynida tokenlashtiradi. Loyiha tafsilotlari va mahalliy bozorga ta'siri."
+  },
+  "uz/news/2026-12-10-kriptovalyuta-nima-oddiy-tilda": {
+    "reason": "Audit: sarlavha 75 belgidan 55 belgiga qisqartirilib, mobil qidiruv talablariga moslandi.",
+    "since": "2026-12-11",
+    "title": "Kriptovalyuta nima: yangi boshlovchilar uchun qo'llanma",
+    "description": "Kriptovalyuta qanday ishlashi, uning so'mdan farqi va O'zbekistonda xavfsiz foydalanish asoslari bo'yicha amaliy qo'llanma."
+  },
+  "uz/news/2026-12-11-kazakhstan-proposes-single-crypto-regulator": {
+    "reason": "Audit: sarlavha 89 belgidan 53 belgiga qisqartirildi, qidiruv tizimlari qirqib tashlamaydi.",
+    "since": "2026-12-11",
+    "title": "Qozog'istonda yagona kripto regulyator taklif qilindi",
+    "description": "Qozog'istonda kripto aktivlar va mayning sohasini nazorat qiluvchi yagona davlat idorasini tashkil etish taklifi bildirildi. Tafsilotlar."
   },
   "uz/people": {
     "reason": "Audit: description 175 belgidan 138 belgiga qisqartirildi.",
