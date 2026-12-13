@@ -222,5 +222,24 @@
         "position": 10
       }
     }
+  },
+  {
+    "date": "2026-12-13",
+    "changes": [
+      "override ru/news/2026-11-15-jizzakh-resident-linked-to-illegal-crypto-turnover: Жителя Джизака задержали за незаконный оборот крипты",
+      "override uz/news/2026-11-15-jizzakh-resident-linked-to-illegal-crypto-turnover: Jizzaxlik shaxs noqonuniy kripto aylanmasida ushlandi",
+      "override en/news/2026-11-15-jizzakh-resident-linked-to-illegal-crypto-turnover: Jizzakh Resident Detained for Illegal Crypto Trading",
+      "override ru/news/2026-11-14-bitcoin-firm-nakamoto-owes-kraken-more-than-its: Nakamoto задолжала бирже Kraken больше своего капитала",
+      "override uz/news/2026-11-14-bitcoin-firm-nakamoto-owes-kraken-more-than-its: Nakamoto kompaniyasi Kraken birjasidan katta qarz bo'ldi",
+      "override uz/news/2026-12-01-tashkent-detains-68-at-underground-call-centres: (title kept)",
+      "new guide 2026-12-13-kripto-birja-ozbekistonda-litsenziya-qoidalari for \"kripto birja o'zbekiston\""
+    ],
+    "articles": [
+      "2026-12-13-kripto-birja-ozbekistonda-litsenziya-qoidalari"
+    ],
+    "totals": {
+      "clicks": 9,
+      "impressions": 73
+    }
   }
 ]

@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-13-kripto-birja-ozbekistonda-litsenziya-qoidalari",
+  "date": "2026-12-13T09:50:46+05:00",
+  "tags": [
+    "qollanma",
+    "napp",
+    "uznex",
+    "birja"
+  ],
+  "sources": [
+    {
+      "name": "NAPP litsenziyalar reyestri",
+      "url": "https://napp.uz/oz/pages/erlsp"
+    },
+    {
+      "name": "O'zbekiston Respublikasi Prezidentining PQ-3926-son qarori",
+      "url": "https://lex.uz/ru/docs/-3891616"
+    }
+  ],
+  "uz": {
+    "title": "Kripto birja O'zbekistonda: qonuniy platformalar va qoidalar",
+    "summary": "O'zbekistonda litsenziyaga ega kripto-birjalar, Asterium va CoinPay faoliyati, soliq imtiyozlari hamda xavfsiz savdo tartibi.",
+    "body": [
+      "O'zbekistonda kripto birja orqali savdo qilish qonuniymi? Ha, mamlakatimizda kripto-aktivlar aylanmasi faqat Istiqbolli loyihalar milliy agentligi (NAPP) tomonidan berilgan litsenziyaga ega provayderlar orqali amalga oshiriladi. NAPP rasmiy reyestrida ro'yxatdan o'tmagan xorijiy platformalar O'zbekiston hududida qonuniy hisoblanmaydi.",
+      "Kripto-birja va kripto-do'kon o'rtasida qanday farq bor? NAPP provayderlarni uch toifaga ajratadi: kripto-birja, kripto-do'kon va kripto-depozitariy. Kripto-birjada treyderlar o'zaro buyurtmalar kitobi (order book) orqali savdo qiladi, kripto-do'konda esa xarid yoki sotish bevosita provayder bilan amalga oshiriladi.",
+      "Hozir O'zbekistonda qaysi kripto-birjalar litsenziyaga ega? NAPP elektron reyestriga ko'ra, respublikada ikkita rasmiy kripto-birja litsenziyasi mavjud. Bular bizning hamkorimiz Asterium (litsenziya CE #0006) va Binance'ning mahalliy hamkori CoinPay (litsenziya CE #0007). Avvalgi birinchi birja UzNEX litsenziyasi bekor qilingan va platforma yopilgan.",
+      "Kriptovalyuta savdosidan olinadigan daromadga soliq to'lanadimi? Prezidentning 2018-yil 2-sentabrdagi PQ-3926-son qaroriga asosan, yuridik va jismoniy shaxslarning kripto-aktivlar aylanmasi bilan bog'liq operatsiyalari soliq solinadigan obyekt hisoblanmaydi. Ushbu operatsiyalardan olingan daromadlar soliq solinadigan bazaga kiritilmaydi.",
+      "Noqonuniy platformalar bo'yicha qanday qoidalar mavjud? Litsenziyasiz maydonchalarda savdo qilish yoki vositachilik qilish taqiqlangan. Kripto aylanmasi sohasidagi noqonuniy harakatlar va javobgarlik bo'yicha amaldagi normativ talablarni bilish uchun lex.uz manbasini tekshiring.",
+      "Birjada savdo qilishda qanday xavfsizlik choralarini ko'rish zarur? Litsenziyalangan platformada hisob ochgandan so'ng albatta ikki bosqichli autentifikatsiya (2FA) funksiyasini yoqing. Katta miqdordagi mablag'ni uzoq vaqt birja hisobida qoldirmasdan, shaxsiy hamyonlarda saqlash tavsiya etiladi."
+    ],
+    "take": "O'zbekistonda savdoni faqat NAPP litsenziyasiga ega Asterium va CoinPay kabi rasmiy provayderlar orqali yuriting. Bozor kurslarini solishtirish uchun cryptoosh.uz/kurs sahifasini tekshiring."
+  },
+  "ru": {
+    "title": "Криптобиржа в Узбекистане: легальные платформы и правила",
+    "summary": "Как работают лицензированные криптобиржи Узбекистана Asterium и CoinPay, налоговые правила по ПП-3926 и безопасность сделок.",
+    "body": [
+      "Законна ли торговля на криптобирже в Узбекистане? Да, оборот цифровых активов в республике разрешен исключительно через провайдеров услуг, получивших лицензию Национального агентства перспективных проектов (НАПП). Платформы без местной лицензии не считаются легальными в узбекистанской юрисдикции.",
+      "Чем криптобиржа отличается от криптомагазина? По классификации НАПП провайдеры делятся на три вида: криптобиржи, криптодепозитарии и криптомагазины. На криптобирже пользователи торгуют напрямую между собой через биржевой стакан заявок, тогда как криптомагазин выкупает и продает активы напрямую по собственным котировкам.",
+      "Какие криптобиржи сейчас лицензированы в Узбекистане? Согласно реестру НАПП, действующие биржевые лицензии имеют две организации: наш партнер Asterium (лицензия CE #0006) и местный партнер Binance компания CoinPay (лицензия CE #0007). Лицензия первой площадки UzNEX была аннулирована, биржа прекратила работу.",
+      "Облагаются ли налогом доходы от криптовалюты? В соответствии с постановлением Президента от 2 сентября 2018 года № ПП-3926, операции физических и юридических лиц с криптоактивами не являются объектом налогообложения, а полученные доходы не включаются в налогооблагаемую базу.",
+      "Где проверять ответственность за нелегальные сделки? Использование платформ без лицензии НАПП запрещено законодательством. Чтобы узнать точные формулировки требований и мер ответственности за незаконный оборот, проверяйте актуальные нормы на lex.uz.",
+      "Как обеспечить безопасность на криптобирже? После прохождения верификации на лицензированной площадке сразу подключите двухфакторную аутентификацию (2FA). Средства, не участвующие в ежедневных сделках, лучше переводить на собственные некастодиальные кошельки."
+    ],
+    "take": "Торгуйте только через лицензированные биржи НАПП — Asterium и CoinPay. Проверить актуальные курсы и предложения всегда можно на cryptoosh.uz/kurs."
+  },
+  "en": {
+    "title": "Crypto Exchanges in Uzbekistan: Licensed Platforms and Rules",
+    "summary": "How licensed crypto exchanges work in Uzbekistan, Asterium and CoinPay approvals, tax exemptions under PP-3926, and safe trading.",
+    "body": [
+      "Is trading on a crypto exchange legal in Uzbekistan? Yes, crypto asset operations are legally permitted exclusively through service providers licensed by the National Agency for Perspective Projects (NAPP). Platforms operating without a NAPP licence are unauthorized in Uzbekistan.",
+      "How does a crypto exchange differ from a crypto shop? Under NAPP provider licence categories, services are divided into crypto exchanges, crypto depositories, and crypto shops. A crypto exchange matches buyers and sellers via an order book, whereas a crypto shop executes trades directly against its own quotes.",
+      "Which crypto exchanges hold active licences in Uzbekistan? According to the NAPP registry, only two entities hold crypto exchange licences: our partner Asterium (licence CE #0006) and Binance's local partner CoinPay (licence CE #0007). The licence of UzNEX was annulled, and it no longer operates.",
+      "Are crypto earnings taxed in Uzbekistan? Under Presidential Resolution No. PP-3926 dated September 2, 2018, transactions by individuals and legal entities related to the circulation of crypto assets are not subject to taxation, and proceeds are excluded from the tax base.",
+      "What are the rules regarding unauthorized exchanges? Using or facilitating unlicensed exchange services is prohibited under national law. For complete statutory details and legal liabilities concerning unauthorized crypto activity, check lex.uz.",
+      "What security steps should you follow on an exchange? After registering with an authorized platform, enable two-factor authentication (2FA) without delay. Avoid leaving large balances on exchange wallets long term, and store long-term reserves in your personal wallets."
+    ],
+    "take": "Trade only through NAPP-licensed exchanges like Asterium and CoinPay to stay fully compliant. Compare active provider rates directly on cryptoosh.uz/kurs."
+  }
+}
