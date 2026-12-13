@@ -1,0 +1,57 @@
+{
+  "slug": "2026-12-13-bitcoin-mining-difficulty-drops-record-low",
+  "date": "2026-12-13T07:43:50+05:00",
+  "tags": [
+    "bitcoin",
+    "mining",
+    "hashrate"
+  ],
+  "sources": [
+    {
+      "name": "The Defiant",
+      "url": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-falls-7-18-after-hashprice-low"
+    },
+    {
+      "name": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/"
+    },
+    {
+      "name": "BeInCrypto",
+      "url": "https://beincrypto.com/bitcoin-miners-record-low-hashprice/"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729"
+    }
+  ],
+  "uz": {
+    "title": "Bitkoin mayningi qiyinligi 7,18 foizga tushdi",
+    "summary": "Bitkoin qazib olish qiyinligi 7,18 foizga pasaydi, maynerlarning sutkalik daromadi esa bir petahesh uchun 20,8 dollargacha tushib ketdi.",
+    "body": [
+      "Bitkoin tarmog'ida qazib olish qiyinligi 7,18 foizga pasaydi. Bunga maynerlar tushumining rekord darajada kamayishi sabab bo'ldi: bir petahesh hisoblash quvvati uchun sutkalik daromad 20,8 dollargacha, ya'ni Markaziy bank kursi bilan 253 ming so'm atrofida pasaydi. CryptoQuant tahlilchilari bu ko'rsatkich butun tarmoq tarixidagi eng past daraja ekanini qayd etdi.",
+      "Qiyinlikning tushishi uskunalarga biroz yengillik berdi. Bitkoin narxi 47 480 dollar atrofida turgan sharoitda hisoblash quvvati birligidan kutilayotgan daromad 7,73 foizga oshdi. Bu o'zgarish 27-noyabrdagi o'sishni to'liq qoplab ketdi.",
+      "Glassnode hisob-kitobiga ko'ra, maynerlar olayotgan hozirgi haq 2022-yilgi pasayish davridagi eng quyi nuqtadan 63 foizga kam. JPMorgan tahlilchilari mayning kompaniyalari xarajatlarni to'lash va sun'iy intellekt infratuzilmasiga o'tish uchun zaxiradagi bitkoinlarini sotishga majbur bo'layotganini bildirgan edi."
+    ],
+    "take": "O'zbekistonda mayning bilan faqat quyosh panellari orqali yoki oshirilgan elektr tarifida shug'ullanishga ruxsat berilgan. Bir petahesh tushumi 253 ming so'mgacha qisqargan paytda asik uskunalarining o'zini oqlashi yillarga cho'ziladi. Uskuna sotib olishdan oldin barcha xarajatlarni hisoblab chiqing va NAPP talablarini tekshiring."
+  },
+  "ru": {
+    "title": "Сложность майнинга биткоина упала на 7,18%",
+    "summary": "Сложность добычи биткоина снизилась на 7,18% после падения суточного дохода майнеров до рекордно низких 20,8 доллара за петахеш.",
+    "body": [
+      "Сложность добычи биткоина упала сразу на 7,18%. Это произошло после того, как суточный доход майнеров рухнул до 20,8 доллара за петахеш вычислительной мощности, то есть около 253 тысяч сумов по курсу ЦБ. По данным CryptoQuant, это исторический минимум выручки за всю историю сети.",
+      "Падение сложности немного облегчило жизнь оборудованию: при текущей цене биткоина около 47 480 долларов выручка на единицу мощности выросла на 7,73%. Перерасчет практически стер предыдущее повышение от 27 ноября.",
+      "По оценке Glassnode, текущие выплаты майнерам оказались примерно на 63% ниже дна медвежьего рынка 2022 года. В банке JPMorgan предупреждали, что майнинговые компании вынуждены продавать накопленные резервы монет, чтобы покрывать счета за электричество и переводить мощности под задачи искусственного интеллекта."
+    ],
+    "take": "В Узбекистане майнерам закон разрешает работать только на солнечной энергии или по повышенному тарифу для энергосистемы. Когда мировая доходность на петахеш опускается до 253 тысяч сумов, окупаемость асиков даже с бесплатным солнцем растягивается на годы. Перед покупкой оборудования в Ташкенте посчитайте чистую прибыль с учетом стоимости панелей и проверьте правила регистрации в реестре НАПП."
+  },
+  "en": {
+    "title": "Bitcoin mining difficulty falls 7.18% from low",
+    "summary": "Bitcoin mining difficulty dropped 7.18% after miner revenue per petahash plunged to an all-time low of $20.80 per day.",
+    "body": [
+      "Bitcoin mining difficulty fell 7.18% in its latest adjustment. The drop followed a plunge in daily miner revenue to $20.80 per petahash, roughly 253,000 som at the official exchange rate. Data from CryptoQuant shows this hashprice marks an all-time low for the network.",
+      "The downward adjustment reversed an increase from Nov. 27. With bitcoin trading near $47,480, expected mining revenue per unit of computing power rose by 7.73% at current reward levels.",
+      "Glassnode data shows current miner pay sits roughly 63% below the low point of the 2022 bear market. Last month, JPMorgan warned that mining firms were selling their bitcoin reserves to cover operational costs and fund pivots into AI infrastructure."
+    ],
+    "take": "Uzbekistan requires legal miners to use solar power or pay premium commercial electricity rates. When global daily hashprice drops to around 253,000 som per petahash, payback periods for ASIC hardware stretch into years even with solar setups. Calculate real electricity and solar hardware costs before investing, and check NAPP registration requirements for legal operations."
+  }
+}
