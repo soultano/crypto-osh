@@ -3,6 +3,7 @@
 // same files as the pages, so a new guide, news story or USDT rate shows up
 // here without anyone editing it. Format: https://llmstxt.org
 import { coinPages } from "@/content/coins";
+import { usdtAmounts } from "@/content/usdt-amounts";
 import type { Locale } from "./i18n";
 import { allNews, guides, type NewsItem } from "./news";
 import { people } from "./people";
@@ -51,6 +52,7 @@ export function llmsTxt(): string {
     "",
     `- [Crypto and USDT rates in som](${url("ru", "/kurs")}): bitcoin, Ethereum, USDT, TON and other coins in Uzbek som, plus USDT buy/sell rates at licensed providers and their Tashkent offices.`,
     `- Price of each coin in Uzbek som, one page per coin (amount tables, so'm to coin, FAQ): ${coinPages.map((c) => `[${c.names.en}](${url("uz", `/kurs/${c.slug}`)})`).join(", ")}. Same pages in Russian and English under /ru/kurs/<coin> and /en/kurs/<coin>.`,
+    `- How much a given amount of USDT is in som, with each licensed provider's buy and sell total: ${usdtAmounts.map((a) => `[${a} USDT](${url("uz", `/kurs/usdt/${a}`)})`).join(", ")}. Russian and English under /ru/kurs/usdt/<amount> and /en/kurs/usdt/<amount>.`,
     `- [News](${url("ru", "/news")}): daily crypto news for Uzbekistan, each story with "what it means for Uzbekistan". RSS: ${url("ru", "/news/rss.xml")}, ${url("uz", "/news/rss.xml")}, ${url("en", "/news/rss.xml")}`,
     `- [Community](${url("ru", "/community")}): paid Telegram group with crypto and blockchain practitioners from Uzbekistan, 12,000 UZS a month.`,
     `- [People](${url("ru", "/people")}): profiles of ${people.length} people building crypto and blockchain in Uzbekistan.`,
