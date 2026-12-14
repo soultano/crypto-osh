@@ -231,18 +231,25 @@ type Article = {
 };
 type Text = { title: string; summary: string; body: string[]; take: string };
 
+// Archived (taken down) articles count too, so a removed story's source
+// link and title are never written up again.
+const archiveDir = path.join(root, "content", "archive", "articles");
+
 function existing(): Article[] {
-  if (!fs.existsSync(articlesDir)) return [];
-  return fs
-    .readdirSync(articlesDir)
-    .filter((f) => f.endsWith(".json"))
-    .map((f) => {
-      try {
-        return JSON.parse(fs.readFileSync(path.join(articlesDir, f), "utf8")) as Article;
-      } catch {
-        return null;
-      }
-    })
+  return [articlesDir, archiveDir]
+    .filter((d) => fs.existsSync(d))
+    .flatMap((d) =>
+      fs
+        .readdirSync(d)
+        .filter((f) => f.endsWith(".json"))
+        .map((f) => {
+          try {
+            return JSON.parse(fs.readFileSync(path.join(d, f), "utf8")) as Article;
+          } catch {
+            return null;
+          }
+        }),
+    )
     .filter((a): a is Article => !!a);
 }
 
