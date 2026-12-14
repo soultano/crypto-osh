@@ -1,0 +1,73 @@
+{
+  "slug": "2026-12-15-o-zbekistonda-kriptovalyuta-savdosi",
+  "date": "2026-12-15T00:30:08+05:00",
+  "tags": [
+    "qollanma",
+    "qonunchilik",
+    "treyding",
+    "birja"
+  ],
+  "sources": [
+    {
+      "name": "NAPP — Kripto-aktivlar aylanmasi sohasidagi provayderlar litsenziyalari elektron reyestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "Lex.uz — Kripto-birjada kripto-aktivlar savdolarini amalga oshirish qoidalari (3379-son buyruq)",
+      "url": "https://lex.uz/docs/-6158330"
+    },
+    {
+      "name": "Gazeta.uz — O‘zbekistonda kriptovalyuta savdosi bilan noqonuniy shug‘ullanganlar javobgarligi",
+      "url": "https://www.gazeta.uz/oz/2024/06/13/crypto/"
+    },
+    {
+      "name": "Kursiv Media — O‘zbekistonda rasmiy kriptovalyuta bozori",
+      "url": "https://uz.kursiv.media/uz/2024-05-23/ozbekistonda-rasmiy-kriptovalyuta-bozori-osib-bormoqda/"
+    }
+  ],
+  "uz": {
+    "title": "O‘zbekistonda kriptovalyuta savdosi: qoidalar va birjalar",
+    "summary": "O‘zbekistonda kriptovalyuta savdosi faqat NAPP litsenziyasiga ega birjalar va do‘konlarda qonuniy sanaladi. Litsenziyasiz P2P bitimlar uchun qamoq va jarimalar belgilangan.",
+    "body": [
+      "Kriptovalyuta savdosi qonuniymi? Ha, lekin faqat bitta shart bilan: savdo operatsiyalari faqat O‘zbekiston Respublikasi Istiqbolli loyihalar milliy agentligi (NAPP) litsenziyasini olgan provayderlar orqali amalga oshirilishi shart. Chet el birjalarida yoki litsenziyasiz Telegram botlarda oldi-sotdi qilish qonunga zid.",
+      "Qaysi birjalarda qonuniy savdo qilish mumkin? NAPP reyestriga ko‘ra, mamlakatda litsenziyaga ega kripto-birjalar faoliyat yuritadi. Bular qatorida mahalliy hamkorimiz Asterium (litsenziya CE #0006) va CoinPay (CE #0007) mavjud. Ilgari ishlagan UzNEX birjasining litsenziyasi 2026-yil may oyida bekor qilingan.",
+      "Kripto-do‘kon va depozitariylar qanday ishlaydi? Birjalardan tashqari, NAPP litsenziyasiga ega bo‘lgan kripto-do‘konlar (masalan, Voluto brendi ostidagi PAYNET CRYPTO yoki Unexpay) va Lockton Hub hamda TGHAMYON kabi kripto-depozitariylar mavjud. Do‘konlarda asosan USDT va TRX kabi aktivlar bilan to‘g‘ridan-to‘g‘ri ayirboshlash mumkin.",
+      "Hisob-kitoblar qaysi valyutada va qanday o‘tadi? O‘zbekiston rezidentlari bilan savdo operatsiyalari milliy valyutada olib boriladi. Foydalanuvchilar Uzcard va Humo bank kartalari orqali hisobni so‘mda to‘ldiradi. Chet el valyutasida hisob-kitob qilish faqat norezidentlar uchun ruxsat etiladi.",
+      "Ro‘yxatdan o‘tish uchun nima talab qilinadi? Litsenziyali maydonchalarda shaxsni tasdiqlash (KYC) jarayonidan o‘tish majburiy. Buning uchun fuqarolar pasport yoki ID-karta ma’lumotlarini taqdim etishi, OneID tizimidan foydalanishi va ikki bosqichli xavfsizlik vositalarini (masalan, Google Authenticator) yoqishi zarur.",
+      "Kriptovalyuta savdosidan tushgan daromadga soliq to‘lanadimi? Prezidentning PQ-3832-son qaroriga muvofiq, yuridik va jismoniy shaxslarning kripto-aktivlar aylanmasi bilan bog‘liq operatsiyalari soliqqa tortilmaydi. Shaxsiy mablag‘lari bilan savdo qiluvchi fuqarolar olingan daromaddan soliq to‘lamaydi.",
+      "Litsenziyasiz savdo uchun qanday jazo bor? Litsenziyasi bo‘lmagan chet el birjalarida yoki norasmiy P2P orqali kriptovalyuta savdosi bilan shug‘ullanish Ma’muriy javobgarlik to‘g‘risidagi kodeksning 155-4-moddasi bo‘yicha javobgarlikka sabab bo‘ladi. Qoidabuzarlarga nisbatan 15 sutkagacha ma’muriy qamoq yoki jarima jazosi belgilanadi, savdoda ishlatilgan telefonlar musodara qilinadi. Takroriy holatda jinoiy javobgarlik qo‘llaniladi.",
+      "Savdoni xavfsiz boshlash uchun nima qilish kerak? Dastlab NAPP rasmiy reyestridan provayderning faol litsenziyasi borligini tekshiring. Ba’zi do‘konlarning litsenziyasi vaqtincha to‘xtatilgan bo‘lishi mumkin. Birja va do‘konlardagi amaldagi ayirboshlash shartlarini kuzatish uchun esa cryptoosh.uz/kurs bo‘limidan foydalaning."
+    ],
+    "take": "Kripto savdosini faqat NAPP litsenziyasiga ega Asterium, CoinPay yoki rasmiy do‘konlar orqali amalga oshiring. Kurslarni cryptoosh.uz/kurs sahifasida tekshiring va Telegram’dagi noqonuniy P2P bitimlardan uzoq yuring."
+  },
+  "ru": {
+    "title": "Торговля криптовалютой в Узбекистане: биржи и законы",
+    "summary": "Торговля криптовалютой в Узбекистане легальна только через лицензированные НАПП биржи и магазины. За нелегальные P2P-сделки предусмотрены арест и штрафы.",
+    "body": [
+      "Законна ли торговля криптовалютой? Да, граждане Узбекистана имеют право покупать и продавать криптовалюту, но только через национальных провайдеров услуг с действующей лицензией НАПП. Торговля на нелицензированных зарубежных биржах и через P2P-каналы в мессенджерах нарушает закон.",
+      "На каких биржах можно торговать официально? По электронному реестру НАПП статус действующих криптобирж имеют АО ASTERIUM (лицензия CE #0006), с которым мы сотрудничаем, и ООО COINPAY (CE #0007). Лицензия первой в стране криптобиржи UzNEX (KOBEA GROUP) была аннулирована в мае 2026 года.",
+      "Где еще разрешены операции с криптой? Помимо бирж, сделки проводят лицензированные криптомагазины (например, PAYNET CRYPTO под брендом Voluto, Unexpay) и криптодепозитарии (LOCKTON HUB, TGHAMYON). В криптомагазинах доступен прямой обмен активов, в частности USDT и TRX.",
+      "В какой валюте производятся расчеты? Сделки с резидентами Узбекистана проводятся исключительно в сумах. Пополнение депозита и вывод средств осуществляется через банковские карты Uzcard и Humo. Расчеты в иностранной валюте разрешены только для нерезидентов через банковские счета.",
+      "Как пройти регистрацию и идентификацию? Согласно правилам, клиент обязан пройти процедуру верификации (KYC). Для открытия счета требуется паспорт или ID-карта, вход через OneID и настройка дополнительной защиты учетной записи, например через Google Authenticator.",
+      "Облагается ли прибыль трейдеров налогами? На основании указа Президента № ПП-3832 операции юридических и физических лиц, связанные с оборотом криптоактивов, освобождены от налогообложения. Доходы физических лиц от торговли собственными средствами налогами не облагаются.",
+      "Какая ответственность грозит за нелегальные сделки? За проведение криптосделок на площадках без лицензии НАПП применяется статья 155-4 Кодекса об административной ответственности. Нарушителям грозит административный арест до 15 суток или штраф, а смартфоны подлежат конфискации. Повторное нарушение влечет уголовную ответственность.",
+      "Как безопасно начать торговлю? Всегда проверяйте статус компании на сайте НАПП перед отправкой средств: действие лицензий некоторых криптомагазинов (таких как CRYPTO EXPRESS или CRYPTOCORP) временно приостановлено. Для сравнения котировок используйте наш мониторинг на cryptoosh.uz/kurs."
+    ],
+    "take": "Совершайте сделки только через лицензированные платформы из реестра НАПП — биржи Asterium, CoinPay или официальные магазины. Следите за актуальными котировками на cryptoosh.uz/kurs и не рискуйте на «серых» P2P."
+  },
+  "en": {
+    "title": "Crypto Trading in Uzbekistan: Licensed Platforms and Laws",
+    "summary": "Crypto trading in Uzbekistan is legal exclusively through NAPP-licensed exchanges and shops. Unlicensed foreign platforms and P2P trades carry arrests and fines.",
+    "body": [
+      "Is crypto trading legal in Uzbekistan? Yes, Uzbek citizens can legally trade crypto assets, but exclusively through domestic service providers holding active licences from the National Agency for Perspective Projects (NAPP). Using unlicensed foreign exchanges or informal peer-to-peer bots is prohibited.",
+      "Which exchanges operate legally? According to the official NAPP electronic register, active crypto exchange licences are held by JSC ASTERIUM (licence CE #0006), our community partner, and LLC COINPAY (CE #0007). The licence of UzNEX (KOBEA GROUP) was officially annulled in May 2026.",
+      "What other licensed services exist? Besides exchanges, traders can use licensed crypto shops (such as PAYNET CRYPTO operating under Voluto, or Unexpay) and crypto depositories (such as LOCKTON HUB or TGHAMYON). Crypto shops commonly provide direct purchases of assets like USDT and TRX.",
+      "What currency is used for settlements? Transactions involving Uzbek residents must be settled in national currency (Uzbek sum). Users fund accounts and withdraw returns using local Uzcard and Humo bank cards. Foreign currency transactions are reserved for non-residents.",
+      "What is required to register? Licensed platforms enforce mandatory Know Your Customer (KYC) identification. Users must supply passports or national ID cards, verify via OneID where applicable, and implement two-factor authentication tools like Google Authenticator.",
+      "Are crypto trading gains subject to tax? Under Presidential Decree No. PP-3832, operations of both legal entities and individuals related to crypto asset circulation are exempt from taxation. Individuals do not pay income tax on digital asset trading proceeds.",
+      "What penalties apply to unauthorized trading? Trading on unlicensed foreign platforms or via unapproved P2P channels triggers Article 155-4 of the Code of Administrative Responsibility. Offenses lead to up to 15 days of administrative arrest or fines, alongside phone confiscation. Repeated offenses carry criminal charges.",
+      "How can one trade safely? Check the active status of providers in the NAPP online registry before opening an account, as several shop licences (such as CRYPTO EXPRESS or CRYPTOCORP) have faced temporary suspensions. Compare market conditions across services via cryptoosh.uz/kurs."
+    ],
+    "take": "Trade only through NAPP-licensed platforms like Asterium, CoinPay, or regulated crypto stores. Avoid illegal P2P channels to prevent penalties, and check current rates at cryptoosh.uz/kurs."
+  }
+}

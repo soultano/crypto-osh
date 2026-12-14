@@ -260,5 +260,31 @@
       "clicks": 9,
       "impressions": 69
     }
+  },
+  {
+    "date": "2026-12-15",
+    "changes": [
+      "override en/kurs: USDT to UZS & Bitcoin Price in Som Today",
+      "override uz/news/2026-11-13-bitcoin-falls-below-69000-lowest-since-august: Bitkoin $69 000 dan pastga tushdi: avgustdan beri minimum",
+      "override en/news/2026-11-14-bitcoin-firm-nakamoto-owes-kraken-more-than-its: Nakamoto Owes Kraken More Than Its Market Capital",
+      "override en/news/2026-12-01-tashkent-detains-68-at-underground-call-centres: (title kept)",
+      "override ru/news/2026-11-14-twenty-one-capital-billion-profit-mostly-on-paper: Twenty One Capital: прибыль в миллиард осталась на бумаге",
+      "override uz/news/2026-11-14-twenty-one-capital-billion-profit-mostly-on-paper: Twenty One Capital: milliardlik foyda qog'ozda qoldi",
+      "new guide 2026-12-15-o-zbekistonda-kriptovalyuta-savdosi for \"o'zbekistonda kriptovalyuta savdosi\""
+    ],
+    "articles": [
+      "2026-12-15-o-zbekistonda-kriptovalyuta-savdosi"
+    ],
+    "totals": {
+      "clicks": 10,
+      "impressions": 74
+    },
+    "pages": {
+      "en/kurs": {
+        "clicks": 0,
+        "impressions": 2,
+        "position": 1.5
+      }
+    }
   }
 ]

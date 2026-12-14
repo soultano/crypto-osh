@@ -14,6 +14,18 @@
     "since": "2026-12-07",
     "title": "Blockchain experts on Telegram, 12,000 UZS/month"
   },
+  "en/kurs": {
+    "reason": "Targeting queries 'usdt to uzs' and 'bitcoin price uzs' at pos 1.5 with 0% CTR.",
+    "since": "2026-12-15",
+    "title": "USDT to UZS & Bitcoin Price in Som Today",
+    "description": "Live USDT to UZS and Bitcoin prices in Uzbek som. Check licensed exchange rates in Uzbekistan, instant currency converter and CBU official rates."
+  },
+  "en/news/2026-11-14-bitcoin-firm-nakamoto-owes-kraken-more-than-its": {
+    "reason": "Audit: title was 82 chars, shortened to 49 chars to prevent SERP truncation.",
+    "since": "2026-12-15",
+    "title": "Nakamoto Owes Kraken More Than Its Market Capital",
+    "description": "Bitcoin holding firm Nakamoto owes Kraken exchange more than its total capital. Financial disclosures and implications for crypto markets."
+  },
   "en/news/2026-11-15-jizzakh-resident-linked-to-illegal-crypto-turnover": {
     "reason": "Audit: title was 82 chars, shortened to 52 chars to fit search snippet limits.",
     "since": "2026-12-13",
@@ -31,6 +43,11 @@
     "since": "2026-12-12",
     "title": "Cheapest USDT Rates in Uzbekistan: Exchange Review",
     "description": "Comparing USDT rates and commissions across licensed crypto platforms in Uzbekistan to help you buy stablecoins safely and legally."
+  },
+  "en/news/2026-12-01-tashkent-detains-68-at-underground-call-centres": {
+    "reason": "Audit: trimmed description from 177 to 136 chars to fit SERP snippet limits.",
+    "since": "2026-12-15",
+    "description": "Uzbek law enforcement raided illegal crypto call centres in Tashkent, detaining 68 suspects. Investigation details and investor safety."
   },
   "en/news/2026-12-03-nsa-urges-faster-post-quantum-encryption-shift": {
     "reason": "Audit: shortened title from 98 to 49 chars and description from 245 to 131 chars.",
@@ -133,6 +150,12 @@
     "since": "2026-12-13",
     "title": "Nakamoto задолжала бирже Kraken больше своего капитала",
     "description": "Биткоин-компания Nakamoto задолжала криптобирже Kraken сумму, превышающую ее рыночные активы. Финансовые подробности разбирательства."
+  },
+  "ru/news/2026-11-14-twenty-one-capital-billion-profit-mostly-on-paper": {
+    "reason": "Audit: заголовок сокращен с 84 до 56 знаков, описание с 224 до 127 знаков.",
+    "since": "2026-12-15",
+    "title": "Twenty One Capital: прибыль в миллиард осталась на бумаге",
+    "description": "Twenty One Capital зафиксировала прибыль свыше миллиарда долларов, но почти вся сумма осталась на бумаге. Разбор баланса фонда."
   },
   "ru/news/2026-11-15-jizzakh-resident-linked-to-illegal-crypto-turnover": {
     "reason": "Audit: заголовок был 97 символов, сокращен до 53 символов для поискового сниппета.",
@@ -260,11 +283,23 @@
     "title": "Bitcoin va USDT narxi so'mda bugun",
     "description": "Bitcoin, USDT va boshqa kriptovalyutalarning O'zbekistondagi bugungi narxi. Litsenziyalangan provayderlar kurslari va kalkulyator."
   },
+  "uz/news/2026-11-13-bitcoin-falls-below-69000-lowest-since-august": {
+    "reason": "Audit: sarlavha 83 va tavsif 202 belgidan qisqartirildi; sahifa 1-o'rinda, CTR-ni oshirish.",
+    "since": "2026-12-15",
+    "title": "Bitkoin $69 000 dan pastga tushdi: avgustdan beri minimum",
+    "description": "Bitcoin kursi 69 000 dollardan pastga tushib, avgustdan beri eng past darajani ko'rsatdi. Bozor sabablari va O'zbekiston uchun tahlil."
+  },
   "uz/news/2026-11-14-bitcoin-firm-nakamoto-owes-kraken-more-than-its": {
     "reason": "Audit: sarlavha 80 belgidan 56 belgiga, tavsif 194 belgidan 131 belgiga moslandi.",
     "since": "2026-12-13",
     "title": "Nakamoto kompaniyasi Kraken birjasidan katta qarz bo'ldi",
     "description": "Nakamoto bitcoin kompaniyasining Kraken birjasi oldidagi qarzi o'z aktivlaridan oshib ketdi. Moliyaviy muammolar va bozorga ta'siri."
+  },
+  "uz/news/2026-11-14-twenty-one-capital-billion-profit-mostly-on-paper": {
+    "reason": "Audit: sarlavha 89 belgidan 51 belgiga, tavsif 232 belgidan 130 belgiga moslandi.",
+    "since": "2026-12-15",
+    "title": "Twenty One Capital: milliardlik foyda qog'ozda qoldi",
+    "description": "Twenty One Capital fondi bir milliard dollardan ortiq foyda ko'rdi, ammo bu daromad qog'ozda qolmoqda. Moliyaviy hisobot tahlili."
   },
   "uz/news/2026-11-15-jizzakh-resident-linked-to-illegal-crypto-turnover": {
     "reason": "Audit: sarlavha 93 belgidan 53 belgiga qisqartirildi, qidiruv tizimlari qirqib tashlamaydi.",
