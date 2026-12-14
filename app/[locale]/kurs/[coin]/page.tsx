@@ -4,6 +4,7 @@ import { ChannelCta } from "@/components/ChannelCta";
 import { Converter } from "@/components/Converter";
 import { Guides } from "@/components/Guides";
 import { coinBySlug, coinPages, coinText, type CoinInfo } from "@/content/coins";
+import { usdtAmounts } from "@/content/usdt-amounts";
 import { pricesText } from "@/content/news";
 import { isLocale, locales, type Locale } from "@/lib/i18n";
 import { customPageMetadata } from "@/lib/meta";
@@ -136,7 +137,15 @@ export default async function CoinPage({ params }: { params: Params }) {
                       {info.amounts.map((a) => (
                         <tr key={a}>
                           <th scope="row">
-                            {fmtQty(a)} {info.symbol}
+                            {info.slug === "usdt" && usdtAmounts.includes(a) ? (
+                              <Link href={`/${locale}/kurs/usdt/${a}`}>
+                                {fmtQty(a)} {info.symbol}
+                              </Link>
+                            ) : (
+                              <>
+                                {fmtQty(a)} {info.symbol}
+                              </>
+                            )}
                           </th>
                           <td>{fmtUzs(a * c.uzs)}</td>
                           <td>{fmtUsdAmount(a * c.usd)}</td>

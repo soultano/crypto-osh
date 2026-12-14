@@ -3854,3 +3854,21 @@ main:has(.cm-page) > #community {
   font-size: 0.85em;
   opacity: 0.75;
 }
+
+.converter-swap {
+  align-self: flex-end;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: transparent;
+  color: inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* /kurs/usdt/<amount>: the sell column is the point of the table, keep it on phones. */
+.usdt-amount th:nth-child(3),
+.usdt-amount td:nth-child(3) {
+  display: table-cell;
+}
