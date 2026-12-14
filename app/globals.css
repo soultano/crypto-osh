@@ -1152,6 +1152,34 @@ p {
   margin-bottom: 0.6em;
 }
 
+.footer-rates {
+  padding-bottom: 32px;
+  font-size: 0.85rem;
+}
+
+.footer-rates-title {
+  color: var(--text);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.footer-rates ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-rates a {
+  color: var(--muted);
+}
+
+.footer-rates a:hover {
+  color: var(--text);
+}
+
 /* ---------- blockchain people ---------- */
 
 .h3 {
