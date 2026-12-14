@@ -241,5 +241,24 @@
       "clicks": 9,
       "impressions": 73
     }
+  },
+  {
+    "date": "2026-12-14",
+    "changes": [
+      "override uz/news/2026-12-14-russian-firm-swapped-cash-for-usdt-moscow: A7 Moskvada 10,4 mlrd $ naqd pulni USDT-ga almashdi",
+      "override uz/news/2026-12-13-kripto-birja-ozbekistonda-litsenziya-qoidalari: O'zbekistonda litsenziyalangan kriptobirjalar",
+      "override en/news/2026-12-13-kripto-birja-ozbekistonda-litsenziya-qoidalari: Licensed Crypto Exchanges in Uzbekistan: Rules",
+      "override en/news/2026-12-06-openai-anthropic-say-encryption-flaws-no-immediate-threat: OpenAI and Anthropic: AI Poses No Risk to Crypto",
+      "override en/news/2026-12-03-nsa-urges-faster-post-quantum-encryption-shift: NSA Urges Shift to Post-Quantum Crypto Encryption",
+      "override uz/news/2026-12-10-asterium-tokens-uzbek-equities-mirasmanda: Asterium Mirasmanda blokcheynida aksiyalarni chiqardi",
+      "new guide 2026-12-14-kripto-litsenziya-ozbekiston-napp for \"kriptovalyuta litsenziya olish narxi\""
+    ],
+    "articles": [
+      "2026-12-14-kripto-litsenziya-ozbekiston-napp"
+    ],
+    "totals": {
+      "clicks": 9,
+      "impressions": 69
+    }
   }
 ]

@@ -1,0 +1,69 @@
+{
+  "slug": "2026-12-14-kripto-litsenziya-ozbekiston-napp",
+  "date": "2026-12-14T09:50:55+05:00",
+  "tags": [
+    "qollanma",
+    "litsenziya",
+    "napp",
+    "qonun"
+  ],
+  "sources": [
+    {
+      "name": "Spot.uz: ILMA kriptosohada litsenziya olish uchun davlat boji belgilanganiga izoh berdi",
+      "url": "https://www.spot.uz/oz/2024/12/23/napp-crypto/"
+    },
+    {
+      "name": "NAPP: Xizmatlar provayderlari reyestri",
+      "url": "https://napp.uz/oz/pages/service-providers"
+    },
+    {
+      "name": "Gov.uz: Litsenziya olish tartibi",
+      "url": "https://gov.uz/oz/advice/69/document/202"
+    }
+  ],
+  "uz": {
+    "title": "Kripto litsenziya narxi: davlat bojlari va yig'imlar",
+    "summary": "O'zbekistonda kriptovalyuta litsenziyasini olish uchun davlat boji, oylik yig'imlar miqdori va provayderlarga qo'yilgan asosiy talablar.",
+    "body": [
+      "O'zbekistonda kriptovalyuta faoliyati qanday tartibga solinadi? Mamlakatimizda kripto-aktivlar aylanmasi sohasidagi faoliyat to'liq qonuniylashtirilgan bo'lib, unga Istiqbolli loyihalar milliy agentligi (НАПП / ILMA) mas'ul hisoblanadi. Xizmat ko'rsatish uchun agentlikdan rasmiy litsenziya olish shart.",
+      "Kimlar kripto-litsenziya olishi mumkin? Qoidaga ko'ra, xizmatlar provayderi litsenziyasi faqat O'zbekiston Respublikasi rezidenti bo'lgan yuridik shaxslarga beriladi. Chet el platformalari O'zbekistonda mustaqil faoliyat yurita olmaydi, ular mahalliy kompaniya ochishi lozim.",
+      "Qanday litsenziya turlari mavjud? Agentlik provayderlarni to'rt xil toifaga ajratgan: mayning-pul, kripto-do'kon, kripto-depozitariy va kripto-birja. Har bir faoliyat turi uchun alohida litsenziya rasmiylashtiriladi.",
+      "Litsenziya olish uchun davlat boji qancha? 1 BHM 375 ming so'm bo'lgan holatda davlat bojlari quyidagicha belgilangan: mayning-pul uchun 3 000 BHM (1,125 mlrd so'm), kripto-do'kon uchun 3 700 BHM (1,387 mlrd so'm), kripto-depozitariy uchun 7 000 BHM (2,625 mlrd so'm), kripto-birja uchun esa 73 400 BHM (27,525 mlrd so'm). Bu to'lovlar firibgarlik loyihalari kirib kelishining oldini olish maqsadida joriy etilgan.",
+      "Har oylik yig'imlar qancha to'lanadi? Litsenziyadan tashqari, faoliyat davomida oylik yig'imlar ham undiriladi. Xususan, kripto-do'konlar uchun oylik to'lov 185 BHM (69,37 mln so'm), kripto-birjalar uchun esa 740 BHM (277,5 mln so'm) qilib belgilangan.",
+      "Provayderlar ma'lumotlarni qancha vaqt saqlashi shart? Litsenziat zimmasiga qat'iy talablar yuklatilgan: ular kripto-aktivlar bilan bog'liq barcha operatsiyalar va foydalanuvchilar ma'lumotlarini kamida 5 yil davomida xavfsiz saqlashlari shart.",
+      "Litsenziyasiz ishlaganlik uchun qanday javobgarlik bor? Gov.uz ma'lumotlariga binoan, faoliyat bilan litsenziyasiz shug'ullanish ma'muriy va jinoiy javobgarlikka sabab bo'ladi. Moddalar va jazo me'yorlari bo'yicha aniq ma'lumotlarni lex.uz portalidan tekshirish mumkin.",
+      "Kompaniyaning litsenziyasi borligini qayerdan tekshirish mumkin? Har bir foydalanuvchi napp.uz portalidagi rasmiy elektron reyestr orqali provayderni tekshirishi mumkin. Masalan, Asterium, CoinPay yoki Voluto (Paynet Crypto) kabi rasmiy xizmatlar reyestrda mavjud. Hozirgi bozor kurslarini esa doim cryptoosh.uz/kurs sahifamizda kuzatib borishingiz mumkin."
+    ],
+    "take": "O'zbekistonda kriptobiznes ochish jiddiy xarajat va mas'uliyat talab qiladi: birja litsenziyasi boji 27,5 mlrd so'mdan oshadi. Noqonuniy platformalarga aldanmaslik uchun xizmat ko'rsatuvchi kompaniyaning litsenziyasini doim napp.uz reyestridan tekshiring."
+  },
+  "ru": {
+    "title": "Стоимость криптолицензии в Узбекистане: пошлины и сборы",
+    "summary": "Размеры государственных пошлин и ежемесячных сборов НАПП для криптобирж, криптомагазинов, депозитариев и майнинг-пулов в Узбекистане.",
+    "body": [
+      "Как регулируется криптодеятельность в Узбекистане? Оборот криптоактивов в стране лицензируется Национальным агентством перспективных проектов (НАПП / ИЛМА). Оказание услуг без специального разрешения запрещено законом.",
+      "Кто может получить криптолицензию? Лицензии провайдеров услуг выдаются исключительно юридическим лицам, являющимся резидентами Республики Узбекистан. Иностранным участникам требуется учреждать местную компанию.",
+      "Какие виды лицензий выдает НАПП? Регулятор утвердил четыре отдельных направления деятельности: майнинг-пул, криптомагазин, криптодепозитарий и криптобиржа. На каждое направление оформляется самостоятельная лицензия.",
+      "Сколько стоит государственная пошлина за лицензию? При ставке БРВ 375 тыс. сумов госпошлина составляет: для майнинг-пула — 3 000 БРВ (1,125 млрд сумов), для криптомагазина — 3 700 БРВ (1,387 млрд сумов), для криптодепозитария — 7 000 БРВ (2,625 млрд сумов), для криптобиржи — 73 400 БРВ (27,525 млрд сумов). Сборы призваны отсекать сомнительные и мошеннические схемы.",
+      "Какие ежемесячные сборы платят провайдеры? Помимо разовой пошлины действуют постоянные платежи. Для криптомагазинов ежемесячный сбор составляет 185 БРВ (69,37 млн сумов), а для криптобирж — 740 БРВ (277,5 млн сумов).",
+      "Сколько времени нужно хранить данные об операциях? По регламенту НАПП лицензированные провайдеры обязаны хранить сведения обо всех транзакциях и операциях с криптоактивами не менее пяти лет.",
+      "Что грозит за работу без лицензии? Согласно разъяснениям на gov.uz, работа без лицензии влечет административную и уголовную ответственность. Детали санкций и конкретные статьи законодательства следует уточнять на lex.uz.",
+      "Где проверить наличие лицензии у компании? Действующий статус любого провайдера открыто отображается в электронном реестре на napp.uz. В нем зарегистрированы такие компании, как Asterium, CoinPay, Voluto (Paynet Crypto) и Unexpay. Актуальные котировки всегда доступны на cryptoosh.uz/kurs."
+    ],
+    "take": "Легальный вход в криптобизнес в Узбекистане требует внушительного капитала: пошлина на открытие биржи превышает 27,5 млрд сумов. Чтобы защитить свои деньги, совершайте операции только через провайдеров из официального реестра НАПП."
+  },
+  "en": {
+    "title": "Crypto License Costs in Uzbekistan: State Fees and Rules",
+    "summary": "Official state duties, monthly operational fees, and eligibility criteria for crypto exchanges, shops, depositories, and pools in Uzbekistan.",
+    "body": [
+      "How is crypto activity regulated in Uzbekistan? The circulation of crypto assets is officially regulated and licensed by the National Agency for Perspective Projects (NAPP). Operating any crypto provider business without a license is illegal.",
+      "Who is eligible to obtain a crypto license? Under regulatory rules, crypto service provider licenses are granted strictly to legal entities that are registered residents of Uzbekistan. Foreign firms must establish a domestic corporate entity.",
+      "What license types does NAPP issue? NAPP licenses four designated categories of service providers: mining pools, crypto shops, crypto depositories, and crypto exchanges. Each category requires an independent licensing procedure.",
+      "How much is the state fee for obtaining a license? Based on a BCU of 375,000 UZS, state fees are: 3,000 BCU (1.125 billion UZS) for mining pools, 3,700 BCU (1.387 billion UZS) for crypto shops, 7,000 BCU (2.625 billion UZS) for crypto depositories, and 73,400 BCU (27.525 billion UZS) for crypto exchanges. These entry fees serve to filter out fraudulent operators.",
+      "What monthly regulatory fees must providers pay? Providers also pay ongoing monthly regulatory fees. Currently, crypto shops pay 185 BCU (69.37 million UZS) per month, while crypto exchanges pay 740 BCU (277.5 million UZS) each month.",
+      "How long must transaction data be stored? Compliance rules require licensed providers to securely archive all records and data relating to crypto transactions for at least five years.",
+      "What are the penalties for operating without a license? According to official guidance on gov.uz, engaging in unlicensed licensed activities triggers administrative and criminal liability. Specific legal articles should be verified directly on lex.uz.",
+      "Where can you verify if a company is licensed? Every active provider is listed in NAPP's electronic public registry on napp.uz. Compliant platforms include Asterium, CoinPay, Voluto (Paynet Crypto), and Unexpay. Real-time market rates can be monitored anytime at cryptoosh.uz/kurs."
+    ],
+    "take": "Securing a crypto license in Uzbekistan involves strict requirements and substantial capital, with exchange license fees exceeding 27.5 billion UZS. Always verify that any counterparty holds an active license on napp.uz."
+  }
+}
