@@ -95,12 +95,6 @@
     "title": "SEC Proposes Customer Crypto Custody Rules for Brokers",
     "description": "The US SEC proposed rules allowing registered broker-dealers to custody crypto assets for institutional and retail clients."
   },
-  "en/news/2026-12-10-asterium-tokens-uzbek-equities-mirasmanda": {
-    "reason": "Audit: title was 91 characters. Shortened to 49 characters to fit SERP snippets.",
-    "since": "2026-12-10",
-    "title": "Asterium to Tokenize Uzbek Equities on Mirasmanda",
-    "description": "Asterium is tokenizing shares of Uzbekistan companies on the Mirasmanda blockchain. Key details on the project and capital markets impact."
-  },
   "en/news/2026-12-11-kazakhstan-proposes-single-crypto-regulator": {
     "reason": "Audit: title was 78 characters, shortened to 51 characters to fit SERP display limits.",
     "since": "2026-12-11",
@@ -226,12 +220,6 @@
     "since": "2026-12-09",
     "title": "SEC предложила брокерам хранить криптоактивы клиентов",
     "description": "Американская комиссия SEC представила новые правила кастодиального хранения криптовалют для брокеров. Что меняется на рынке."
-  },
-  "ru/news/2026-12-10-asterium-tokens-uzbek-equities-mirasmanda": {
-    "reason": "Audit: заголовок был 93 символа. Сокращен до 51 символа под стандарт Google.",
-    "since": "2026-12-10",
-    "title": "Asterium токенизирует акции Узбекистана в Mirasmanda",
-    "description": "Asterium выпустит токены на акции узбекистанских компаний в блокчейне Mirasmanda. Детали проекта и значение для фондового рынка страны."
   },
   "ru/news/2026-12-10-kriptovalyuta-nima-oddiy-tilda": {
     "reason": "Audit: заголовок был 76 знаков, сокращен до 47 знаков для полного отображения в поисковой выдаче.",
@@ -376,12 +364,6 @@
     "since": "2026-12-09",
     "title": "SEC brokerlarga kriptovalyuta saqlashga ruxsat bermoqchi",
     "description": "AQSH SEC komissiyasi litsenziyalangan brokerlarga mijozlar kripto aktivlarini saqlash qoidalarini yengillashtirishni taklif qildi."
-  },
-  "uz/news/2026-12-10-asterium-tokens-uzbek-equities-mirasmanda": {
-    "reason": "Audit: sarlavha 73 belgidan 53 belgiga qisqartirildi, Google kesib tashlamaydi.",
-    "since": "2026-12-14",
-    "title": "Asterium Mirasmanda blokcheynida aksiyalarni chiqardi",
-    "description": "Asterium O'zbekiston kompaniyalari aksiyalarini Mirasmanda blokcheynida tokenlashtiradi. Loyiha tafsilotlari va qimmatli qog'ozlar bozori."
   },
   "uz/news/2026-12-10-kriptovalyuta-nima-oddiy-tilda": {
     "reason": "Audit: sarlavha 75 belgidan 55 belgiga qisqartirilib, mobil qidiruv talablariga moslandi.",
