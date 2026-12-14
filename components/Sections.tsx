@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Dictionary, Locale } from "@/lib/i18n";
 import { newsText } from "@/content/news";
+import { coinPages } from "@/content/coins";
 import { photos, site, videos } from "@/lib/site";
 import { Divider } from "./Ornament";
 import { Art, Dastarkhan } from "./Illustrations";
@@ -175,6 +176,39 @@ export function Footer({ t, locale }: { t: Dictionary; locale: Locale }) {
           </p>
         </div>
       </div>
+      <FooterRates locale={locale} />
     </footer>
+  );
+}
+
+// Links to every coin page and the most searched USDT amounts from every
+// page of the site. Without them Google found these pages only through the
+// sitemap ("Discovered, not indexed"); a link from each article tells it
+// they matter and gets them crawled sooner.
+const footerAmounts = [100, 500, 1000];
+const footerRates: Record<Locale, { title: string; coin: (name: string, ruGen: string) => string; amount: (n: number) => string }> = {
+  uz: { title: "Kripto narxi so'mda", coin: (name) => `${name} narxi`, amount: (n) => `${n} USDT necha so'm` },
+  ru: { title: "Курс криптовалют в сумах", coin: (_, ruGen) => `Курс ${ruGen}`, amount: (n) => `${n} USDT в сумах` },
+  en: { title: "Crypto prices in som", coin: (name) => `${name} price`, amount: (n) => `${n} USDT in som` },
+};
+
+function FooterRates({ locale }: { locale: Locale }) {
+  const f = footerRates[locale];
+  return (
+    <nav className="container footer-rates" aria-label={f.title}>
+      <p className="footer-rates-title">{f.title}</p>
+      <ul>
+        {coinPages.map((c) => (
+          <li key={c.slug}>
+            <Link href={`/${locale}/kurs/${c.slug}`}>{f.coin(c.names[locale], c.ruGen)}</Link>
+          </li>
+        ))}
+        {footerAmounts.map((n) => (
+          <li key={n}>
+            <Link href={`/${locale}/kurs/usdt/${n}`}>{f.amount(n)}</Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
   );
 }
