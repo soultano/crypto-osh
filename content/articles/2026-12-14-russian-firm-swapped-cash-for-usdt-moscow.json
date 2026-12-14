@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-14-russian-firm-swapped-cash-for-usdt-moscow",
+  "date": "2026-12-14T07:44:52+05:00",
+  "tags": [
+    "usdt",
+    "sanctions",
+    "tether",
+    "regulation"
+  ],
+  "sources": [
+    {
+      "name": "BeInCrypto",
+      "url": "https://beincrypto.com/moscow-cash-10-billion-tether-sanctioned-russian-firm/"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
+    }
+  ],
+  "uz": {
+    "title": "Moskvada 10,4 mlrd dollarlik naqd pul USDT ga almashtirildi",
+    "summary": "Rossiyaning sanksiyaga tushgan A7 firmasi Moskva Siti ofislarida naqd rublni Tether USDT tokenlariga almashtirgan.",
+    "body": [
+      "Rossiyaning A7 to'lov kompaniyasi 2025-yilning olti oyi ichida 10,4 milliard dollarlik USDT aylanmasini amalga oshirdi. Markaziy bank kursi bilan hisoblasak, bu taxminan 126,7 trillion so'm bo'ladi.",
+      "Financial Times o'rgangan hujjatlarga ko'ra, mijozlar Moskva Siti biznes markaziga naqd rubl to'la sumkalarni olib kelib, hisoblariga USDT olgan. Bu dollarga bog'langan tokenlar G'arb banklaridan uzilgan rus kompaniyalariga import tovarlar uchun chet elga haq to'lashga kerak bo'lgan.",
+      "AQSh Moliya vazirligi A7 kompaniyasini jinoiy tarmoqlar ro'yxatiga kiritgan. Amerika hukumati bu sanksiyalarni buzgan har qanday xorijiy kompaniya va vositachilarga nisbatan ham choralar ko'rilishi haqida ogohlantirmoqda."
+    ],
+    "take": "O'zbekistonda Rossiya bilan ishlaydigan tadbirkorlar va P2P treyderlari ehtiyot bo'lishi lozim. Moskvadagi bunday kanallardan o'tgan USDT pullari xalqaro monitoring tizimlarida qora ro'yxatga tushadi va hamyonlar muzlatilishi mumkin. Har doim mablag' qayerdan kelayotganini tekshiring va operatsiyalarni faqat NAPP litsenziyasiga ega mahalliy provayderlar orqali bajaring."
+  },
+  "ru": {
+    "title": "Фирма А7 обменяла 10,4 млрд $ наличными на USDT в Москве",
+    "summary": "Санкционная компания А7 за полгода провела через офисы в Москва-Сити 10,4 млрд долларов в стейблкоинах USDT для оплаты импорта.",
+    "body": [
+      "Российская платежная компания А7 за шесть месяцев 2025 года конвертировала в стейблкоины USDT 10,4 млрд долларов. По курсу Центробанка это около 126,7 трлн сумов.",
+      "Утечку внутренних документов компании изучила газета Financial Times. Схема работала в башнях Москва-Сити: клиенты приносили наличные рубли в офисы и получали токены Tether на кошельки. Этими цифровыми долларами российские импортеры рассчитывались за зарубежные поставки в обход западных банков.",
+      "Минфин США внес А7 в список криминальных сетей. Американские власти отдельно подчеркнули, что под вторичные санкции за участие в таких схемах могут попасть не только резиденты США, но и иностранные компании."
+    ],
+    "take": "Для Узбекистана это повод пересмотреть входящие переводы в USDT из России. Токены из серых схем помечаются сервисами блокчейн-аналитики, после чего биржи блокируют кошельки получателей. Проверяйте историю адреса перед сделкой через AML-боты и работайте только через лицензированных НАПП местных провайдеров."
+  },
+  "en": {
+    "title": "Russian firm swapped $10.4B in cash for USDT in Moscow",
+    "summary": "Sanctioned Russian payments firm A7 processed $10.4 billion in cash for Tether USDT in Moscow to fund imports.",
+    "body": [
+      "Russian payments firm A7 converted $10.4 billion into Tether USDT during six months of 2025. At the current Central Bank rate in Tashkent, that equals roughly 126.7 trillion som.",
+      "According to leaked records reviewed by the Financial Times, clients delivered stacks of cash rubles to offices in the Moscow City skyscraper district. In exchange, they received USDT tokens, which Russian businesses cut off from Western banks used to pay foreign suppliers for imports.",
+      "The US Treasury designated A7 as a criminal network. American regulators also warned that foreign companies outside the United States could face secondary sanctions for processing these payments."
+    ],
+    "take": "This creates direct compliance risks for businesses and P2P traders in Uzbekistan dealing with Russian counterparties. Stablecoins routed through illicit settlement hubs often trigger automated compliance blocks, leading major exchanges to freeze receiving wallets. Screen counterparty addresses before large transactions and stick to crypto service providers licensed by NAPP."
+  }
+}
