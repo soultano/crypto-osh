@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-16-usdt-kursi-somda",
+  "date": "2026-12-16T04:20:33+05:00",
+  "tags": [
+    "qollanma",
+    "usdt",
+    "kurs",
+    "napp"
+  ],
+  "sources": [
+    {
+      "name": "NAPP litsenziyalar reyestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "OKX (Tether)",
+      "url": "https://www.okx.com/ru/price/tether-usdt"
+    },
+    {
+      "name": "CoinMarketCap (Tether)",
+      "url": "https://coinmarketcap.com/ru/currencies/tether/"
+    }
+  ],
+  "uz": {
+    "title": "USDT kursi: narx qanday shakllanadi",
+    "summary": "O'zbekistonda USDT kursi qanday omillarga bog'liqligi va litsenziyali provayderlar ro'yxati haqida amaliy qo'llanma.",
+    "body": [
+      "USDT nima va u qanday ishlaydi? Tether (USDT) — qiymati AQSH dollariga bog'langan steyblkoin bo'lib, 2014 yilda ishga tushirilgan. U Ethereum, Tron va boshqa blokcheyn tarmoqlarida faol aylanadi.",
+      "USDT kursi nimalarga bog'liq? USDT narxi erkin bozordagi talab va taklif, global savdo hajmi hamda savdo platformalaridagi likvidlik darajasiga tayanadi.",
+      "Provayderlar narxni qanday belgilaydi? Kripto xizmatlarini ko'rsatuvchi kompaniyalar xarid va sotuv kotirovkalarini bozor holati hamda o'z operatsion xarajatlariga qarab shakllantiradi. Shu sababli xarid va sotuv o'rtasida spred paydo bo'ladi.",
+      "O'zbekistonda qaysi birjalar litsenziyaga ega? НАПП rasmiy reyestriga ko'ra, mamlakatda Asterium va CoinPay kompaniyalari kripto-birja litsenziyasi asosida faoliyat yuritadi. Birinchi birja bo'lgan UzNEX (KOBEA GROUP) litsenziyasi esa bekor qilingan.",
+      "Qaysi kripto-do'konlar faoliyat olib bormoqda? НАПП reyestrida Voluto (PAYNET CRYPTO) va Unexpay (UNEX PAYMENTS) kripto-do'kon litsenziyasiga ega. CRYPTO EXPRESS, CRYPTOCORP, C-CASH, T-FIRM va CRYPTO MAGNAT kabi tashkilotlarning litsenziyalari esa vaqtincha to'xtatilgan.",
+      "Hozirgi kotirovkalarni qayerdan kuzatish mumkin? Kripto bozorida narxlar doimiy harakatda bo'ladi. Litsenziyali platformalar bo'yicha takliflarni taqqoslash uchun bizning /kurs sahifamizni tekshirib boring.",
+      "Rasmiy qoidalarni qayerdan tekshirish kerak? O'zbekistonda kripto aylanmasi bo'yicha amaldagi talablar va provayderlar maqomini bevosita НАПП rasmiy veb-sayti orqali aniqlash mumkin."
+    ],
+    "take": "USDT operatsiyalaridan oldin /kurs sahifasida takliflarni solishtiring va faqat НАПП reyestridagi faol litsenziyaga ega provayderlar bilan ishlang."
+  },
+  "ru": {
+    "title": "Курс USDT: как формируется цена",
+    "summary": "Разбираемся, как устроен курс стейблкоина USDT и какие компании в Узбекистане имеют действующие лицензии.",
+    "body": [
+      "Что такое USDT и как устроен этот токен? Tether (USDT) — это стейблкоин, привязанный к доллару США, запущенный в 2014 году. Он активно используется в сетях Ethereum, Tron и на других блокчейн-платформах.",
+      "От чего зависит курс USDT? Котировки стейблкоина формируются под влиянием баланса спроса и предложения, торговых объемов на площадках и доступного уровня ликвидности.",
+      "Как сервисы формируют свои расценки? Лицензированные провайдеры устанавливают цены покупки и продажи с учетом рыночной ситуации и собственных издержек, за счет чего возникает ценовой спред.",
+      "Какие крипто-биржи работают легально? В реестре НАПП действующие лицензии крипто-биржи имеют компании Asterium и CoinPay. Лицензия первой биржи UzNEX (KOBEA GROUP) была аннулирована.",
+      "Какие крипто-магазины сохраняют лицензию? По данным НАПП, лицензии крипто-магазинов действуют у Voluto (PAYNET CRYPTO) и Unexpay (UNEX PAYMENTS). При этом у CRYPTO EXPRESS, CRYPTOCORP, C-CASH, T-FIRM и CRYPTO MAGNAT действие лицензий приостановлено.",
+      "Где проверять актуальные предложения? Котировки цифровых активов меняются непрерывно. Чтобы сравнить предложения доступных площадок в реальном времени, загляните в наш раздел /kurs.",
+      "Где искать правовую информацию? С нормативными документами и актуальным реестром участников рынка крипто-активов можно ознакомиться на официальном сайте НАПП."
+    ],
+    "take": "Перед покупкой или продажей проверяйте предложения в разделе /kurs и выбирайте только компании с действующей лицензией из реестра НАПП."
+  },
+  "en": {
+    "title": "USDT Rate: How Pricing Works",
+    "summary": "A practical guide to how the USDT stablecoin rate is formed and which providers hold valid licences in Uzbekistan.",
+    "body": [
+      "What is USDT and how does it work? Tether (USDT) is a stablecoin pegged to the US dollar that launched in 2014. It operates on Ethereum, Tron, and several other major blockchain networks.",
+      "What factors determine the USDT rate? The price of USDT is driven by open-market supply and demand, trading volumes across platforms, and available market liquidity.",
+      "How do providers determine their quotes? Licensed providers independently quote buy and sell rates based on current market trends and operational expenses, creating a price spread.",
+      "Which crypto exchanges are licensed in Uzbekistan? According to the official NAPP registry, Asterium and CoinPay hold crypto exchange licences. The licence for UzNEX (KOBEA GROUP) was annulled.",
+      "Which crypto shops currently operate legally? Active crypto shop licences are held by Voluto (PAYNET CRYPTO) and Unexpay (UNEX PAYMENTS). In contrast, licences for CRYPTO EXPRESS, CRYPTOCORP, C-CASH, T-FIRM, and CRYPTO MAGNAT are suspended.",
+      "Where can you track current quotes? Digital asset prices change continuously. To view and compare current quotes from available platforms, check our /kurs page.",
+      "Where can official regulations be verified? Requirements for crypto-asset operations and updated registry records can be checked directly on the official NAPP portal."
+    ],
+    "take": "Check our /kurs page to compare quotes before trading, and always confirm provider status in the official NAPP registry."
+  }
+}

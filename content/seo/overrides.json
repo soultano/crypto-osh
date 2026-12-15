@@ -20,6 +20,18 @@
     "title": "USDT to UZS & Bitcoin Price in Som Today",
     "description": "Live USDT to UZS and Bitcoin prices in Uzbek som. Check licensed exchange rates in Uzbekistan, instant currency converter and CBU official rates."
   },
+  "en/news/2026-11-13-bitcoin-falls-below-69000-lowest-since-august": {
+    "reason": "GSC: pos 4.3 with 0% CTR; shortened title from 71 to 48 chars and description from 174 to 136 chars.",
+    "since": "2026-12-16",
+    "title": "Bitcoin Drops Below $69,000: Lowest Since August",
+    "description": "Bitcoin fell below $69,000, touching its lowest level since August amid heavy exchange liquidations. What this means for crypto traders."
+  },
+  "en/news/2026-11-13-napp-sets-rules-for-foreign-securities-trading": {
+    "reason": "Audit: shortened title from 85 to 52 chars and trimmed description for SERP limits.",
+    "since": "2026-12-16",
+    "title": "Uzbekistan Sets Rules for Foreign Securities Trading",
+    "description": "NAPP introduced official regulations for trading foreign stocks and securities through licensed Uzbek brokers. Requirements and client protections."
+  },
   "en/news/2026-11-14-bitcoin-firm-nakamoto-owes-kraken-more-than-its": {
     "reason": "Audit: title was 82 chars, shortened to 49 chars to prevent SERP truncation.",
     "since": "2026-12-15",
@@ -144,6 +156,18 @@
     "reason": "Аудит: title 72 символа, Google обрезает; смысл и цена сохранены",
     "since": "2026-12-07",
     "title": "Блокчейн-эксперты в Telegram, 12 000 сум в месяц"
+  },
+  "ru/news/2026-10-16-illegal-p2p-crypto-trading-uzbekistan": {
+    "reason": "GSC: pos 5.5 with 0% CTR on p2p queries; enhanced snippet clarity to boost CTR and engagement.",
+    "since": "2026-12-16",
+    "title": "Штрафы и аресты за нелегальный P2P-обмен в Узбекистане",
+    "description": "Ответственность за нелегальный обмен криптовалюты и P2P в Узбекистане: статьи КоАО и УК, реальные дела и как безопасно работать по закону."
+  },
+  "ru/news/2026-11-13-napp-sets-rules-for-foreign-securities-trading": {
+    "reason": "Audit: shortened title from 98 to 48 chars and description from 240 to 136 chars.",
+    "since": "2026-12-16",
+    "title": "НАПП утвердило правила торговли ценными бумагами",
+    "description": "НАПП Узбекистана утвердило регламент торговли иностранными ценными бумагами через местных брокеров. Основные требования и лимиты сделок."
   },
   "ru/news/2026-11-14-bitcoin-firm-nakamoto-owes-kraken-more-than-its": {
     "reason": "Audit: заголовок был 75 знаков, description 177 знаков. Сокращено под сниппеты.",
@@ -289,6 +313,12 @@
     "title": "Bitkoin $69 000 dan pastga tushdi: avgustdan beri minimum",
     "description": "Bitcoin kursi 69 000 dollardan pastga tushib, avgustdan beri eng past darajani ko'rsatdi. Bozor sabablari va O'zbekiston uchun tahlil."
   },
+  "uz/news/2026-11-13-napp-sets-rules-for-foreign-securities-trading": {
+    "reason": "Audit: shortened title from 97 to 52 chars and description from 242 to 144 chars.",
+    "since": "2026-12-16",
+    "title": "NAPP xorijiy aksiyalar savdosi qoidalarini belgiladi",
+    "description": "NAPP O'zbekiston fuqarolari va brokerlari uchun chet el qimmatli qog'ozlari bilan savdo qilish tartibini belgiladi. Yangi talablar va shartlar."
+  },
   "uz/news/2026-11-14-bitcoin-firm-nakamoto-owes-kraken-more-than-its": {
     "reason": "Audit: sarlavha 80 belgidan 56 belgiga, tavsif 194 belgidan 131 belgiga moslandi.",
     "since": "2026-12-13",
@@ -423,6 +453,11 @@
     "since": "2026-12-14",
     "title": "A7 Moskvada 10,4 mlrd $ naqd pulni USDT-ga almashdi",
     "description": "Rossiyaning A7 firmasi Moskvada 10,4 milliard dollar naqd pulni USDT-ga ayirboshladi. Xalqaro kripto aylanmasi tafsilotlari."
+  },
+  "uz/news/2026-12-15-o-zbekistonda-kriptovalyuta-savdosi": {
+    "reason": "Audit: description was 172 chars, trimmed to 146 chars to fit SERP display limits.",
+    "since": "2026-12-16",
+    "description": "O'zbekistonda kriptovalyuta savdosi qoidalari: litsenziyalangan birjalar, do'konlar, to'lov usullari va qonuniy operatsiyalar bo'yicha qo'llanma."
   },
   "uz/people": {
     "reason": "Audit: description 175 belgidan 138 belgiga qisqartirildi.",
