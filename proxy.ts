@@ -7,8 +7,8 @@ const LANG_COOKIE = "lang";
 const known = ["uz", "ru", "en"];
 
 // Articles taken down on purpose. Their source is kept in
-// content/archive/articles; the old address answers 410 Gone in every
-// language, so search engines drop it instead of retrying. Add a slug here
+// content/archive/articles; the old address answers an empty 410 Gone in
+// every language, so search engines drop it instead of retrying. Add a slug here
 // and a matching path to config.matcher below.
 const removedNews = new Set(["2026-12-10-asterium-tokens-uzbek-equities-mirasmanda"]);
 
@@ -20,21 +20,13 @@ function pick(request: NextRequest): string {
   return "uz";
 }
 
+// No page at all: an empty 410, so the browser shows only its own
+// "HTTP ERROR 410" and nothing from the site.
 function gone(): NextResponse {
-  return new NextResponse(
-    '<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>410</title></head>' +
-      '<body style="font-family:system-ui,sans-serif;text-align:center;padding:4rem 1rem">' +
-      '<h1>410</h1><p>Bu maqola olib tashlangan. · Эта статья удалена. · This article has been removed.</p>' +
-      '<p><a href="/">cryptoosh.uz</a></p></body></html>',
-    {
-      status: 410,
-      headers: {
-        "Content-Type": "text/html; charset=utf-8",
-        "X-Robots-Tag": "noindex",
-        "Cache-Control": "public, max-age=0, s-maxage=86400",
-      },
-    },
-  );
+  return new NextResponse(null, {
+    status: 410,
+    headers: { "X-Robots-Tag": "noindex", "Cache-Control": "public, max-age=0, s-maxage=86400" },
+  });
 }
 
 export function proxy(request: NextRequest) {
