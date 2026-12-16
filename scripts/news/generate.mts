@@ -378,7 +378,11 @@ function tashkentDate(d = new Date()): { day: string; iso: string } {
 async function main() {
   const old = existing();
   const today = tashkentDate().day;
-  if (process.env.NEWS_FORCE !== "1" && old.some((a) => a.slug.startsWith(`${today}-`))) {
+  // SEO guides (tag "qollanma") are published by scripts/seo/agent.mts, often
+  // before the morning news run. They are not news, so they must not count as
+  // "today's story", or the news is skipped for the day (missed 12, 15, 16 Dec).
+  const isNews = (a: Article) => !(a.tags ?? []).includes("qollanma");
+  if (process.env.NEWS_FORCE !== "1" && old.some((a) => isNews(a) && a.slug.startsWith(`${today}-`))) {
     console.log(`A story for ${today} is already published; nothing to do.`);
     fs.writeFileSync(outList, "[]");
     return;
