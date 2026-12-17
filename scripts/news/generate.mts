@@ -25,6 +25,7 @@
 // print the ranked candidates without calling Claude.
 
 import { askJson } from "../llm.mts";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -231,12 +232,13 @@ type Article = {
 };
 type Text = { title: string; summary: string; body: string[]; take: string };
 
-// Archived (taken down) articles count too, so a removed story's source
-// link and title are never written up again.
-const archiveDir = path.join(root, "content", "archive", "articles");
+// Source links of taken-down stories, as SHA-256, so they are never written
+// up again without the link itself being kept in the repo.
+const blockedLinks = new Set(["689f045da35e044225ef73322bb08138a3ec0638799b8b39cef7af3602b64149"]);
+const blocked = (link: string) => blockedLinks.has(createHash("sha256").update(link).digest("hex"));
 
 function existing(): Article[] {
-  return [articlesDir, archiveDir]
+  return [articlesDir]
     .filter((d) => fs.existsSync(d))
     .flatMap((d) =>
       fs
@@ -394,7 +396,7 @@ async function main() {
     .map((a) => a.en.title);
 
   const since = Date.now() - WINDOW_HOURS * 3.6e6;
-  const fresh = (it: FeedItem) => it.date >= since && it.date <= Date.now() + 3.6e6 && !usedLinks.has(it.link);
+  const fresh = (it: FeedItem) => it.date >= since && it.date <= Date.now() + 3.6e6 && !usedLinks.has(it.link) && !blocked(it.link);
   // World crypto media: only what they write about Uzbekistan / Central Asia.
   const worldFeed = (await Promise.all(feeds.map(readFeed))).flat().filter(fresh);
   const worldItems = worldFeed.filter(aboutRegion);
