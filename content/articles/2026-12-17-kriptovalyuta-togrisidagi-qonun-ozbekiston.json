@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-17-kriptovalyuta-togrisidagi-qonun-ozbekiston",
+  "date": "2026-12-17T09:50:44+05:00",
+  "tags": [
+    "qollanma",
+    "qonunchilik",
+    "napp",
+    "regulyatsiya"
+  ],
+  "sources": [
+    {
+      "name": "NAPP — Kripto-aktivlar aylanmasi sohasidagi provayderlar litsenziyalari reyestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "NAPP — Mayningni amalga oshirish uchun ruxsatnomalar reyestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    }
+  ],
+  "uz": {
+    "title": "Kriptovalyuta to'g'risidagi qonun: O'zbekiston qoidalari",
+    "summary": "O'zbekistonda kriptovalyuta aylanmasi, NAPP litsenziyalari, ruxsat etilgan provayderlar va amaldagi huquqiy talablar haqida amaliy qo'llanma.",
+    "body": [
+      "O'zbekistonda alohida «Kriptovalyuta to'g'risida»gi qonun bormi? Mamlakatimizda aynan shu nomli bitta yaxlit qonun yo'q. Kripto-aktivlar aylanmasi davlat qarorlari, me'yoriy hujjatlar va vakolatli organ talablari bilan tartibga solinadi. Aniq moddalar va qonun matnlari bilan tanishish uchun lex.uz tizimidan foydalanish tavsiya etiladi.",
+      "Kripto sohasini O'zbekistonda qaysi davlat organi nazorat qiladi? Barcha vakolatlar Istiqbolli loyihalar milliy agentligiga (NAPP) berilgan. NAPP kripto-aktivlar aylanmasi sohasida xizmat ko'rsatuvchi provayderlarni litsenziyalash, ularning faoliyatini tartibga solish va mayning uchun ruxsatnomalar berish bo'yicha yagona vakolatli davlat organidir.",
+      "Kripto bilan savdo qilish va to'lovlar bo'yicha talab qanday? O'zbekistonda kripto operatsiyalarini faqat rasmiy litsenziyaga ega bo'lgan milliy servis-provayderlar orqali amalga oshirish shart. Boshqa noqonuniy yo'llar yoki noqonuniy hisob-kitoblar qat'iyan taqiqlangan. Amaldagi barcha cheklovlar va taqiqlar bo'yicha so'nggi qoidalarni lex.uz orqali tekshiring.",
+      "Qaysi kriptobirjalar rasmiy litsenziyaga ega? NAPP reyestrida faqat ikkita tashkilot kriptobirja litsenziyasiga ega: hamkorimiz ASTERIUM (litsenziya CE #0006) hamda Binance'ning mahalliy hamkori COINPAY (litsenziya CE #0007). Ular orqali operatsiyalarni qonuniy va xavfsiz bajarish mumkin.",
+      "Kripto-do'kon va depozitariylardan qaysilari qonuniy ishlayapti? Bugungi kunda Voluto (PAYNET CRYPTO), Unexpay (UNEX PAYMENTS), hamkorimiz Asterium, CoinPay, shuningdek Lockton Hub, Japan DXT, City Pay Gate va TGHamyon kabi provayderlar NAPP litsenziyalari bilan faoliyat yuritmoqda.",
+      "Qaysi provayderlarning litsenziyalari to'xtatilgan yoki bekor qilingan? NAPP buyruqlari bilan CRYPTO EXPRESS, CRYPTOCORP, C-CASH, T-FIRM va CRYPTO MAGNAT do'konlarining litsenziyalari olti oy muddatga to'xtatilgan. Litsenziyasi to'xtatilgan servislar bilan ishlash taqiqlanadi. O'zbekistonning birinchi birjasi UzNEX (KOBEA GROUP) litsenziyasi esa 2026 yil may oyida bekor qilingan va o'z ishini to'xtatgan.",
+      "Mayning faoliyati bo'yicha qanday talablar bor? Mayning bilan shug'ullanish uchun NAPP tomonidan beriladigan maxsus ruxsatnoma talab etiladi. Agentlik mayning ruxsatnomalarining alohida elektron reyestrini yuritadi. Maynerlar uchun belgilangan aniq texnik talablar va tariflarni lex.uz orqali o'rganish lozim.",
+      "Litsenziyalar va qonuniy talablarni qayerda tekshirish kerak? Servis-provayderlarning litsenziya holatini NAPP rasmiy reyestri (napp.uz) orqali tekshiring. Huquqbuzarliklar uchun javobgarlik choralari bilan lex.uz saytida tanishishingiz, rasmiy platformalardagi eng so'nggi xavfsiz kurslarni esa har doim cryptoosh.uz/kurs sahifamizda solishtirishingiz mumkin."
+    ],
+    "take": "O'zbekistonda kripto bilan faqat NAPP reyestridagi litsenziyali birjalar va do'konlar orqali ishlang. Shubhali kanallarga pul o'tkazmang, provayder litsenziyasini tekshiring va kurslarni cryptoosh.uz/kurs sahifasida kuzatib boring."
+  },
+  "ru": {
+    "title": "Закон о криптовалюте в Узбекистане: правила и лицензии",
+    "summary": "Разбор регулирования крипторынка в Узбекистане: полномочия НАПП, реестр действующих бирж и магазинов, требования к операциям и майнингу.",
+    "body": [
+      "Есть ли в Узбекистане отдельный закон о криптовалюте? Единого нормативного акта с названием «Закон о криптовалюте» в республике нет. Оборот криптоактивов регулируется актами руководства страны и ведомственными приказами уполномоченного агентства. Точные формулировки и действующие кодексы всегда проверяйте на lex.uz.",
+      "Какой орган регулирует крипторынок в Узбекистане? Единственным государственным регулятором отрасли выступает Национальное агентство перспективных проектов (НАПП). Агентство отвечает за регулирование, лицензирование сервис-провайдеров и выдачу разрешительных документов на майнинг.",
+      "Как разрешено совершать сделки с криптоактивами? Проводить операции с криптовалютой разрешается только через национальных провайдеров услуг, включенных в официальный реестр НАПП. Любые расчеты и нелегальные сделки вне закона. Полный перечень запретов и ограничений уточняйте на lex.uz.",
+      "У каких криптобирж есть действующая лицензия? В официальном реестре НАПП значатся две лицензированные криптобиржи: наш партнер ASTERIUM (лицензия CE #0006) и местный партнер Binance компания COINPAY (лицензия CE #0007). Все сделки на них проходят в правовом поле.",
+      "Какие криптомагазины и депозитарии работают легально? Действующие лицензии провайдеров услуг имеют такие компании, как Voluto (PAYNET CRYPTO), Unexpay (UNEX PAYMENTS), наш партнер Asterium, CoinPay, а также Lockton Hub, Japan DXT, City Pay Gate и TGHamyon.",
+      "У каких сервисов лицензии приостановлены или аннулированы? Приказами НАПП действие лицензий криптомагазинов CRYPTO EXPRESS, CRYPTOCORP, C-CASH, T-FIRM и CRYPTO MAGNAT приостановлено на шесть месяцев — проводить через них сделки нельзя. А первая криптобиржа страны UzNEX (KOBEA GROUP) закрылась после аннулирования лицензии в мае 2026 года.",
+      "Какие требования установлены для криптомайнинга? Добыча криптовалюты возможна только при наличии разрешения, выданного НАПП. Агентство ведет специальный электронный реестр разрешений для майнинга. Все обязательные правовые нормы и условия подключения проверяйте на lex.uz.",
+      "Где проверять статус лицензий и курсы валют? Проверяйте наличие и статус лицензии любой платформы в реестре НАПП (napp.uz). За деталями правовых норм и санкций обращайтесь к lex.uz, а актуальные котировки и курсы лицензированных сервисов отслеживайте на cryptoosh.uz/kurs."
+    ],
+    "take": "Главное правило узбекистанского рынка: совершать любые криптосделки только через сервисы с активной лицензией НАПП. Проверяйте реестр перед отправкой средств, а честные курсы смотрите на cryptoosh.uz/kurs."
+  },
+  "en": {
+    "title": "Uzbekistan Crypto Regulations: Key Rules and Licences",
+    "summary": "Practical guide to Uzbekistan cryptocurrency regulations: NAPP regulatory authority, licensed exchanges and shops, legal frameworks, and mining rules.",
+    "body": [
+      "Is there a standalone crypto law in Uzbekistan? There is no single codified statute titled 'Law on Cryptocurrency'. The digital asset sector is governed by state decrees, regulations, and orders from the authorized supervisory authority. For exact legislative texts and statutes, check lex.uz.",
+      "Which authority regulates digital assets in Uzbekistan? The National Agency for Perspective Projects (NAPP) is the sole authorized state body. NAPP oversees the regulation, licensing, and permitting procedures for crypto-asset circulation, service providers, and mining activities across the country.",
+      "How can residents legally trade crypto assets? Citizens and entities in Uzbekistan are permitted to execute crypto transactions exclusively through domestic service providers holding active NAPP licences. Any unauthorized circulation is restricted under national laws, which can be reviewed on lex.uz.",
+      "Which crypto exchanges hold active official licences? According to the NAPP registry, only two licensed crypto exchanges are officially authorized: our partner ASTERIUM (licence CE #0006) and COINPAY, the local partner of Binance (licence CE #0007).",
+      "Which crypto shops and depositories operate legally? Valid provider licences are held by platforms including Voluto (PAYNET CRYPTO), Unexpay (UNEX PAYMENTS), our partner Asterium, CoinPay, Lockton Hub, Japan DXT, City Pay Gate, and TGHamyon.",
+      "Which licences have been suspended or annulled? NAPP orders have suspended the licences of crypto shops CRYPTO EXPRESS, CRYPTOCORP, C-CASH, T-FIRM, and CRYPTO MAGNAT for six months. A suspended licence is inactive. Additionally, the licence of Uzbekistan's first exchange UzNEX (KOBEA GROUP) was annulled in May 2026.",
+      "What permits are required for digital mining? Crypto mining requires an official permit issued by NAPP. The agency maintains a dedicated electronic registry of active mining authorizations. For specific technical prerequisites and legal compliance standards, check lex.uz.",
+      "Where should users verify licences and exchange rates? Always verify the licensing status of any platform on the official NAPP registry (napp.uz). Review statutory provisions and legal penalties directly on lex.uz, and compare real-time provider prices on cryptoosh.uz/kurs."
+    ],
+    "take": "Always execute crypto transactions through platforms holding an active NAPP licence. Avoid unlicensed channels, verify provider status in the state registry, and monitor active rates on cryptoosh.uz/kurs."
+  }
+}

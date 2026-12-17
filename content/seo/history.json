@@ -317,5 +317,36 @@
         "position": 5.5
       }
     }
+  },
+  {
+    "date": "2026-12-17",
+    "changes": [
+      "override uz/kurs/ton: TON narxi so'mda bugun va sotib olish: 1 TON kursi",
+      "override ru/kurs/bitcoin: Курс биткоина в сумах: сколько стоит 1 BTC сегодня",
+      "override en/about: Crypto Osh: Uzbekistan Crypto Community and Web3 Hub",
+      "override ru/news/2026-11-13-us-moves-to-seize-1-2-billion-binance: США требуют конфисковать у Binance $1,2 млрд",
+      "override uz/news/2026-11-13-us-moves-to-seize-1-2-billion-binance: AQSH Binance'dan 1,2 mlrd $ musodara qilmoqchi",
+      "override en/news/2026-11-13-us-moves-to-seize-1-2-billion-binance: US Moves to Seize $1.2B in Binance Crypto Assets",
+      "new guide 2026-12-17-kriptovalyuta-togrisidagi-qonun-ozbekiston for \"kriptovalyuta to'g'risidagi qonun\""
+    ],
+    "articles": [
+      "2026-12-17-kriptovalyuta-togrisidagi-qonun-ozbekiston"
+    ],
+    "totals": {
+      "clicks": 14,
+      "impressions": 91
+    },
+    "pages": {
+      "uz/kurs/ton": {
+        "clicks": 0,
+        "impressions": 3,
+        "position": 9
+      },
+      "en/about": {
+        "clicks": 0,
+        "impressions": 5,
+        "position": 5
+      }
+    }
   }
 ]

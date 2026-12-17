@@ -5,9 +5,10 @@
     "description": "Uzbekistan's crypto community: daily crypto news, bitcoin and USDT prices in som, how-to guides, blockchain people and offline meetups over plov."
   },
   "en/about": {
-    "reason": "Audit: trimmed description from 178 to 131 chars to fit search engine snippet limits.",
-    "since": "2026-12-08",
-    "description": "Community of traders and Web3 developers in Uzbekistan: offline meetups over plov, networking, and business events across Tashkent."
+    "reason": "GSC: pos 5 with 0% CTR on 5 impressions; rewritten title and meta description to attract clicks.",
+    "since": "2026-12-17",
+    "description": "Community of crypto traders, miners and Web3 builders in Uzbekistan. Regular meetups over plov in Tashkent, market analysis and networking.",
+    "title": "Crypto Osh: Uzbekistan Crypto Community and Web3 Hub"
   },
   "en/community": {
     "reason": "Audit: title 74 chars, truncated by Google; meaning and price kept",
@@ -31,6 +32,12 @@
     "since": "2026-12-16",
     "title": "Uzbekistan Sets Rules for Foreign Securities Trading",
     "description": "NAPP introduced official regulations for trading foreign stocks and securities through licensed Uzbek brokers. Requirements and client protections."
+  },
+  "en/news/2026-11-13-us-moves-to-seize-1-2-billion-binance": {
+    "reason": "Audit: title was 87 chars and description 214 chars; trimmed for Google SERP limits.",
+    "since": "2026-12-17",
+    "title": "US Moves to Seize $1.2B in Binance Crypto Assets",
+    "description": "The US Department of Justice filed a forfeiture action to seize $1.2 billion in assets linked to Binance. Case details and market reaction."
   },
   "en/news/2026-11-14-bitcoin-firm-nakamoto-owes-kraken-more-than-its": {
     "reason": "Audit: title was 82 chars, shortened to 49 chars to prevent SERP truncation.",
@@ -157,6 +164,12 @@
     "since": "2026-12-07",
     "title": "Блокчейн-эксперты в Telegram, 12 000 сум в месяц"
   },
+  "ru/kurs/bitcoin": {
+    "reason": "GSC: query 'биткоин в сумах' appeared; sharpened snippet to win top rankings.",
+    "since": "2026-12-17",
+    "title": "Курс биткоина в сумах: сколько стоит 1 BTC сегодня",
+    "description": "Биткоин в сумах и долларах с обновлением каждые 10 минут. Калькулятор перевода BTC в UZS, график и законная покупка в Узбекистане."
+  },
   "ru/news/2026-10-16-illegal-p2p-crypto-trading-uzbekistan": {
     "reason": "GSC: pos 5.5 with 0% CTR on p2p queries; enhanced snippet clarity to boost CTR and engagement.",
     "since": "2026-12-16",
@@ -168,6 +181,12 @@
     "since": "2026-12-16",
     "title": "НАПП утвердило правила торговли ценными бумагами",
     "description": "НАПП Узбекистана утвердило регламент торговли иностранными ценными бумагами через местных брокеров. Основные требования и лимиты сделок."
+  },
+  "ru/news/2026-11-13-us-moves-to-seize-1-2-billion-binance": {
+    "reason": "Audit: title was 87 chars and description 181 chars; shortened to fit SERP snippet limits.",
+    "since": "2026-12-17",
+    "title": "США требуют конфисковать у Binance $1,2 млрд",
+    "description": "Минюст США подал иск о конфискации активов Binance на 1,2 млрд долларов по делу о нарушениях правил контроля. Подробности иска."
   },
   "ru/news/2026-11-14-bitcoin-firm-nakamoto-owes-kraken-more-than-its": {
     "reason": "Audit: заголовок был 75 знаков, description 177 знаков. Сокращено под сниппеты.",
@@ -307,6 +326,12 @@
     "title": "Bitcoin va USDT narxi so'mda bugun",
     "description": "Bitcoin, USDT va boshqa kriptovalyutalarning O'zbekistondagi bugungi narxi. Litsenziyalangan provayderlar kurslari va kalkulyator."
   },
+  "uz/kurs/ton": {
+    "reason": "GSC: pos 11 on 'ton sotib olish'; added purchase intent to title and meta description.",
+    "since": "2026-12-17",
+    "title": "TON narxi so'mda bugun va sotib olish: 1 TON kursi",
+    "description": "1 TON kursi so'mda va dollarda har 10 daqiqada yangilanadi. O'zbekistonda TON sotib olish yo'llari, kalkulyator va qonuniy qoidalar."
+  },
   "uz/news/2026-11-13-bitcoin-falls-below-69000-lowest-since-august": {
     "reason": "Audit: sarlavha 83 va tavsif 202 belgidan qisqartirildi; sahifa 1-o'rinda, CTR-ni oshirish.",
     "since": "2026-12-15",
@@ -318,6 +343,12 @@
     "since": "2026-12-16",
     "title": "NAPP xorijiy aksiyalar savdosi qoidalarini belgiladi",
     "description": "NAPP O'zbekiston fuqarolari va brokerlari uchun chet el qimmatli qog'ozlari bilan savdo qilish tartibini belgiladi. Yangi talablar va shartlar."
+  },
+  "uz/news/2026-11-13-us-moves-to-seize-1-2-billion-binance": {
+    "reason": "Audit: sarlavha 104 va tavsif 235 belgidan qisqartirildi, qidiruv tizimlari qirqib tashlamaydi.",
+    "since": "2026-12-17",
+    "title": "AQSH Binance'dan 1,2 mlrd $ musodara qilmoqchi",
+    "description": "AQSH adliya vazirligi Binance birjasining 1,2 milliard dollarlik aktivlarini musodara qilish bo'yicha da'vo kiritdi. Ish tafsilotlari."
   },
   "uz/news/2026-11-14-bitcoin-firm-nakamoto-owes-kraken-more-than-its": {
     "reason": "Audit: sarlavha 80 belgidan 56 belgiga, tavsif 194 belgidan 131 belgiga moslandi.",
