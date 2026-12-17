@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-12-16T21:28:54.159Z",
+  "updatedAt": "2026-12-17T09:13:11.360Z",
   "quotes": {
     "voluto": {
-      "buy": 12384,
-      "sell": 12152,
+      "buy": 12383,
+      "sell": 12188,
       "fee": 0.6,
       "source": "voluto.uz/api/rate-setting",
-      "at": "2026-12-16T21:28:54.159Z"
+      "at": "2026-12-17T09:13:11.360Z"
     },
     "asterium": {
       "buy": 12510.3,
-      "sell": 12213.08,
+      "sell": 12212.25,
       "fee": null,
       "source": "shop-rates.asterium.dev",
-      "at": "2026-12-16T21:28:54.159Z"
+      "at": "2026-12-17T09:13:11.360Z"
     },
     "tcrypto": {
       "buy": 12803,
       "sell": 11490,
       "fee": null,
       "source": "api.tcrypto.uz/api/v1/info/calc",
-      "at": "2026-12-16T21:28:54.159Z"
+      "at": "2026-12-17T09:13:11.360Z"
     },
     "unexpay": {
-      "buy": 12380,
-      "sell": 12220,
+      "buy": 12370,
+      "sell": 12230,
       "fee": null,
-      "at": "2026-12-16T05:39:42.000Z",
-      "source": "t.me/unexpayment/125"
+      "at": "2026-12-17T05:51:20.000Z",
+      "source": "t.me/unexpayment/138"
     }
   }
 }
