@@ -3900,3 +3900,37 @@ main:has(.cm-page) > #community {
 .usdt-amount td:nth-child(3) {
   display: table-cell;
 }
+
+/* Weekly USDT index (/kurs/usdt/indeks) */
+.usdt-index-chart {
+  margin: 0 0 2rem;
+}
+.usdt-index-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.usdt-index-key {
+  display: inline-block;
+  width: 14px;
+  height: 3px;
+  vertical-align: middle;
+  border-radius: 2px;
+}
+.usdt-index-key.buy {
+  background: var(--gold);
+}
+.usdt-index-key.sell {
+  background: currentColor;
+  opacity: 0.55;
+}
+.usdt-index-quote {
+  margin: 0 0 1.5rem;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--gold);
+  background: color-mix(in srgb, currentColor 5%, transparent);
+  border-radius: 0 8px 8px 0;
+}
+.usdt-index-quote {
+  overflow-wrap: anywhere;
+}

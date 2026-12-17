@@ -6,7 +6,7 @@ import { allNews } from "@/lib/news";
 import { people } from "@/lib/people";
 import { site } from "@/lib/site";
 
-const pages = ["", "/news", "/kurs", ...coinPages.map((c) => `/kurs/${c.slug}`), ...usdtAmounts.map((a) => `/kurs/usdt/${a}`), "/about", "/business", "/community", "/videos", "/people", ...people.map((p) => `/people/${p.slug}`)];
+const pages = ["", "/news", "/kurs", ...coinPages.map((c) => `/kurs/${c.slug}`), ...usdtAmounts.map((a) => `/kurs/usdt/${a}`), "/kurs/usdt/indeks", "/about", "/business", "/community", "/videos", "/people", ...people.map((p) => `/people/${p.slug}`)];
 const daily = new Set(["", "/news", "/kurs", ...coinPages.map((c) => `/kurs/${c.slug}`)]);
 
 export default function sitemap(): MetadataRoute.Sitemap {

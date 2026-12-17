@@ -188,6 +188,27 @@ async function main() {
   }
   if (process.env.RATES_DRY_RUN) return console.log(JSON.stringify(next, null, 2));
   fs.writeFileSync(outPath, JSON.stringify(next, null, 2) + "\n");
+  writeHistory(next);
+}
+
+// content/usdt-history.json: one line per Tashkent day with each exchanger's
+// last verified rate that day, for the weekly USDT index (lib/usdt-index.ts).
+// Only quotes dated today go in, so a value kept from an earlier day is never
+// counted twice.
+function writeHistory(file: RatesFile) {
+  const histPath = path.join(path.dirname(outPath), "usdt-history.json");
+  const day = (iso: string) => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tashkent" }).format(new Date(iso));
+  const today = day(file.updatedAt ?? new Date().toISOString());
+  type Entry = { day: string; quotes: Record<string, { buy: number | null; sell: number | null }> };
+  const hist: { days: Entry[] } = fs.existsSync(histPath) ? JSON.parse(fs.readFileSync(histPath, "utf8")) : { days: [] };
+  let entry = hist.days.find((d) => d.day === today);
+  if (!entry) hist.days.push((entry = { day: today, quotes: {} }));
+  for (const [id, q] of Object.entries(file.quotes)) {
+    if (q && day(q.at) === today && (q.buy != null || q.sell != null)) entry.quotes[id] = { buy: q.buy, sell: q.sell };
+  }
+  if (!Object.keys(entry.quotes).length) hist.days = hist.days.filter((d) => d !== entry);
+  hist.days.sort((a, b) => a.day.localeCompare(b.day));
+  fs.writeFileSync(histPath, `{"days":[\n${hist.days.map((d) => JSON.stringify(d)).join(",\n")}\n]}\n`);
 }
 
 main().catch((e) => {

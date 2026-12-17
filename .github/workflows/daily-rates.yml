@@ -56,7 +56,7 @@ jobs:
 
       - name: Commit and push
         run: |
-          git add content/usdt-rates.json content/prices-snapshot.json
+          git add content/usdt-rates.json content/usdt-history.json content/prices-snapshot.json
           git config user.name "Crypto Osh Rates"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "USDT rates for $(TZ=Asia/Tashkent date +%F)"

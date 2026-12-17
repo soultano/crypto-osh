@@ -186,10 +186,10 @@ export function Footer({ t, locale }: { t: Dictionary; locale: Locale }) {
 // sitemap ("Discovered, not indexed"); a link from each article tells it
 // they matter and gets them crawled sooner.
 const footerAmounts = [100, 500, 1000];
-const footerRates: Record<Locale, { title: string; coin: (name: string, ruGen: string) => string; amount: (n: number) => string }> = {
-  uz: { title: "Kripto narxi so'mda", coin: (name) => `${name} narxi`, amount: (n) => `${n} USDT necha so'm` },
-  ru: { title: "Курс криптовалют в сумах", coin: (_, ruGen) => `Курс ${ruGen}`, amount: (n) => `${n} USDT в сумах` },
-  en: { title: "Crypto prices in som", coin: (name) => `${name} price`, amount: (n) => `${n} USDT in som` },
+const footerRates: Record<Locale, { title: string; coin: (name: string, ruGen: string) => string; amount: (n: number) => string; index: string }> = {
+  uz: { title: "Kripto narxi so'mda", coin: (name) => `${name} narxi`, amount: (n) => `${n} USDT necha so'm`, index: "USDT kursi indeksi" },
+  ru: { title: "Курс криптовалют в сумах", coin: (_, ruGen) => `Курс ${ruGen}`, amount: (n) => `${n} USDT в сумах`, index: "Индекс курса USDT" },
+  en: { title: "Crypto prices in som", coin: (name) => `${name} price`, amount: (n) => `${n} USDT in som`, index: "USDT/UZS index" },
 };
 
 function FooterRates({ locale }: { locale: Locale }) {
@@ -208,6 +208,9 @@ function FooterRates({ locale }: { locale: Locale }) {
             <Link href={`/${locale}/kurs/usdt/${n}`}>{f.amount(n)}</Link>
           </li>
         ))}
+        <li>
+          <Link href={`/${locale}/kurs/usdt/indeks`}>{f.index}</Link>
+        </li>
       </ul>
     </nav>
   );
