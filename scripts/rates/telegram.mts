@@ -79,8 +79,8 @@ export function buildPost(providers: Provider[], file: { updatedAt: string | nul
 
 // The rates page on the site, tagged so GA4 shows channel visits under
 // Traffic acquisition (utm_source=telegram, utm_campaign=<channel>).
-export function tableLink(now = Date.now()): string {
-  const u = new URL(`${site}/uz/kurs`);
+export function tableLink(now = Date.now(), page = "/uz/kurs"): string {
+  const u = new URL(`${site}${page}`);
   u.searchParams.set("utm_source", "telegram");
   u.searchParams.set("utm_medium", "social");
   u.searchParams.set("utm_campaign", (chat || "channel").replace(/^@/, "").replace(/[^\w-]/g, "") || "channel");
@@ -129,7 +129,14 @@ async function main() {
       text,
       parse_mode: "HTML",
       link_preview_options: { is_disabled: true },
-      reply_markup: { inline_keyboard: [[{ text: "📊 Barcha kurslar — cryptoosh.uz", url: tableLink() }]] },
+      // Second button: the "100 USDT necha so'm" page, a search query of its
+      // own that Google is still slow to index; a channel link helps it.
+      reply_markup: {
+        inline_keyboard: [
+          [{ text: "📊 Barcha kurslar — cryptoosh.uz", url: tableLink() }],
+          [{ text: "💱 100 USDT necha so'm?", url: tableLink(Date.now(), "/uz/kurs/usdt/100") }],
+        ],
+      },
     }),
   });
   const body = (await res.json()) as { ok: boolean; description?: string };

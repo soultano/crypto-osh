@@ -97,3 +97,28 @@ jobs:
           TELEGRAM_NEWS_LANG: ${{ vars.TELEGRAM_NEWS_LANG }}
         run: node scripts/news/telegram.mts
 
+      # A run that ends without today's news must not look green: the news
+      # silently skipped 12, 15 and 16 Dec. Fail the run (GitHub then emails
+      # the owner) when, inside the posting window, no news story (not an SEO
+      # guide, tag "qollanma") dated today is in content/articles.
+      - name: Check today's news is out
+        if: always()
+        run: |
+          hour=$(TZ=Asia/Tashkent date +%-H)
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$hour" -lt 7 ] || [ "$hour" -gt 10 ]; }; then
+            exit 0
+          fi
+          today=$(TZ=Asia/Tashkent date +%F)
+          node -e '
+            const fs = require("fs"), today = process.argv[1];
+            const ok = fs.readdirSync("content/articles").some((f) => {
+              if (!f.startsWith(today + "-") || !f.endsWith(".json")) return false;
+              const a = JSON.parse(fs.readFileSync("content/articles/" + f, "utf8"));
+              return !(a.tags || []).includes("qollanma");
+            });
+            if (!ok) {
+              console.log("::error::No news story for " + today + " was published. See the \"Write today'"'"'s news\" step.");
+              process.exit(1);
+            }
+            console.log("News for " + today + " is out.");
+          ' "$today"
