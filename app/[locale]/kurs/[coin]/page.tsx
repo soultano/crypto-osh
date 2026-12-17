@@ -5,6 +5,7 @@ import { Converter } from "@/components/Converter";
 import { Guides } from "@/components/Guides";
 import { coinBySlug, coinPages, coinText, type CoinInfo } from "@/content/coins";
 import { usdtAmounts } from "@/content/usdt-amounts";
+import { usdtIndexText } from "@/content/usdt-index";
 import { pricesText } from "@/content/news";
 import { isLocale, locales, type Locale } from "@/lib/i18n";
 import { customPageMetadata } from "@/lib/meta";
@@ -193,6 +194,13 @@ export default async function CoinPage({ params }: { params: Params }) {
               {t.buyLink} →
             </Link>
           </p>
+          {info.slug === "usdt" && (
+            <p>
+              <Link className="link-arrow" href={`/${locale}/kurs/usdt/indeks`}>
+                {usdtIndexText[locale].h1} →
+              </Link>
+            </p>
+          )}
 
           <ChannelCta locale={locale} />
 
