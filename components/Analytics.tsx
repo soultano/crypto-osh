@@ -40,6 +40,15 @@ function describe(el: Element): Record<string, string> | null {
   return { event: "outbound_click", link_domain: el.hostname, link_text: text };
 }
 
+// Visits that are not people are kept out of GA4 with Google's own opt-out
+// flag (window["ga-disable-<id>"]): headless browsers and automation (our own
+// screenshot checks counted as ~55 "direct, 2 seconds" visits on 11 Dec),
+// crawlers that run scripts, and anyone who opened a page with ?notrack=1
+// (the team's own browsers; remembered, ?notrack=0 turns tracking back on).
+function optOut(id: string): string {
+  return `(function(){try{var q=new URLSearchParams(location.search).get("notrack");if(q==="1")localStorage.setItem("co-notrack","1");if(q==="0")localStorage.removeItem("co-notrack");var ua=navigator.userAgent||"";if(navigator.webdriver||/bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|phantom|puppeteer|playwright|selenium/i.test(ua)||localStorage.getItem("co-notrack")==="1")window["ga-disable-${id}"]=true}catch(e){}})();`;
+}
+
 export function Analytics({ id }: { id: string }) {
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
@@ -58,7 +67,7 @@ export function Analytics({ id }: { id: string }) {
     <>
       <Script src={`https://www.googletagmanager.com/gtag/js?id=${id}`} strategy="afterInteractive" />
       <Script id="ga-init" strategy="afterInteractive">
-        {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=gtag;gtag("js",new Date());gtag("config","${id}");`}
+        {`${optOut(id)}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=gtag;gtag("js",new Date());gtag("config","${id}");`}
       </Script>
     </>
   );
