@@ -1,0 +1,58 @@
+{
+  "slug": "2026-12-17-coinbase-adds-blackrock-etf-tokens",
+  "date": "2026-12-17T07:44:54+05:00",
+  "tags": [
+    "coinbase",
+    "etf",
+    "tokenization",
+    "regulation"
+  ],
+  "sources": [
+    {
+      "name": "CryptoNews",
+      "url": "https://cryptonews.com/news/sec-wisdomtree-tokenized-etf-no-action-letter/"
+    },
+    {
+      "name": "BeInCrypto",
+      "url": "https://beincrypto.com/coinbase-blackrock-etf-tokens-base/"
+    },
+    {
+      "name": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/finance/coinbase-brings-11-blackrock-etfs-onchain-tokenized-stock-trading-tops-11b/"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup"
+    }
+  ],
+  "uz": {
+    "title": "Coinbase 11 ta BlackRock ETF fondini blokcheynga chiqardi",
+    "summary": "Coinbase o'zining Base tarmog'ida BlackRock kompaniyasining 11 ta ETF fondiga bog'langan tokenlarni savdoga qo'ydi.",
+    "body": [
+      "Coinbase birjasida aksiyalarning tokenlashgan nusxalari savdosi avgust oyidan beri 11 milliard dollardan oshdi. Bu taxminan 134,3 trillion so'mni tashkil qiladi.",
+      "Chorshanba kuni birja o'zining Base tarmog'iga BlackRock kompaniyasining 11 ta iShares fondi tokenlarini qo'shdi. Ular orasida AQSh g'aznachilik obligatsiyalari, oltin, xalqaro aksiyalar, S&P 500 indeksi va bitkoin fondlari bor. Shu kungacha platformada Apple va Nvidia kabi 200 dan ortiq alohida kompaniyalar aksiyalari sotilayotgan edi.",
+      "Haftalik savdo hajmi 1 milliard dollardan oshmoqda. Shuningdek, AQSh Qimmatli qog'ozlar komissiyasi xodimlari WisdomTree kompaniyasiga 500 ta aksiyadan iborat tokenlashgan ETF bo'yicha chora ko'rmaslik xatini berdi. Ushbu fondda oddiy aksiyalar va blokcheyn tokenlari teng huquqqa ega bo'ladi."
+    ],
+    "take": "O'zbekiston rezidentlari uchun bu vositalar xorijiy birjalarda cheklovlarga ega. Mamlakatimizda kripto aktivlar bilan savdo qilish faqat NAPP litsenziyasiga ega mahalliy provayderlar orqali ruxsat etilgan. Xorijiy tarmoqlardagi tokenlashgan aksiyalarni xarid qilishdan oldin NAPP rasmiy reyestridagi qonuniy platformalar ro'yxatini tekshirib oling."
+  },
+  "ru": {
+    "title": "Coinbase выпустила токены на 11 ETF фондов от BlackRock",
+    "summary": "Биржа Coinbase запустила торги токенами на 11 фондов BlackRock в сети Base после достижения оборота в 11 млрд долларов.",
+    "body": [
+      "Объем торгов токенизированными акциями на платформе Coinbase с августа превысил 11 млрд долларов. По курсу Центробанка это около 134,3 трлн сумов.",
+      "В среду биржа расширила список и добавила в сеть Base токены на 11 фондов iShares от BlackRock. В перечень вошли фонды на казначейские облигации США, золото, международные акции, S&P 500 и биткоин. До этого пользователи торговали отдельными бумагами более чем 200 компаний, включая Apple и Nvidia.",
+      "Еженедельный оборот этого направления на бирже превышает 1 млрд долларов. Одновременно подразделение инвестиций Комиссии по ценным бумагам США направило компании WisdomTree письмо без претензий по поводу запуска токенизированного ETF на 500 акций, где цифровые токены приравнены к обычным долям."
+    ],
+    "take": "Для криптосообщества Узбекистана такие активы пока остаются за рамками местного правового поля. По закону покупать и продавать криптовалюту у нас можно только через лицензированные НАПП сервисы, а прямая покупка иностранных ценных бумаг через смарт-контракты несет регуляторные риски. Перед любыми операциями сверяйте статус площадки с открытым реестром агентства."
+  },
+  "en": {
+    "title": "Coinbase adds 11 BlackRock ETFs as token volume tops $11B",
+    "summary": "Coinbase launched tokens tied to 11 BlackRock ETFs on Base after volume in tokenized equities crossed $11 billion.",
+    "body": [
+      "Trading in Coinbase tokenized stocks reached $11 billion since August. That equals roughly 134.3 trillion som at the official exchange rate.",
+      "On Wednesday, the exchange added tokens linked to 11 BlackRock iShares funds to its Base network. The offerings cover US Treasuries, gold, international equities, S&P 500, and bitcoin funds. Until now, the catalog listed individual shares for more than 200 companies, including Apple and Nvidia.",
+      "Weekly volume in these synthetic equities topped $1 billion. Meanwhile, staff at the US SEC issued a no-action letter to WisdomTree regarding a proposed 500-stock tokenized ETF, allowing onchain tokens and traditional shares to hold identical rights."
+    ],
+    "take": "For crypto holders in Uzbekistan, onchain foreign equities remain outside local regulation. Domestic law requires buying and selling digital assets through platforms licensed by NAPP. Before interacting with synthetic ETF tokens on Base, verify the legal standing of your service provider in the official NAPP register."
+  }
+}
