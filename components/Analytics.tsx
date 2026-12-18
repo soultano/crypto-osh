@@ -45,8 +45,11 @@ function describe(el: Element): Record<string, string> | null {
 // screenshot checks counted as ~55 "direct, 2 seconds" visits on 11 Dec),
 // crawlers that run scripts, and anyone who opened a page with ?notrack=1
 // (the team's own browsers; remembered, ?notrack=0 turns tracking back on).
+// Also browsers set to Chinese: in the week of 11-17 Dec 47 of 138 sessions
+// came from "Beijing", all desktop, direct, 3 seconds and one page each, a
+// crawler that passes as a person. The site has no Chinese readers to lose.
 function optOut(id: string): string {
-  return `(function(){try{var q=new URLSearchParams(location.search).get("notrack");if(q==="1")localStorage.setItem("co-notrack","1");if(q==="0")localStorage.removeItem("co-notrack");var ua=navigator.userAgent||"";if(navigator.webdriver||/bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|phantom|puppeteer|playwright|selenium/i.test(ua)||localStorage.getItem("co-notrack")==="1")window["ga-disable-${id}"]=true}catch(e){}})();`;
+  return `(function(){try{var q=new URLSearchParams(location.search).get("notrack");if(q==="1")localStorage.setItem("co-notrack","1");if(q==="0")localStorage.removeItem("co-notrack");var ua=navigator.userAgent||"";var zh=/^zh/i.test(navigator.language||"");if(zh||navigator.webdriver||/bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|phantom|puppeteer|playwright|selenium/i.test(ua)||localStorage.getItem("co-notrack")==="1")window["ga-disable-${id}"]=true}catch(e){}})();`;
 }
 
 export function Analytics({ id }: { id: string }) {

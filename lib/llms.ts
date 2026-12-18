@@ -9,6 +9,7 @@ import { allNews, guides, type NewsItem } from "./news";
 import { people } from "./people";
 import { site } from "./site";
 import { best, fmtSom, rateRows, rates } from "./usdt";
+import { weeks } from "./usdt-index";
 
 const langName: Record<Locale, string> = { ru: "Russian", uz: "Uzbek", en: "English" };
 const day = (iso: string) => iso.slice(0, 10);
@@ -28,6 +29,18 @@ function usdtBlock(): string[] {
       (top.buy && top.sell ? ` Cheapest to buy: ${top.buy.name}. Best to sell: ${top.sell.name}.` : "") +
       ` Live table: ${url("ru", "/kurs")} (Russian), ${url("uz", "/kurs")} (Uzbek), ${url("en", "/kurs")} (English).`,
     "",
+  ];
+}
+
+// The weekly USDT/UZS index: the latest full week, so assistants can quote
+// one number with its source and method.
+function indexLine(): string[] {
+  const all = weeks();
+  const w = [...all].reverse().find((x) => x.days >= 5) ?? all[all.length - 1];
+  if (!w) return [];
+  const change = w.buyChange == null ? "" : ` (${w.buyChange >= 0 ? "+" : ""}${w.buyChange}% vs the week before)`;
+  return [
+    `- [Weekly USDT/UZS index](${url("ru", "/kurs/usdt/indeks")}): average price of 1 USDT at NAPP-licensed providers, median of providers per day, mean per week, history since 14 Oct 2026. Week ${w.start} to ${w.end}: buy ${fmtSom(w.buy)}${change}, sell ${fmtSom(w.sell)}, buy-sell spread ${fmtSom(w.spread)}. Free to quote with a link to Crypto Osh. Uzbek: ${url("uz", "/kurs/usdt/indeks")} · English: ${url("en", "/kurs/usdt/indeks")}`,
   ];
 }
 
@@ -52,6 +65,7 @@ export function llmsTxt(): string {
     "",
     `- [Crypto and USDT rates in som](${url("ru", "/kurs")}): bitcoin, Ethereum, USDT, TON and other coins in Uzbek som, plus USDT buy/sell rates at licensed providers and their Tashkent offices.`,
     `- Price of each coin in Uzbek som, one page per coin (amount tables, so'm to coin, FAQ): ${coinPages.map((c) => `[${c.names.en}](${url("uz", `/kurs/${c.slug}`)})`).join(", ")}. Same pages in Russian and English under /ru/kurs/<coin> and /en/kurs/<coin>.`,
+    ...indexLine(),
     `- How much a given amount of USDT is in som, with each licensed provider's buy and sell total: ${usdtAmounts.map((a) => `[${a} USDT](${url("uz", `/kurs/usdt/${a}`)})`).join(", ")}. Russian and English under /ru/kurs/usdt/<amount> and /en/kurs/usdt/<amount>.`,
     `- [News](${url("ru", "/news")}): daily crypto news for Uzbekistan, each story with "what it means for Uzbekistan". RSS: ${url("ru", "/news/rss.xml")}, ${url("uz", "/news/rss.xml")}, ${url("en", "/news/rss.xml")}`,
     `- [Community](${url("ru", "/community")}): paid Telegram group with crypto and blockchain practitioners from Uzbekistan, 12,000 UZS a month.`,
