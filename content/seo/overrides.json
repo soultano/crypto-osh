@@ -45,6 +45,12 @@
     "title": "Nakamoto Owes Kraken More Than Its Market Capital",
     "description": "Bitcoin holding firm Nakamoto owes Kraken exchange more than its total capital. Financial disclosures and implications for crypto markets."
   },
+  "en/news/2026-11-15-bitcoin-drops-below-63000-as-liquidations-hit-2": {
+    "reason": "Audit: title shortened from 84 to 51 characters to fit SERP display limits.",
+    "since": "2026-12-18",
+    "title": "Bitcoin Drops Below $63,000 as Liquidations Hit $2B",
+    "description": "Bitcoin tumbled below $63,000 as over $2 billion in leveraged positions were liquidated across crypto exchanges. Market analysis and trends."
+  },
   "en/news/2026-11-15-jizzakh-resident-linked-to-illegal-crypto-turnover": {
     "reason": "Audit: title was 82 chars, shortened to 52 chars to fit search snippet limits.",
     "since": "2026-12-13",
@@ -194,11 +200,23 @@
     "title": "Nakamoto задолжала бирже Kraken больше своего капитала",
     "description": "Биткоин-компания Nakamoto задолжала криптобирже Kraken сумму, превышающую ее рыночные активы. Финансовые подробности разбирательства."
   },
+  "ru/news/2026-11-14-trump-names-democrats-and-republicans-to-sec-cftc": {
+    "reason": "Аудит: заголовок сокращен с 93 до 49 символов, description приведен к 143 символам.",
+    "since": "2026-12-18",
+    "title": "Трамп выдвинул кандидатов в регуляторы SEC и CFTC",
+    "description": "Дональд Трамп предложил кандидатов от обеих партий на посты в руководство комиссий SEC и CFTC. Как это повлияет на регулирование крипторынка."
+  },
   "ru/news/2026-11-14-twenty-one-capital-billion-profit-mostly-on-paper": {
     "reason": "Audit: заголовок сокращен с 84 до 56 знаков, описание с 224 до 127 знаков.",
     "since": "2026-12-15",
     "title": "Twenty One Capital: прибыль в миллиард осталась на бумаге",
     "description": "Twenty One Capital зафиксировала прибыль свыше миллиарда долларов, но почти вся сумма осталась на бумаге. Разбор баланса фонда."
+  },
+  "ru/news/2026-11-15-coinone-and-unocoin-exchanges-report-data-breaches": {
+    "reason": "Аудит: заголовок сокращен с 90 до 49 символов под лимиты поисковой выдачи Google.",
+    "since": "2026-12-18",
+    "title": "Биржи Coinone и Unocoin сообщили об утечке данных",
+    "description": "Криптобиржи Coinone и Unocoin зафиксировали утечки пользовательских данных. Что произошло, чем это грозит клиентам и как защитить аккаунты."
   },
   "ru/news/2026-11-15-jizzakh-resident-linked-to-illegal-crypto-turnover": {
     "reason": "Audit: заголовок был 97 символов, сокращен до 53 символов для поискового сниппета.",
@@ -356,11 +374,29 @@
     "title": "Nakamoto kompaniyasi Kraken birjasidan katta qarz bo'ldi",
     "description": "Nakamoto bitcoin kompaniyasining Kraken birjasi oldidagi qarzi o'z aktivlaridan oshib ketdi. Moliyaviy muammolar va bozorga ta'siri."
   },
+  "uz/news/2026-11-14-trump-names-democrats-and-republicans-to-sec-cftc": {
+    "reason": "Audit: sarlavha 101 belgidan 53 belgiga, description 204 belgidan 139 belgiga moslandi.",
+    "since": "2026-12-18",
+    "title": "Tramp SEC va CFTC rahbarligiga nomzodlarni ko'rsatdi",
+    "description": "Donald Tramp SEC va CFTC komissiyalari uchun ikki partiya vakillaridan iborat yangi nomzodlarni ilgari surdi. Bozorga kutilayotgan ta'siri."
+  },
   "uz/news/2026-11-14-twenty-one-capital-billion-profit-mostly-on-paper": {
     "reason": "Audit: sarlavha 89 belgidan 51 belgiga, tavsif 232 belgidan 130 belgiga moslandi.",
     "since": "2026-12-15",
     "title": "Twenty One Capital: milliardlik foyda qog'ozda qoldi",
     "description": "Twenty One Capital fondi bir milliard dollardan ortiq foyda ko'rdi, ammo bu daromad qog'ozda qolmoqda. Moliyaviy hisobot tahlili."
+  },
+  "uz/news/2026-11-15-bitcoin-drops-below-63000-as-liquidations-hit-2": {
+    "reason": "Audit: sarlavha 90 belgidan 57 belgiga qisqartirildi, qidiruv tizimlari qirqib tashlamaydi.",
+    "since": "2026-12-18",
+    "title": "Bitkoin 63 000 $ dan pastga tushdi: 2 mlrd $ lik tugatish",
+    "description": "Bitkoin kursi 63 000 dollardan tushib ketdi, birjalarda 2 milliard dollarlik pozitsiyalar tugatildi. Kripto bozori tahlili va sabablari."
+  },
+  "uz/news/2026-11-15-coinone-and-unocoin-exchanges-report-data-breaches": {
+    "reason": "Audit: sarlavha 78 belgidan 55 belgiga qisqartirildi.",
+    "since": "2026-12-18",
+    "title": "Coinone va Unocoin birjalarida ma'lumotlar sizib chiqdi",
+    "description": "Coinone hamda Unocoin kriptobirjalari mijozlar ma'lumotlari sizib chiqqanini bildirdi. Xavflar va akkauntlarni himoyalash choralari."
   },
   "uz/news/2026-11-15-jizzakh-resident-linked-to-illegal-crypto-turnover": {
     "reason": "Audit: sarlavha 93 belgidan 53 belgiga qisqartirildi, qidiruv tizimlari qirqib tashlamaydi.",

@@ -344,5 +344,24 @@
         "position": 5
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "changes": [
+      "override uz/news/2026-11-15-bitcoin-drops-below-63000-as-liquidations-hit-2: Bitkoin 63 000 $ dan pastga tushdi: 2 mlrd $ lik tugatish",
+      "override en/news/2026-11-15-bitcoin-drops-below-63000-as-liquidations-hit-2: Bitcoin Drops Below $63,000 as Liquidations Hit $2B",
+      "override ru/news/2026-11-15-coinone-and-unocoin-exchanges-report-data-breaches: Биржи Coinone и Unocoin сообщили об утечке данных",
+      "override uz/news/2026-11-15-coinone-and-unocoin-exchanges-report-data-breaches: Coinone va Unocoin birjalarida ma'lumotlar sizib chiqdi",
+      "override ru/news/2026-11-14-trump-names-democrats-and-republicans-to-sec-cftc: Трамп выдвинул кандидатов в регуляторы SEC и CFTC",
+      "override uz/news/2026-11-14-trump-names-democrats-and-republicans-to-sec-cftc: Tramp SEC va CFTC rahbarligiga nomzodlarni ko'rsatdi",
+      "new guide 2026-12-18-toshkentda-usdt-sotib-olish for \"toshkentda usdt sotib olish\""
+    ],
+    "articles": [
+      "2026-12-18-toshkentda-usdt-sotib-olish"
+    ],
+    "totals": {
+      "clicks": 17,
+      "impressions": 108
+    }
   }
 ]
