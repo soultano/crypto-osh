@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-18-litsenziyali-kripto-dokonlar-royxati",
+  "date": "2026-12-18T20:30:00+05:00",
+  "tags": [
+    "qollanma",
+    "kripto-dokon",
+    "napp",
+    "usdt"
+  ],
+  "sources": [
+    {
+      "name": "Kripto-aktivlar aylanmasi sohasidagi litsenziyalar reyestri (NAPP)",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "CityPay: Paynet terminallarida kripto sotib olish",
+      "url": "https://intercom.help/citypayuz/en/articles/16211949-buy-crypto-assets-with-cash-at-paynet-terminals"
+    },
+    {
+      "name": "NAQD-EX",
+      "url": "https://naqdex.uz"
+    },
+    {
+      "name": "MONETEX (Telegram)",
+      "url": "https://t.me/MONETEXbot"
+    }
+  ],
+  "uz": {
+    "title": "Litsenziyali kripto-do'konlar ro'yxati: dekabr 2026",
+    "summary": "O'zbekistonda USDTni qonuniy sotib olish mumkin bo'lgan barcha kripto-do'kon va birjalar: saytlari, Telegram botlari va ofislari. Qaysi litsenziyalar to'xtatilgan, qaysi kompaniyalar hali ishga tushmagan.",
+    "body": [
+      "NAPP reyestrini 18 dekabr kuni qaytadan ko'rib chiqdik va har bir litsenziyali kompaniyaning ishlaydigan sayti, ilovasi yoki Telegram botini topdik. Hozir O'zbekistonda 3 ta kripto-birja va 10 ta faol kripto-do'kon litsenziyasi bor. Ulardan 8 tasida odamlar hozirning o'zida USDT sotib olishi va sotishi mumkin.",
+      "## Kripto-birjalar",
+      "Asterium (CE #0006): asterium.uz, Toshkentda ikkita ofis bor, bizning hamkorimiz. CoinPay (CE #0007): Binance'ning O'zbekistondagi rasmiy hamkori, binanceuz.co orqali ishlaydi. T-FIRM (CE #0008): birja litsenziyasini 16 dekabr kuni oldi, platformasi hali ishga tushmagan.",
+      "## Ishlayotgan kripto-do'konlar",
+      "Voluto (PAYNET CRYPTO, CS #0006): voluto.uz sayti, Toshkent, Labzak ko'chasi 2A'dagi ofis (har kuni 12:00–23:30), Telegram kanali @volutouz.",
+      "tcrypto (T-REX, CS #0010): tcrypto.uz sayti orqali karta bilan sotib olish va sotish.",
+      "CityPay (CITY PAY GATE, CS #0012): alohida ilovasi yo'q, Paynet ilovasi ichida ishlaydi. Paynet terminallarida naqd pulga ham kripto olish mumkin: 2 dan 2 500 USDTgacha, xizmat haqi 2%. Sayti citypay.uz.",
+      "Unexpay (UNEX PAYMENTS, CS #0018): unexpay.uz sayti, Toshkent, 7-Abdulla Qahhor dovoni 3-uydagi ofis. Kunlik kursni Telegram kanalida (@unexpayment) e'lon qiladi.",
+      "NAQD-EX (CS #0019): naqdex.uz sayti va Telegram Mini App. Hozircha faqat USDT (TRON, TRC-20) bank kartasi orqali sotiladi va sotib olinadi. Telefon: +998 77 240-40-40.",
+      "MONETEX (CS #0021): sayti yo'q, faqat Telegram bot orqali ishlaydi: @MONETEXbot. Botni nomi bo'yicha qidirmang, havoladan oching: firibgarlar o'xshash nomli botlar ochadi.",
+      "Shuningdek Asterium (CS #0017) va CoinPay (CS #0020) birja bilan birga kripto-do'kon litsenziyasiga ham ega.",
+      "## Litsenziya bor, platforma hali yo'q",
+      "C-STORE (CS #0022) litsenziyani 9 noyabr kuni oldi, lekin platformasi hali ishlamaydi. C-BASE (CS #0015) litsenziyasi reyestrda faol, ammo ishlaydigan sayt yoki botini topa olmadik.",
+      "## Ishlash taqiqlangan",
+      "To'rtta do'konning litsenziyasi olti oyga to'xtatilgan: CRYPTO MAGNAT (CS #0016) 1 sentyabrdan, CRYPTOCORP (CS #0007), C-CASH (CS #0008) va T-FIRM do'koni (CS #0009) 1 oktyabrdan. CRYPTO EXPRESS (CS #0003) litsenziyasi 30 noyabr kuni kompaniyaning o'z arizasi bilan bekor qilindi. Bu kompaniyalarning sayt va botlari orqali hozir kripto almashtirmang.",
+      "Hozirgi USDT kurslarini hamma xizmatlar bo'yicha bitta jadvalda cryptoosh.uz/kurs sahifasida kuniga ikki marta yangilaymiz."
+    ],
+    "faq": [
+      {
+        "q": "Kripto-do'kon litsenziyasini qayerda tekshirsa bo'ladi?",
+        "a": "NAPP saytidagi rasmiy reyestrda: napp.uz/ru/pages/erlsp. Kompaniya nomi, litsenziya raqami va to'xtatilganmi yoki yo'qmi, hammasi shu yerda yozilgan."
+      },
+      {
+        "q": "Litsenziyasi to'xtatilgan do'kondan kripto sotib olsa bo'ladimi?",
+        "a": "Yo'q. To'xtatish muddatida kompaniya xizmat ko'rsatishga haqli emas, bunday bitim qonuniy bo'lmaydi va pulni qaytarish qiyin bo'ladi."
+      },
+      {
+        "q": "Naqd pulga USDTni qayerda sotib olish mumkin?",
+        "a": "Asterium, Voluto va Unexpay ofislarida, shuningdek Paynet terminallarida CityPay orqali (2 500 USDTgacha)."
+      }
+    ],
+    "take": "Tanlov kengaydi: endi 8 ta xizmatda USDTni qonuniy olish mumkin, sayt, Paynet ilovasi yoki Telegram bot orqali. Pul o'tkazishdan oldin ikki narsani tekshiring: kompaniya napp.uz reyestrida faol turibdimi va siz aynan uning rasmiy sayti yoki botini ochdingizmi."
+  },
+  "ru": {
+    "title": "Все лицензированные криптомагазины Узбекистана: декабрь 2026",
+    "summary": "Где в Узбекистане можно легально купить USDT: все криптомагазины и биржи с лицензией НАПП, их сайты, Telegram-боты и офисы. Чьи лицензии приостановлены и кто ещё не запустился.",
+    "body": [
+      "Мы заново прошлись по реестру НАПП 18 декабря и для каждой компании с лицензией нашли работающий сайт, приложение или Telegram-бот. Сейчас в Узбекистане 3 криптобиржи и 10 действующих лицензий криптомагазина. У 8 из них купить и продать USDT можно уже сегодня.",
+      "## Криптобиржи",
+      "Asterium (CE #0006): asterium.uz, два офиса в Ташкенте, наш партнёр. CoinPay (CE #0007): официальный партнёр Binance в Узбекистане, работает через binanceuz.co. T-FIRM (CE #0008): лицензию биржи получила 16 декабря, платформа пока не запущена.",
+      "## Работающие криптомагазины",
+      "Voluto (PAYNET CRYPTO, CS #0006): сайт voluto.uz, офис в Ташкенте на улице Лабзак, 2А (ежедневно 12:00–23:30), Telegram-канал @volutouz.",
+      "tcrypto (T-REX, CS #0010): покупка и продажа картой на сайте tcrypto.uz.",
+      "CityPay (CITY PAY GATE, CS #0012): отдельного приложения нет, работает внутри приложения Paynet. В терминалах Paynet можно купить крипту за наличные: от 2 до 2 500 USDT, комиссия 2%. Сайт citypay.uz.",
+      "Unexpay (UNEX PAYMENTS, CS #0018): сайт unexpay.uz, офис в Ташкенте, 7-й проезд Абдуллы Каххара, 3. Курс дня публикует в Telegram-канале @unexpayment.",
+      "NAQD-EX (CS #0019): сайт naqdex.uz и Telegram Mini App. Пока только USDT в сети TRON (TRC-20), покупка и продажа банковской картой. Телефон: +998 77 240-40-40.",
+      "MONETEX (CS #0021): сайта нет, работает только через Telegram-бот @MONETEXbot. Не ищите бот по названию, открывайте по ссылке: мошенники заводят ботов с похожими именами.",
+      "Кроме того, Asterium (CS #0017) и CoinPay (CS #0020) вместе с биржей держат и лицензию криптомагазина.",
+      "## Лицензия есть, платформы пока нет",
+      "C-STORE (CS #0022) получил лицензию 9 ноября, но платформа ещё не работает. Лицензия C-BASE (CS #0015) в реестре действует, однако работающего сайта или бота мы не нашли.",
+      "## Работать нельзя",
+      "У четырёх магазинов лицензия приостановлена на шесть месяцев: CRYPTO MAGNAT (CS #0016) с 1 сентября, CRYPTOCORP (CS #0007), C-CASH (CS #0008) и магазин T-FIRM (CS #0009) с 1 октября. Лицензия CRYPTO EXPRESS (CS #0003) аннулирована 30 ноября по заявлению самой компании. Через сайты и боты этих компаний сейчас крипту не меняйте.",
+      "Свежие курсы USDT по всем сервисам в одной таблице обновляем дважды в день на cryptoosh.uz/kurs."
+    ],
+    "faq": [
+      {
+        "q": "Где проверить лицензию криптомагазина?",
+        "a": "В официальном реестре на сайте НАПП: napp.uz/ru/pages/erlsp. Там указаны название компании, номер лицензии и приостановлена ли она."
+      },
+      {
+        "q": "Можно ли покупать крипту у магазина с приостановленной лицензией?",
+        "a": "Нет. На время приостановки компания не вправе оказывать услуги, такая сделка незаконна, и вернуть деньги будет сложно."
+      },
+      {
+        "q": "Где купить USDT за наличные?",
+        "a": "В офисах Asterium, Voluto и Unexpay, а также в терминалах Paynet через CityPay (до 2 500 USDT)."
+      }
+    ],
+    "take": "Выбор стал шире: легально купить USDT можно уже в 8 сервисах, через сайт, приложение Paynet или Telegram-бот. Перед переводом денег проверьте две вещи: компания активна в реестре на napp.uz, и вы открыли именно её официальный сайт или бот."
+  },
+  "en": {
+    "title": "All Licensed Crypto Shops in Uzbekistan: December 2026",
+    "summary": "Where you can legally buy USDT in Uzbekistan: every NAPP-licensed crypto shop and exchange with its website, Telegram bot and offices, plus whose licences are suspended and who has not launched yet.",
+    "body": [
+      "We went through the NAPP registry again on 18 December and found the working website, app or Telegram bot of every licensed company. Uzbekistan now has 3 crypto exchanges and 10 active crypto shop licences. At 8 of them you can buy and sell USDT today.",
+      "## Crypto exchanges",
+      "Asterium (CE #0006): asterium.uz, two offices in Tashkent, our partner. CoinPay (CE #0007): Binance's official partner in Uzbekistan, works through binanceuz.co. T-FIRM (CE #0008): received an exchange licence on 16 December; its platform has not launched yet.",
+      "## Working crypto shops",
+      "Voluto (PAYNET CRYPTO, CS #0006): voluto.uz, an office at 2A Labzak St, Tashkent (daily 12:00–23:30), Telegram channel @volutouz.",
+      "tcrypto (T-REX, CS #0010): buy and sell with a bank card at tcrypto.uz.",
+      "CityPay (CITY PAY GATE, CS #0012): no app of its own, it works inside the Paynet app. At Paynet terminals you can buy crypto for cash: 2 to 2,500 USDT, 2% fee. Website citypay.uz.",
+      "Unexpay (UNEX PAYMENTS, CS #0018): unexpay.uz, an office at 3, 7th Abdulla Qahhor Lane, Tashkent. Posts its daily rate in the Telegram channel @unexpayment.",
+      "NAQD-EX (CS #0019): naqdex.uz and a Telegram Mini App. For now only USDT on TRON (TRC-20), bought and sold with a bank card. Phone: +998 77 240-40-40.",
+      "MONETEX (CS #0021): no website, it works only through the Telegram bot @MONETEXbot. Open it from the link rather than searching by name: scammers set up bots with look-alike names.",
+      "Asterium (CS #0017) and CoinPay (CS #0020) also hold crypto shop licences alongside their exchange licences.",
+      "## Licensed, no platform yet",
+      "C-STORE (CS #0022) received its licence on 9 November, but its platform is not running yet. C-BASE (CS #0015) is active in the registry, but we found no working website or bot.",
+      "## Not allowed to operate",
+      "Four shops have had their licences suspended for six months: CRYPTO MAGNAT (CS #0016) from 1 September; CRYPTOCORP (CS #0007), C-CASH (CS #0008) and T-FIRM's shop (CS #0009) from 1 October. CRYPTO EXPRESS (CS #0003) had its licence annulled on 30 November at its own request. Do not exchange crypto through these companies' websites or bots now.",
+      "We update today's USDT rates for every service in one table at cryptoosh.uz/kurs twice a day."
+    ],
+    "faq": [
+      {
+        "q": "Where can I check a crypto shop's licence?",
+        "a": "In the official registry on the NAPP website: napp.uz/ru/pages/erlsp. It lists the company name, the licence number and whether it is suspended."
+      },
+      {
+        "q": "Can I buy crypto from a shop whose licence is suspended?",
+        "a": "No. While suspended, the company may not provide services; such a deal is not legal and getting money back is hard."
+      },
+      {
+        "q": "Where can I buy USDT for cash?",
+        "a": "At the Asterium, Voluto and Unexpay offices, and at Paynet terminals through CityPay (up to 2,500 USDT)."
+      }
+    ],
+    "take": "The choice has grown: you can now buy USDT legally at 8 services, through a website, the Paynet app or a Telegram bot. Before you send money, check two things: the company is active in the napp.uz registry, and you opened its official website or bot."
+  }
+}

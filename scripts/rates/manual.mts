@@ -1,5 +1,5 @@
 // Rates entered by hand for services with no public rate (Binance UZ,
-// Walt, Unexpay, Asterium): someone checks the app or the office and types
+// Walt, Unexpay, Asterium, CityPay, NAQD-EX, Monetex): someone checks the app or the office and types
 // the numbers into Actions → "USDT rates: enter by hand". Each pair is
 // checked against the Central Bank dollar rate like the automatic ones and
 // written to content/usdt-rates.json with source "manual".
@@ -13,7 +13,7 @@ import path from "node:path";
 type Quote = { buy: number | null; sell: number | null; fee: number | null; at: string; source: string };
 type RatesFile = { updatedAt: string | null; quotes: Record<string, Quote> };
 
-const ids = ["binance", "walt", "unexpay", "asterium"];
+const ids = ["binance", "walt", "unexpay", "asterium", "citypay", "naqdex", "monetex"];
 const outPath = path.join(process.cwd(), "content", "usdt-rates.json");
 
 // The Central Bank dollar rate; Voluto's API republishes it when cbu.uz is

@@ -1,5 +1,5 @@
 # For services whose rate can't be read automatically (Binance UZ, Walt,
-# Unexpay, Asterium): check the rate in the app or the office and enter it
+# Unexpay, Asterium, CityPay, NAQD-EX, Monetex): check the rate in the app or the office and enter it
 # here. Actions → "USDT rates: enter by hand" → Run workflow. Works from the
 # GitHub phone app too. Leave a field blank to skip that service.
 name: "USDT rates: enter by hand"
@@ -18,6 +18,15 @@ on:
         required: false
       asterium:
         description: "Asterium: buy/sell"
+        required: false
+      citypay:
+        description: "CityPay (Paynet): buy/sell"
+        required: false
+      naqdex:
+        description: "NAQD-EX: buy/sell"
+        required: false
+      monetex:
+        description: "Monetex (@MONETEXbot): buy/sell"
         required: false
       post:
         description: "Post the updated table to the Telegram channel"
@@ -47,6 +56,9 @@ jobs:
           RATE_WALT: ${{ inputs.walt }}
           RATE_UNEXPAY: ${{ inputs.unexpay }}
           RATE_ASTERIUM: ${{ inputs.asterium }}
+          RATE_CITYPAY: ${{ inputs.citypay }}
+          RATE_NAQDEX: ${{ inputs.naqdex }}
+          RATE_MONETEX: ${{ inputs.monetex }}
         run: node scripts/rates/manual.mts
 
       - name: Commit and push
