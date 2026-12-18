@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-18-tashkent-resident-illegal-crypto-trades",
+  "date": "2026-12-18T07:45:01+05:00",
+  "tags": [
+    "uzbekistan",
+    "p2p",
+    "napp",
+    "regulation"
+  ],
+  "sources": [
+    {
+      "name": "UzDaily",
+      "url": "https://www.uzdaily.uz/ru/v-tashkente-vyiavili-nezakonnye-kriptooperatsii-na-milliony-usdt/"
+    }
+  ],
+  "uz": {
+    "title": "Yakkasaroyda 2,86 mln dollarlik kripto aniqlandi",
+    "summary": "Toshkentning Yakkasaroy tumanida fuqaro 2024 yil aprelidan buyon 2,86 million USDT miqdorida noqonuniy kripto operatsiyalarini o'tkazgani aniqlandi.",
+    "body": [
+      "Toshkent shahrining Yakkasaroy tumanida huquq-tartibot xodimlari 2,86 million USDT qiymatidagi noqonuniy kripto aylanmasini fosh etdi. Markaziy bank kursi bo'yicha bu qariyb 35 milliard so'mga teng.",
+      "Tumanda yashovchi fuqaro ushbu faoliyat bilan 2024 yilning aprel oyidan buyon shug'ullanib kelgan. U P2P bitimlari orqali 297,6 ming USDT, ya'ni taxminan 3,6 milliard so'm o'tkazgan.",
+      "Mablag'ning asosiy qismi kriptoaktivlarni to'g'ridan to'g'ri ayirboshlash hisobiga to'g'ri keldi. Litsenziyasiz ayirboshlash amaliyotlari hajmi 2,57 million USDT yoki 31,4 milliard so'mni tashkil qildi."
+    ],
+    "take": "O'zbekistonda kriptovalyuta sotib olish va sotish faqat NAPP litsenziyasiga ega servislar orqali ruxsat etilgan. Qo'lda yoki litsenziyasiz P2P orqali savdo qilish ma'muriy va jinoiy javobgarlikka, shuningdek mablag'larni musodara qilishga olib keladi. Kripto bilan ishlashdan oldin provayder litsenziyasini napp.uz saytidagi ochiq reyestrdan tekshirish mumkin."
+  },
+  "ru": {
+    "title": "Житель Ташкента провел сделки на 2,86 млн $",
+    "summary": "В Яккасарайском районе Ташкента выявили незаконные P2P-сделки и операции по обмену криптовалюты на сумму свыше 2,86 млн USDT.",
+    "body": [
+      "В Яккасарайском районе Ташкента правоохранители выявили незаконный оборот криптовалюты на 2,86 млн USDT. По курсу ЦБ это почти 35 млрд сумов.",
+      "Местный житель занимался нелегальными операциями с апреля 2024 года. За это время через P2P-сделки прошло 297,6 тысячи USDT, что составляет около 3,6 млрд сумов.",
+      "Основной объем пришелся на прямые обменные операции с криптоактивами. На них пришлось 2,57 млн USDT, или 31,4 млрд сумов без лицензии НАПП."
+    ],
+    "take": "По закону торговать криптовалютой и проводить обмен в Узбекистане можно только через лицензированные платформы из реестра НАПП. За любые частные P2P-сделки и обмен с рук грозит уголовная или административная ответственность с конфискацией средств. Проверить статус любой криптоплатформы перед сделкой можно на официальном сайте napp.uz."
+  },
+  "en": {
+    "title": "Tashkent resident ran $2.86M in illegal crypto trades",
+    "summary": "Law enforcement in Tashkent uncovered illicit crypto exchange operations and P2P trades totaling more than 2.86 million USDT.",
+    "body": [
+      "Law enforcement officers in the Yakkasaray district of Tashkent uncovered illegal cryptocurrency operations worth over 2.86 million USDT. At the official exchange rate, that equals nearly 35 billion som.",
+      "A local resident had been running the unauthorized business since April 2024. P2P deals accounted for 297,600 USDT, which is roughly 3.6 billion som.",
+      "The bulk of the volume came from direct crypto exchange deals. Those transactions totaled 2.57 million USDT, or about 31.4 billion som, all handled without a licence from the National Agency for Perspective Projects."
+    ],
+    "take": "Uzbekistan permits crypto trading and exchange only through platforms licensed by NAPP. Conducting peer-to-peer trades outside licensed venues exposes users to administrative or criminal penalties, along with asset confiscation. Anyone trading crypto locally should first check the platform status in the official register at napp.uz."
+  }
+}
