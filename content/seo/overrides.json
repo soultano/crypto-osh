@@ -21,6 +21,12 @@
     "title": "USDT to UZS & Bitcoin Price in Som Today",
     "description": "Live USDT to UZS and Bitcoin prices in Uzbek som. Check licensed exchange rates in Uzbekistan, instant currency converter and CBU official rates."
   },
+  "en/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs": {
+    "reason": "Audit: shortened title from 83 to 50 characters to prevent SERP truncation.",
+    "since": "2026-12-18",
+    "title": "Bitcoin Core Discloses Three Patched Security Bugs",
+    "description": "Bitcoin Core developers disclosed three patched security vulnerabilities in the node software. Technical details and user safety implications."
+  },
   "en/news/2026-11-13-bitcoin-falls-below-69000-lowest-since-august": {
     "reason": "GSC: pos 4.3 with 0% CTR; shortened title from 71 to 48 chars and description from 174 to 136 chars.",
     "since": "2026-12-16",
@@ -181,6 +187,18 @@
     "since": "2026-12-16",
     "title": "Штрафы и аресты за нелегальный P2P-обмен в Узбекистане",
     "description": "Ответственность за нелегальный обмен криптовалюты и P2P в Узбекистане: статьи КоАО и УК, реальные дела и как безопасно работать по закону."
+  },
+  "ru/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs": {
+    "reason": "Аудит: заголовок сокращен с 89 до 44 знаков для предотвращения обрезки в Google.",
+    "since": "2026-12-18",
+    "title": "Bitcoin Core устранил три опасные уязвимости",
+    "description": "Разработчики Bitcoin Core раскрыли данные о трех исправленных уязвимостях в коде сети. Технические детали патчей и безопасность средств."
+  },
+  "ru/news/2026-11-12-msci-removes-strategy-from-its-usa-index": {
+    "reason": "Аудит: заголовок сокращен с 95 до 52 символов под стандарты поисковых сниппетов.",
+    "since": "2026-12-18",
+    "title": "MSCI исключил MicroStrategy из американского индекса",
+    "description": "Индексный провайдер MSCI исключил компанию MicroStrategy Майкла Сэйлора из индекса акций США. Причины решения и реакция криптовалютного рынка."
   },
   "ru/news/2026-11-13-napp-sets-rules-for-foreign-securities-trading": {
     "reason": "Audit: shortened title from 98 to 48 chars and description from 240 to 136 chars.",
@@ -349,6 +367,24 @@
     "since": "2026-12-17",
     "title": "TON narxi so'mda bugun va sotib olish: 1 TON kursi",
     "description": "1 TON kursi so'mda va dollarda har 10 daqiqada yangilanadi. O'zbekistonda TON sotib olish yo'llari, kalkulyator va qonuniy qoidalar."
+  },
+  "uz/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs": {
+    "reason": "Audit: sarlavha 104 belgidan 49 belgiga qisqartirildi, qidiruv tizimlari kesib tashlamaydi.",
+    "since": "2026-12-18",
+    "title": "Bitcoin Core uchta xavfli zaiflikni bartaraf etdi",
+    "description": "Bitcoin Core dasturchilari tarmoq kodidagi uchta tuzatilgan xavfsizlik zaifligi haqida ma'lumot berdi. Xatarlar va yangilanish tafsilotlari."
+  },
+  "uz/news/2026-11-12-bitcoin-etfs-lose-1-44-billion-in-five": {
+    "reason": "Audit: sarlavha 77 belgidan 48 belgiga qisqartirildi, Google qirqishining oldi olindi.",
+    "since": "2026-12-18",
+    "title": "Bitcoin ETF'lari besh kunda 1,44 mlrd $ yo'qotdi",
+    "description": "AQSH spot Bitcoin ETF fondlaridan besh kun ichida 1,44 milliard dollar mablag' chiqib ketdi. Bozor dinamikasi va investorlar kayfiyati."
+  },
+  "uz/news/2026-11-12-msci-removes-strategy-from-its-usa-index": {
+    "reason": "Audit: sarlavha 85 belgidan 46 belgiga qisqartirildi, qidiruv talablariga moslandi.",
+    "since": "2026-12-18",
+    "title": "MSCI MicroStrategy'ni AQSH indeksidan chiqardi",
+    "description": "MSCI indeks provayderi Maykl Seylorning MicroStrategy kompaniyasini o'z indeksidan chiqardi. Qaror sabablari va bozorga ta'siri."
   },
   "uz/news/2026-11-13-bitcoin-falls-below-69000-lowest-since-august": {
     "reason": "Audit: sarlavha 83 va tavsif 202 belgidan qisqartirildi; sahifa 1-o'rinda, CTR-ni oshirish.",

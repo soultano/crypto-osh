@@ -363,5 +363,21 @@
       "clicks": 17,
       "impressions": 108
     }
+  },
+  {
+    "date": "2026-12-18",
+    "changes": [
+      "override ru/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs: Bitcoin Core устранил три опасные уязвимости",
+      "override uz/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs: Bitcoin Core uchta xavfli zaiflikni bartaraf etdi",
+      "override en/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs: Bitcoin Core Discloses Three Patched Security Bugs",
+      "override uz/news/2026-11-12-bitcoin-etfs-lose-1-44-billion-in-five: Bitcoin ETF'lari besh kunda 1,44 mlrd $ yo'qotdi",
+      "override ru/news/2026-11-12-msci-removes-strategy-from-its-usa-index: MSCI исключил MicroStrategy из американского индекса",
+      "override uz/news/2026-11-12-msci-removes-strategy-from-its-usa-index: MSCI MicroStrategy'ni AQSH indeksidan chiqardi"
+    ],
+    "articles": [],
+    "totals": {
+      "clicks": 17,
+      "impressions": 109
+    }
   }
 ]
