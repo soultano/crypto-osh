@@ -53,7 +53,9 @@ jobs:
           GA4_PROPERTY: ${{ vars.GA4_PROPERTY }}
           GSC_SITE: ${{ vars.GSC_SITE }}
           REPORT_DAYS: ${{ inputs.days }}
-        run: node scripts/seo/analytics-report.mts | tee -a "$GITHUB_STEP_SUMMARY"
+        run: |
+          set -o pipefail
+          node scripts/seo/analytics-report.mts | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Commit the report
         run: |

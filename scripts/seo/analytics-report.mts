@@ -39,7 +39,7 @@ const metrics = [{ name: "sessions" }, { name: "activeUsers" }, { name: "newUser
 type Row = { key: string; sessions: number; users: number; newUsers: number; views: number; engagement: number; seconds: number };
 const rows = (r: Report): Row[] =>
   (r.rows ?? []).map((x) => ({
-    key: x.dimensionValues.map((d) => d.value).join(" | "),
+    key: (x.dimensionValues ?? []).map((d) => d.value).join(" | "),
     sessions: n(x.metricValues[0].value),
     users: n(x.metricValues[1].value),
     newUsers: n(x.metricValues[2].value),
