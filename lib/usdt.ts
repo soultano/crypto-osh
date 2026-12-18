@@ -7,7 +7,7 @@
 import providerList from "@/content/usdt-providers.json";
 import data from "@/content/usdt-rates.json";
 
-export type ProviderId = "binance" | "voluto" | "asterium" | "tcrypto" | "walt" | "unexpay";
+export type ProviderId = "binance" | "voluto" | "asterium" | "tcrypto" | "walt" | "unexpay" | "citypay" | "naqdex" | "monetex";
 
 // Shared with the morning script and the Telegram post. Badges are a letter
 // on the exchanger's colour, not its logo.

@@ -12,7 +12,8 @@
 //   Asterium shop-rates.asterium.dev (office rates, Basic auth from the
 //            ASTERIUM_API_USER / ASTERIUM_API_PASS secrets); without them,
 //            only the fee from asterium.uz/ru/crypto-exchange
-//   Binance, Walt: no public rate API reachable; rows link to the site
+//   Binance, Walt, CityPay, NAQD-EX, Monetex: no public rate API reachable;
+//            rows link to the site or bot
 //
 // Rates for the others are entered by hand: scripts/rates/manual.mts.
 //

@@ -97,5 +97,31 @@
         "map": "Ташкент, 7-й проезд Абдуллы Каххара, 3"
       }
     ]
+  },
+  {
+    "id": "citypay",
+    "name": "CityPay",
+    "note": "Paynet",
+    "url": "https://citypay.uz/ru",
+    "mark": "C",
+    "bg": "#0b8f6a",
+    "fg": "#ffffff"
+  },
+  {
+    "id": "naqdex",
+    "name": "NAQD-EX",
+    "url": "https://naqdex.uz",
+    "mark": "N",
+    "bg": "#16213e",
+    "fg": "#ffffff"
+  },
+  {
+    "id": "monetex",
+    "name": "Monetex",
+    "note": "@MONETEXbot",
+    "url": "https://t.me/MONETEXbot",
+    "mark": "M",
+    "bg": "#6d28d9",
+    "fg": "#ffffff"
   }
 ]
