@@ -1,0 +1,71 @@
+{
+  "slug": "2026-12-19-kripto-karta-ozbekistonda",
+  "date": "2026-12-19T09:51:01+05:00",
+  "tags": [
+    "qollanma",
+    "kripto-karta",
+    "napp",
+    "plastik-karta"
+  ],
+  "sources": [
+    {
+      "name": "NAPP — Litsenziyalar elektron reyestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "Kursiv Media — O'zbekistonda kriptokartadan foydalanish",
+      "url": "https://uz.kursiv.media/2023-08-17/kak-ispolzovat-kriptokartu-v-uzbekistane/"
+    },
+    {
+      "name": "Jet Bank — APEX BANK va tcrypto orqali kripto xarid qilish",
+      "url": "https://jet.bank.uz/news/kriptoaktivlarni-qonuniy-xarid-qilish-435"
+    },
+    {
+      "name": "BeInCrypto — O'zbekistonda kriptokarta ishlab chiqilishi",
+      "url": "https://ru.beincrypto.com/uzbekistan-kriptokarta/"
+    },
+    {
+      "name": "Crypto Card — Kripto karta to'liq qo'llanmasi",
+      "url": "https://getusdtcard.com/uz/blog/%ED%81%AC%EB%A6%BD%ED%86%A0%EC%B9%B4%EB%93%9C-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C-2026-%EB%B0%9C%EA%B8%89%EB%B6%80%ED%84%B0-%EC%BA%90%EC%8B%9C%EB%B0%B1%EA%B9%8C%EC%A7%80"
+    }
+  ],
+  "uz": {
+    "title": "Kripto karta O'zbekistonda: qonun, loyihalar va komissiyalar",
+    "summary": "O'zbekistonda kripto kartalardan foydalanish tartibi, NAPP pozitsiyasi, mahalliy bank integratsiyalari va xorijiy kartalar xarajatlari haqida batafsil qo'llanma.",
+    "body": [
+      "O'zbekistonda to'g'ridan-to'g'ri kriptovalyutada to'lash mumkinmi? Yo'q, O'zbekiston qonunchiligiga ko'ra tovar va xizmatlar uchun bevosita kripto-aktivlar bilan hisob-kitob qilish taqiqlangan. Savdo do'konida yoki xizmat ko'rsatish nuqtasida to'g'ridan-to'g'ri USDT yoki bitkoin o'tkazib berish noqonuniy hisoblanadi. Mamlakat hududidagi yagona rasmiy to'lov vositasi so'm bo'lib qoladi, tegishli me'yoriy talablarni lex.uz orqali tekshirish mumkin.",
+      "Kripto karta qanday qilib qonunni buzmasdan ishlaydi? Kripto karta foydalanuvchining kripto platformadagi hisobiga ulanadi, ammo to'lovni milliy valyutada amalga oshiradi. Crypto Week Uzbekistan 2025 forumida NAPP vakili Askarjon Zokirov ta'kidlaganidek, bunday kartalar to'lov paytida kripto-aktivni birja kursi bo'yicha avtomatik tarzda fiat pulga aylantiradi. Natijada xaridor kripto sarflasa-da, sotuvchining hisobiga so'm tushadi va to'g'ridan-to'g'ri kripto to'lovi yuz bermaydi.",
+      "O'zbekistonda mahalliy kripto karta loyihalari bo'lganmi? Ha, 2023-yilning avgust oyida Kapitalbank va Mastercard hamkorligida UzNEX birjasi hisobiga ulangan mamlakatdagi birinchi kriptokarta chiqarilgan edi. Biroq NAPP litsenziyalar reyestri ma'lumotlariga ko'ra, UzNEX birjasining litsenziyasi 2026-yilning may oyida bekor qilinib, faoliyati tugatildi. Shu sababli yangi mahalliy karta tashabbuslari bo'yicha NAPP rasmiy xabarlarini kuzatish lozim.",
+      "Mahalliy bank kartalari kripto bozoriga qanday bog'langan? O'zbekistonda litsenziyaga ega provayderlar bank kartalari bilan to'g'ridan-to'g'ri ishlaydi. Masalan, APEX BANK NAPP litsenziyasiga ega tcrypto do'koni (T-REX MChJ, litsenziya CS #0010) bilan integratsiya qilingan: mijozlar bank ilovasi va MyID orqali verifikatsiyadan o'tib, so'm kartalari orqali USDT sotib olishi yoki sotib, mablag'ni kartaga tushirishi va fiskal chek olishi mumkin. Shuningdek, hamkorimiz Asterium birjasi, CoinPay hamda Voluto kabi litsenziyalangan servislar so'm kartalari bilan qonuniy ishlaydi.",
+      "Xorijiy kripto kartalardan yurtimizda foydalanish qanchaga tushadi? O'zbekistonliklar uchun Bybit, Pionex yoki Gate kabi xalqaro platformalar kartalaridan foydalanish imkoniyati mavjud, ammo ularning xarajatlari sezilarli. Kriptovalyutani fiatga aylantirish uchun odatda 0.5 foizdan 2 foizgacha, xorijiy operatsiyalar uchun 0 dan 3 foizgacha to'lov olinadi, bankomatdan naqd pul yechish esa har bir tranzaksiya uchun 2 dan 5 dollargacha qo'shimcha xarajat talab qiladi.",
+      "Kripto kartalardan foydalanishda nimalarga e'tibor berish lozim? Noqonuniy P2P guruhlari va litsenziyasiz xorijiy vositachilardan uzoq turish lozim, aks holda bank hisoblari bloklanishi yoki huquqiy javobgarlik kelib chiqishi mumkin. Mablag'larni ayirboshlashda faqat NAPP elektron reyestridagi amaldagi litsenziyaga ega mahalliy provayderlardan foydalaning, tasdiqlangan kurslar va platformalarni esa cryptoosh.uz/kurs orqali tekshirib boring."
+    ],
+    "take": "Kripto karta do'konga kripto emas, konvertatsiya qilingan so'mni to'laydi. Xorijiy kartalardagi 3-5 foizlik konvertatsiya xarajatlariga tushmaslik uchun mablag'larni NAPP litsenziyasiga ega mahalliy provayderlar orqali so'm kartalariga chiqarish qulayroq."
+  },
+  "ru": {
+    "title": "Криптокарта в Узбекистане: законы, проекты и комиссии",
+    "summary": "Разбор работы криптокарт в Узбекистане: позиция НАПП, опыт интеграции банков, комиссии зарубежных карт и легальные способы вывода.",
+    "body": [
+      "Можно ли расплачиваться криптовалютой в Узбекистане? Нет, законодательство Узбекистана прямо запрещает принимать и использовать криптоактивы как средство платежа за товары и услуги. Прийти в заведение и перевести продавцу USDT или биткоин незаконно. Единственным законным платежным средством остается узбекский сум, а подробные нормативные акты всегда можно перепроверить на lex.uz.",
+      "Как устроена криптокарта и почему она не нарушает закон? Криптокарта привязана к балансу на криптоплатформе, но платеж продавцу отправляет в фиате. Как разъяснял на форуме Crypto Week Uzbekistan 2025 представитель НАПП Аскаржон Закиров, карта не нарушает запрет на криптоплатежи именно потому, что система автоматически продает криптоактив по курсу и на счет магазина зачисляет обычные сумы.",
+      "Были ли в Узбекистане проекты местных криптокарт? В августе 2023 года Капиталбанк совместно с Mastercard запустил первую криптокарту с привязкой к балансу биржи UzNEX. Однако, согласно реестру НАПП, в мае 2026 года лицензия UzNEX была аннулирована, и площадка прекратила работу. Официальные решения по новым карточным эмиссиям регулируются агентством НАПП.",
+      "Как узбекские банковские карты работают с криптосервисами сейчас? Для операций с сумовыми картами задействованы лицензированные провайдеры. Например, криптомагазин tcrypto (юрлицо T-REX, лицензия CS #0010) интегрирован с APEX BANK: пользователи проходят идентификацию через MyID и могут покупать или продавать USDT с зачислением сумов на карту и выдачей фискального чека. Также легальные операции в сумах проводят наш партнер биржа Asterium, CoinPay и Voluto.",
+      "Сколько стоит использование зарубежных криптокарт в Узбекистане? Пользователям в Узбекистане доступны карты международных сервисов вроде Bybit, Pionex или Gate, однако их обслуживание обходится недешево. Комиссия за обмен крипты в фиат составляет от 0.5% до 2%, комиссия за трансграничные платежи — от 0% до 3%, а снятие наличных в банкоматах берет дополнительно от 2 до 5 долларов за операцию.",
+      "Какие риски нужно учитывать при расчетах? Главный риск — использование теневых P2P-каналов и нелицензированных платформ, что влечет блокировки счетов и разбирательства. Проверяйте статус компаний в электронном реестре НАПП, а актуальные курсы легальных направлений смотрите на странице cryptoosh.uz/kurs."
+    ],
+    "take": "Прямые криптоплатежи в магазинах запрещены — любая карта переводит на счет продавца сумы. Чтобы не терять проценты на зарубежных конвертациях, выгоднее работать через провайдеров с действующей лицензией НАПП."
+  },
+  "en": {
+    "title": "Crypto Cards in Uzbekistan: Regulations, Pilots and Fees",
+    "summary": "Practical guide to using crypto cards in Uzbekistan: NAPP regulations, banking sandbox pilots, international card fees, and legal conversion paths.",
+    "body": [
+      "Is paying with cryptocurrency permitted in Uzbekistan? No, Uzbek legislation explicitly prohibits using crypto assets as a direct means of payment for goods and services. Paying directly with USDT or Bitcoin at a store counter is illegal. The Uzbek som remains the only legal tender across the country, as defined in official regulations on lex.uz.",
+      "How do crypto cards work without violating local laws? A crypto card links directly to a platform wallet, but settles transactions strictly in fiat. As explained by NAPP representative Askarjon Zakirov at the Crypto Week Uzbekistan 2025 forum, such cards do not breach payment bans because the processing rail automatically liquidates crypto assets into national currency, ensuring the merchant receives Uzbek som.",
+      "Have there been domestic crypto card pilots in Uzbekistan? Yes, in August 2023, Kapitalbank and Mastercard rolled out the country's first crypto card tied to UzNEX exchange accounts. However, according to the NAPP registry, UzNEX had its licence annulled in May 2026 and ceased operations. Any future bank-integrated crypto cards must go through NAPP's approved frameworks.",
+      "How do Uzbek bank cards interact with licensed crypto providers? Regulated platforms enable som card transactions directly. For example, APEX BANK partnered with licensed crypto shop tcrypto (T-REX, licence CS #0010), allowing verified users to buy and sell USDT to bank cards with fiscal receipts. Other licensed entities like our partner exchange Asterium, CoinPay, and Voluto also provide legal fiat-to-crypto gateways.",
+      "What fees apply when using international crypto cards in Uzbekistan? Cards from international platforms like Bybit, Pionex, or Gate are accessible for users in Uzbekistan, but layered expenses apply. Converting crypto to fiat typically incurs a 0.5% to 2% fee, foreign transactions cost between 0% and 3%, and ATM cash withdrawals take an additional $2 to $5 per transaction.",
+      "What compliance rules should residents follow? Avoid unregulated P2P schemes and unlicensed offshore platforms that pose legal liabilities and account freeze risks. Always verify service status in the official NAPP registry and compare real-time provider data at cryptoosh.uz/kurs."
+    ],
+    "take": "Direct crypto purchases remain prohibited in Uzbekistan; cards function only by converting crypto into som before settlement. To avoid heavy cross-border fees, rely on local providers holding active NAPP licences."
+  }
+}

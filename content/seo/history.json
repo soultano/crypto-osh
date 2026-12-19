@@ -379,5 +379,36 @@
       "clicks": 17,
       "impressions": 109
     }
+  },
+  {
+    "date": "2026-12-19",
+    "changes": [
+      "override ru/news/2026-12-18-litsenziyali-kripto-dokonlar-royxati: Лицензированные криптомагазины Узбекистана: список",
+      "override uz/news/2026-12-18-litsenziyali-kripto-dokonlar-royxati: (title kept)",
+      "override en/news/2026-12-18-litsenziyali-kripto-dokonlar-royxati: (title kept)",
+      "override uz/kurs/bitcoin: Bitcoin narxi so'mda bugun: 1 BTC kursi va kalkulyator",
+      "override uz/kurs/usdt: USDT narxi so'mda bugun: 1 USDT kursi va kalkulyator",
+      "override ru/kurs/usdt: Курс USDT в сумах сегодня: онлайн-калькулятор и цена",
+      "new guide 2026-12-19-kripto-karta-ozbekistonda for \"kripto karta o'zbekiston\""
+    ],
+    "articles": [
+      "2026-12-19-kripto-karta-ozbekistonda"
+    ],
+    "totals": {
+      "clicks": 17,
+      "impressions": 109
+    },
+    "pages": {
+      "uz/kurs/bitcoin": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 83
+      },
+      "uz/kurs/usdt": {
+        "clicks": 0,
+        "impressions": 4,
+        "position": 20.8
+      }
+    }
   }
 ]

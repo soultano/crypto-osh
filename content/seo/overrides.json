@@ -155,6 +155,11 @@
     "title": "Licensed Crypto Exchanges in Uzbekistan: Rules",
     "description": "Rules for licensed crypto exchanges in Uzbekistan: NAPP regulatory requirements, trading in national currency, and legal status of foreign platforms."
   },
+  "en/news/2026-12-18-litsenziyali-kripto-dokonlar-royxati": {
+    "reason": "Audit: сокращение meta description со 198 до 138 знаков под лимиты сниппетов.",
+    "since": "2026-12-19",
+    "description": "Complete list of licensed crypto shops in Uzbekistan for December 2026: official NAPP registry, locations and safe crypto exchange rules."
+  },
   "en/videos": {
     "reason": "Audit: shortened description to 142 chars to prevent Google truncation.",
     "since": "2026-12-08",
@@ -181,6 +186,12 @@
     "since": "2026-12-17",
     "title": "Курс биткоина в сумах: сколько стоит 1 BTC сегодня",
     "description": "Биткоин в сумах и долларах с обновлением каждые 10 минут. Калькулятор перевода BTC в UZS, график и законная покупка в Узбекистане."
+  },
+  "ru/kurs/usdt": {
+    "reason": "Targeting: удаление фиксированной цены из сниппета, оптимизация под поисковый запрос 'курс usdt сум'.",
+    "since": "2026-12-19",
+    "title": "Курс USDT в сумах сегодня: онлайн-калькулятор и цена",
+    "description": "Актуальный курс USDT к узбекскому суму в реальном времени. Цены покупки и продажи у лицензированных провайдеров НАПП, калькулятор обмена."
   },
   "ru/news/2026-10-16-illegal-p2p-crypto-trading-uzbekistan": {
     "reason": "GSC: pos 5.5 with 0% CTR on p2p queries; enhanced snippet clarity to boost CTR and engagement.",
@@ -335,6 +346,12 @@
     "title": "В Казахстане хотят создать единый крипторегулятор",
     "description": "В Казахстане предложили создать отдельное ведомство для комплексного регулирования криптоактивов и майнинга. Анализ инициативы."
   },
+  "ru/news/2026-12-18-litsenziyali-kripto-dokonlar-royxati": {
+    "reason": "Audit: сокращение title с 73 до 50 знаков и description со 176 до 137 знаков для полного отображения в SERP.",
+    "since": "2026-12-19",
+    "title": "Лицензированные криптомагазины Узбекистана: список",
+    "description": "Полный реестр лицензированных крипто-магазинов Узбекистана на декабрь 2026 года: официальные провайдеры НАПП, адреса и безопасный обмен."
+  },
   "ru/videos": {
     "reason": "Аудит: устранение дублирования описания раздела о нас и приведение длины к 138 символам.",
     "since": "2026-12-08",
@@ -362,11 +379,23 @@
     "title": "Bitcoin va USDT narxi so'mda bugun",
     "description": "Bitcoin, USDT va boshqa kriptovalyutalarning O'zbekistondagi bugungi narxi. Litsenziyalangan provayderlar kurslari va kalkulyator."
   },
+  "uz/kurs/bitcoin": {
+    "reason": "GSC: удаление устаревшей фиксированной цены из описания, фокус на запросы 'bitcoin narxi' и 'биткоин в сумах'.",
+    "since": "2026-12-19",
+    "title": "Bitcoin narxi so'mda bugun: 1 BTC kursi va kalkulyator",
+    "description": "Bitcoin narxi so'mda va dollarda real vaqtda yangilanadi. 1 BTC kursi, litsenziyali provayderlar narxlari, kalkulyator va qonuniy sotib olish yo'li."
+  },
   "uz/kurs/ton": {
     "reason": "GSC: pos 11 on 'ton sotib olish'; added purchase intent to title and meta description.",
     "since": "2026-12-17",
     "title": "TON narxi so'mda bugun va sotib olish: 1 TON kursi",
     "description": "1 TON kursi so'mda va dollarda har 10 daqiqada yangilanadi. O'zbekistonda TON sotib olish yo'llari, kalkulyator va qonuniy qoidalar."
+  },
+  "uz/kurs/usdt": {
+    "reason": "GSC: запрос 'usdt' на позиции 24.3, замена статичной цены на живой интент курса и конвертера.",
+    "since": "2026-12-19",
+    "title": "USDT narxi so'mda bugun: 1 USDT kursi va kalkulyator",
+    "description": "USDT kursi so'mda va dollarda real vaqtda yangilanadi. Litsenziyali kripto-do'konlar narxlari, UZS kalkulyatori va qonuniy sotib olish yo'li."
   },
   "uz/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs": {
     "reason": "Audit: sarlavha 104 belgidan 49 belgiga qisqartirildi, qidiruv tizimlari kesib tashlamaydi.",
@@ -561,6 +590,11 @@
     "reason": "Audit: description was 172 chars, trimmed to 146 chars to fit SERP display limits.",
     "since": "2026-12-16",
     "description": "O'zbekistonda kriptovalyuta savdosi qoidalari: litsenziyalangan birjalar, do'konlar, to'lov usullari va qonuniy operatsiyalar bo'yicha qo'llanma."
+  },
+  "uz/news/2026-12-18-litsenziyali-kripto-dokonlar-royxati": {
+    "reason": "Audit: сокращение meta description с 204 до 147 знаков для мобильной выдачи.",
+    "since": "2026-12-19",
+    "description": "O'zbekistondagi barcha litsenziyali kripto-do'konlar ro'yxati: НАПП rasmiy reestridagi provayderlar, manzillar va xavfsiz ayirboshlash shartlari."
   },
   "uz/people": {
     "reason": "Audit: description 175 belgidan 138 belgiga qisqartirildi.",
