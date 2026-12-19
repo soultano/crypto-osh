@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-19-eu-sanctions-uzbek-crypto-exchange-asterium",
+  "date": "2026-12-19T07:49:40+05:00",
+  "tags": [
+    "asterium",
+    "sanctions",
+    "regulation",
+    "napp"
+  ],
+  "sources": [
+    {
+      "name": "Spot.uz",
+      "url": "https://www.spot.uz/ru/2026/12/18/asterium-sanctions/"
+    }
+  ],
+  "uz": {
+    "title": "Yevroittifoq Asterium kriptobirjasiga sanksiya kiritdi",
+    "summary": "Yevropa Ittifoqi O'zbekistonning Asterium kriptobirjasini Rossiyaga qarshi yangi sanksiyalar paketiga kiritdi.",
+    "body": [
+      "Yevropa Ittifoqi Kengashi O'zbekistonda faoliyat yurituvchi Asterium kriptobirjasiga qarshi cheklovlar joriy qildi. Ushbu qaror Yevroittifoqning 17-dekabrda qabul qilingan 22-sanksiyalar paketiga kiritildi va 18-dekabrdan kuchga kirdi.",
+      "Yevropa rasmiylari platformani A7 tarmog'i doirasida kriptoaktivlar yordamida to'lov cheklovlarini chetlab o'tishga ko'maklashganlikda gumon qilmoqda. Endi Yevropa fuqarolari va kompaniyalariga ushbu birja bilan har qanday bitimlar tuzish taqiqlanadi.",
+      "Xuddi shu ro'yxatga Qozog'istonning Nomapay kompaniyasi hamda Qirg'izistonning to'rtta tashkiloti, jumladan Mbank ham kiritildi. Shuningdek, 7-yanvardan boshlab Yevroittifoq rezidentlariga Qirg'izistondagi barcha kriptoxizmat ko'rsatuvchilar bilan operatsiyalar o'tkazish to'liq taqiqlanadi."
+    ],
+    "take": "Sanksiyaga uchragan maydonchalar bilan ishlash chet el servislari yoki xorijiy banklar tomonidan mablag'lar muzlatilishiga olib kelishi mumkin. Agar siz kriptovalyuta bilan savdo qilsangiz, NAPP rasmiy reyestridan mahalliy provayderlar litsenziyasi holatini tekshirib oling."
+  },
+  "ru": {
+    "title": "ЕС ввел санкции против криптобиржи Asterium",
+    "summary": "Евросоюз включил узбекистанскую криптобиржу Asterium в 22-й пакет санкций из-за подозрений в обходе платежных ограничений.",
+    "body": [
+      "Совет Евросоюза ввел санкции против узбекистанской криптобиржи Asterium. Ограничения начали действовать 18 декабря в рамках 22-го пакета санкций ЕС.",
+      "Европейские власти подозревают площадку в содействии обходу платежных ограничений через криптоактивы в сети A7. Теперь гражданам и компаниям из Евросоюза запрещено проводить любые операции с этой биржей.",
+      "Под ограничения того же пакета попали казахская компания Nomapay и четыре кыргызские организации, включая Mbank. Кроме того, с 7 января ЕС полностью запрещает европейским резидентам любые расчеты со всеми криптопровайдерами Кыргызстана."
+    ],
+    "take": "Резидентам Узбекистана стоит учитывать, что работа с попавшими под санкции площадками несет риск блокировки средств иностранными сервисами и банками. Если вы торгуете криптой, проверьте актуальный реестр лицензированных платформ на сайте НАПП и работайте только через проверенных местных провайдеров."
+  },
+  "en": {
+    "title": "EU sanctions Uzbek crypto exchange Asterium",
+    "summary": "The European Union has placed Uzbekistan-based crypto exchange Asterium on its 22nd sanctions package.",
+    "body": [
+      "The European Union Council imposed sanctions on Uzbekistan-based crypto exchange Asterium as part of its 22nd sanctions package adopted on December 17. The restrictions took effect on December 18.",
+      "European officials suspect the platform of helping circumvent payment restrictions using crypto assets within the A7 network. European citizens and companies are now prohibited from conducting any transactions with Asterium.",
+      "The package also targeted Kazakhstan's Nomapay and four Kyrgyz firms, including Mbank. Starting January 7, the EU will also ban EU residents from dealing with all cryptocurrency service providers based in Kyrgyzstan."
+    ],
+    "take": "Dealing with sanctioned platforms risks having funds frozen if you interact with foreign exchanges or international payment channels. If you trade crypto in Uzbekistan, verify your provider's status directly on the official NAPP license register before depositing funds."
+  }
+}
