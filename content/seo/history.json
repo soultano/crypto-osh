@@ -410,5 +410,24 @@
         "position": 20.8
       }
     }
+  },
+  {
+    "date": "2026-12-20",
+    "changes": [
+      "override uz/news/2026-12-19-kripto-karta-ozbekistonda: Kripto karta O'zbekistonda: qonun va loyihalar",
+      "override uz/news/2026-12-04-kazakhstan-to-sell-government-bonds-as-tokens-2027: Qozog'iston davlat obligatsiyalarini tokenlaydi",
+      "override en/news/2026-12-04-kazakhstan-to-sell-government-bonds-as-tokens-2027: Kazakhstan to Issue Government Bonds as Tokens",
+      "override ru/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds: Ethereum Foundation: вывод средств из Tornado Cash",
+      "override uz/news/2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses: Binance 15 mlrd $ bitcoinni yangi hamyonlarga ko'chirdi",
+      "override en/news/2026-11-15-coinone-and-unocoin-exchanges-report-data-breaches: Coinone and Unocoin Report User Data Breaches",
+      "new guide 2026-12-20-o-zbekistonda-kriptovalyuta-sotib-olish for \"o'zbekistonda kriptovalyuta sotib olish\""
+    ],
+    "articles": [
+      "2026-12-20-o-zbekistonda-kriptovalyuta-sotib-olish"
+    ],
+    "totals": {
+      "clicks": 17,
+      "impressions": 110
+    }
   }
 ]

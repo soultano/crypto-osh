@@ -1,0 +1,76 @@
+{
+  "slug": "2026-12-20-o-zbekistonda-kriptovalyuta-sotib-olish",
+  "date": "2026-12-20T09:50:40+05:00",
+  "tags": [
+    "qollanma",
+    "kriptovalyuta",
+    "sotib-olish",
+    "uzcard"
+  ],
+  "sources": [
+    {
+      "name": "Электронный реестр лицензий провайдеров услуг НАПП",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "Kripto-birjada kripto-aktivlar savdolarini amalga oshirish qoidalari (№ 3379)",
+      "url": "https://lex.uz/docs/-6158330"
+    },
+    {
+      "name": "Kursiv Media: O‘zbekistonda kriptovalyuta sotib olishning qanday yo‘llari bor",
+      "url": "https://uz.kursiv.media/uz/2024-02-02/ozbekistonda-kriptoindustriyasining-rivojlanishi/"
+    },
+    {
+      "name": "Kapital.uz: Kriptovalyutani qanday qonuniy ravishda sotib olish mumkin",
+      "url": "https://kapital.uz/uz/kriptovalyuta-oldi-sottisi/"
+    }
+  ],
+  "uz": {
+    "title": "O'zbekistonda kriptovalyuta sotib olish bo'yicha qo'llanma",
+    "summary": "O'zbekistonda kriptovalyutani Uzcard va Humo orqali qonuniy xarid qilish: litsenziyali birjalar, do'konlar, KYC tekshiruvi va xavfsizlik choralari.",
+    "body": [
+      "O'zbekistonda kriptovalyuta sotib olish qonuniymi? Ha, jismoniy shaxslar uchun kripto-aktivlarni sotib olish qonuniy, lekin buning qat'iy talabi bor: operatsiyalar faqat Istiqbolli loyihalar milliy agentligi (НАПП) tomonidan berilgan litsenziyaga ega provayderlar orqali bajarilishi shart. Litsenziyasiz xizmatlar yoki notanish shaxslardan noqonuniy xarid qilish javobgarlikka olib keladi, aniq jazo choralarini bilish uchun lex.uz manzilini ko'zdan kechiring.",
+      "Kriptovalyutani qayerdan xarid qilish mumkin? Mamlakatimizda ikki asosiy turdagi litsenziyali savdo provayderlari ishlaydi: kripto-birjalar va kripto-do'konlar. Birjalarda buyurtmalar stakani orqali foydalanuvchilar o'rtasida savdo kechadi, masalan Asterium yoki CoinPay platformalari faoliyat yuritadi. Kripto-do'konlarda esa aktivlar provayderning o'zidan to'g'ridan-to'g'ri olinadi, masalan Voluto (PAYNET CRYPTO) yoki tcrypto (T-REX).",
+      "Xarid uchun nimalar kerak bo'ladi? Sizga shaxsni tasdiqlovchi fuqarolik pasporti yoki ID-karta, milliy Uzcard yoki Humo bank kartasi hamda tangalarni qabul qilish uchun shaxsiy kripto hamyon kerak bo'ladi. Anonim xarid qilish qat'iyan taqiqlangan.",
+      "Provayder litsenziyasini qanday tekshirish lozim? Pul o'tkazishdan oldin platformaning litsenziya maqomini napp.uz saytidagi ochiq elektron reyestrdan tekshiring. Faqat faol litsenziyaga ega kompaniyalar bilan ishlang, chunki faoliyati to'xtatilgan yoki litsenziyasi bekor qilingan xizmatlar orqali savdo qilish taqiqlanadi.",
+      "Ro'yxatdan o'tish va shaxsni tasdiqlash (KYC) qanday bajariladi? Tanlangan litsenziyali sayt yoki ilovada telefon raqami orqali hisob ochiladi, OneID orqali kirish mumkin bo'ladi, so'ng pasport surati yuklanib, yuz selfi-skaneri orqali verifikatsiya yakunlanadi. Qo'shimcha himoya uchun Google Authenticator dasturi ulanadi.",
+      "Hisobni so'mda qanday to'ldirish kerak? Rezidentlar xarid to'lovini milliy valyuta — so'mda amalga oshiradi. Depozit kiritish uchun Uzcard yoki Humo bank kartalaridan foydalaniladi.",
+      "Kriptovalyuta xaridi qanday rasmiylashtiriladi? Balansda so'm mablag'i aks etgach, kerakli kripto-aktivni tanlaysiz va xarid buyurtmasini berasiz. Mahalliy bozor va provayderlar narxlarini solishtirish uchun cryptoosh.uz/kurs bo'limiga kiring.",
+      "Xariddan keyin tangalarni qayerda saqlash ma'qul? Yangi olingan aktivlarni birja yoki do'kon hisobida qoldirmasdan, kalitlari faqat o'zingizda bo'lgan shaxsiy no-kastodial yoki sovuq hamyonga chiqaring. Chiqarish vaqtida tarmoq manzili to'g'riligini doimo tekshiring.",
+      "Qaysi xatolar va xavflardan ehtiyot bo'lish zarur? Telegram-kanallarda yoki shubhali botlarda kartadan kartaga to'lov qilish orqali kripto olmang. Litsenziyasiz shaxslar bilan noqonuniy P2P savdosi hisob raqamlaringiz muzlatilishiga va firibgarlarga aldanib qolishingizga olib kelishi mumkin."
+    ],
+    "take": "Kriptovalyutani faqat napp.uz reyestridagi Asterium, CoinPay yoki Voluto kabi litsenziyali provayderlardan oling. Narxlarni cryptoosh.uz/kurs orqali tekshiring va sotib olingan aktivlarni doimo shaxsiy hamyoningizga chiqaring."
+  },
+  "ru": {
+    "title": "Как купить криптовалюту в Узбекистане: легальный путь",
+    "summary": "Руководство по покупке криптовалюты в Узбекистане через карты Uzcard и Humo: реестр НАПП, биржи, магазины, проверка KYC и безопасность кошельков.",
+    "body": [
+      "Законно ли покупать криптовалюту в Узбекистане? Да, граждане могут покупать крипто-активы на законных основаниях, но исключительно через провайдеров услуг с действующей лицензией НАПП. Покупка на нелицензированных площадках или у случайных продавцов считается нарушением закона, точные нормы ответственности смотрите на lex.uz.",
+      "Где можно купить криптовалюту? В стране действуют лицензированные криптобиржи и криптомагазины. На криптобиржах пользователи торгуют между собой через биржевой стакан, например на Asterium или CoinPay. В криптомагазинах покупка происходит напрямую у провайдера, например в Voluto (PAYNET CRYPTO) или tcrypto (T-REX).",
+      "Что нужно для совершения покупки? Вам понадобятся гражданский паспорт или ID-карта, сумовая карта Uzcard или Humo и личный криптокошелек. Проведение анонимных сделок запрещено законодательством.",
+      "Как проверить лицензию перед переводом средств? Обязательно откройте электронный реестр НАПП на странице napp.uz/ru/pages/erlsp и убедитесь, что у площадки есть активная лицензия. Если лицензия приостановлена или аннулирована, пользоваться таким сервисом нельзя.",
+      "Как проходит регистрация и верификация (KYC)? На платформе создается учетная запись по номеру телефона, доступен вход через OneID, затем загружается фото паспорта и проходится биометрическая проверка лица. Для защиты аккаунта подключается двухфакторная аутентификация через Google Authenticator.",
+      "Как пополнить баланс в сумах? Покупка крипто-активов резидентами осуществляется за национальную валюту — сум. Баланс пополняется переводом с карты Uzcard или Humo.",
+      "Как оформить сделку на покупку монет? После зачисления сумов вы выбираете нужный крипто-актив и создаете ордер на покупку. Актуальные котировки и условия провайдеров сравнивайте на cryptoosh.uz/kurs.",
+      "Где хранить купленную криптовалюту? Не оставляйте средства на балансе торговой площадки на длительный срок. Сразу переводите монеты на некастодиальный или аппаратный кошелек, ключи от которого контролируете только вы, предварительно проверив адрес сети.",
+      "Каких ошибок стоит избегать? Не покупайте криптовалюту через переводы на карту незнакомцам в Telegram или закрытых группах. Нелегальный P2P-обмен несет риск столкновения с грязными средствами, блокировки банковской карты и потери денег."
+    ],
+    "take": "Покупайте активы только у лицензированных НАПП операторов (Asterium, CoinPay, Voluto) через Uzcard или Humo. Проверяйте условия на cryptoosh.uz/kurs и выводите купленные монеты на собственный некастодиальный кошелек."
+  },
+  "en": {
+    "title": "How to Buy Cryptocurrency in Uzbekistan: Legal Guide",
+    "summary": "Step-by-step guide to legally purchasing crypto in Uzbekistan using Uzcard and Humo: NAPP-licensed exchanges, shops, KYC rules, and wallet security.",
+    "body": [
+      "Is it legal to buy cryptocurrency in Uzbekistan? Yes, individuals can legally buy crypto-assets, provided all operations are executed strictly through service providers holding a valid license from NAPP. Engaging in transactions on unauthorized platforms violates national regulations; check lex.uz for applicable legal liabilities.",
+      "Where can you buy cryptocurrency legally? Licensed market entities fall into two primary formats: crypto exchanges and crypto shops. On exchanges, traders transact via order books, such as local platforms Asterium or CoinPay. In crypto shops, clients buy directly from the provider, such as Voluto (PAYNET CRYPTO) or tcrypto (T-REX).",
+      "What documents and tools are required? You need a national passport or ID card, a local Uzcard or Humo payment card, and a personal crypto wallet. Anonymous purchases are completely prohibited.",
+      "How do you verify an operator's license? Before transferring funds, inspect the public registry on napp.uz. Make sure the entity possesses an active license and has not had its authorization suspended or revoked.",
+      "How do account registration and KYC verification work? Users sign up on the platform using their phone number, can authenticate through OneID, submit a photo of their ID document, and complete a live biometric facial scan. Setting up Google Authenticator provides critical account protection.",
+      "How do you fund an account in Uzbek som? Residents settle transactions in the national currency, som. Deposits are made using Uzcard or Humo payment cards.",
+      "How do you place a purchase order? Once the som deposit appears on your account balance, select your crypto-asset and confirm the trade. You can review current quotes and provider rates at cryptoosh.uz/kurs.",
+      "Where should you store purchased coins? Do not leave digital assets on exchange or shop balances for extended periods. Withdraw your assets to a personal non-custodial or hardware wallet where private keys remain under your direct control.",
+      "What common mistakes should you avoid? Never buy digital assets via direct card transfers in informal Telegram groups or unverified bots. Unlicensed P2P arrangements risk exposure to illicit funds, bank card freezes, and total financial loss."
+    ],
+    "take": "Only purchase cryptocurrency through NAPP-licensed platforms like Asterium, CoinPay, or Voluto using Uzcard or Humo. Check rates at cryptoosh.uz/kurs and transfer assets to self-custody immediately."
+  }
+}

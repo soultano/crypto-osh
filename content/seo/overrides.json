@@ -57,6 +57,12 @@
     "title": "Bitcoin Drops Below $63,000 as Liquidations Hit $2B",
     "description": "Bitcoin tumbled below $63,000 as over $2 billion in leveraged positions were liquidated across crypto exchanges. Market analysis and trends."
   },
+  "en/news/2026-11-15-coinone-and-unocoin-exchanges-report-data-breaches": {
+    "reason": "Audit: shortened title from 72 to 45 characters to prevent SERP truncation.",
+    "since": "2026-12-20",
+    "title": "Coinone and Unocoin Report User Data Breaches",
+    "description": "Crypto exchanges Coinone and Unocoin reported customer data breaches. Incident details, user safety recommendations and security measures."
+  },
   "en/news/2026-11-15-jizzakh-resident-linked-to-illegal-crypto-turnover": {
     "reason": "Audit: title was 82 chars, shortened to 52 chars to fit search snippet limits.",
     "since": "2026-12-13",
@@ -85,6 +91,12 @@
     "since": "2026-12-14",
     "title": "NSA Urges Shift to Post-Quantum Crypto Encryption",
     "description": "The US NSA advised blockchain developers to accelerate transitions to post-quantum cryptographic standards to safeguard networks."
+  },
+  "en/news/2026-12-04-kazakhstan-to-sell-government-bonds-as-tokens-2027": {
+    "reason": "Audit: shortened title from 82 to 46 characters to fit SERP display limits.",
+    "since": "2026-12-20",
+    "title": "Kazakhstan to Issue Government Bonds as Tokens",
+    "description": "Kazakhstan plans to tokenize government bonds by 2027. Details on the pilot project and financial infrastructure development in Central Asia."
   },
   "en/news/2026-12-05-bitcoin-crashes-below-42000-lowest-since-2024": {
     "reason": "Audit: title 80 chars and description 186 chars truncated in SERP.",
@@ -290,10 +302,10 @@
     "description": "OpenAI и Anthropic заявили, что уязвимости шифрования не несут сиюминутной угрозы для блокчейна. Позиция разработчиков и реакция рынка."
   },
   "ru/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds": {
-    "reason": "Аудит: заголовок был 85 знаков. Сокращен до 58 знаков.",
-    "since": "2026-12-09",
-    "title": "Ethereum Foundation призвал забрать активы из Tornado Cash",
-    "description": "Разработчики Ethereum Foundation рекомендуют вывести средства из миксера Tornado Cash. Причины предупреждения и юридические последствия."
+    "reason": "Audit: сокращение заголовка с 71 до 50 знаков для полного сниппета.",
+    "since": "2026-12-20",
+    "title": "Ethereum Foundation: вывод средств из Tornado Cash",
+    "description": "Ethereum Foundation рекомендовал забрать активы из Tornado Cash. Причины предупреждения разработчиков и юридические последствия."
   },
   "ru/news/2026-12-07-why-bitcoin-crashed-ai-quantum-encryption-fears": {
     "reason": "Аудит: заголовок 96 знаков и description 195 сокращены под стандарты сниппетов.",
@@ -493,10 +505,10 @@
     "description": "AQSH ANB-si blokcheyn va raqamli tizimlarni kvant kompyuterlari xavfidan saqlash uchun shifrlashni yangilashni tavsiya qildi."
   },
   "uz/news/2026-12-04-kazakhstan-to-sell-government-bonds-as-tokens-2027": {
-    "reason": "Audit: заголовок был 103 символа, description 174 знака. Приведено к лимитам поисковиков.",
-    "since": "2026-12-10",
-    "title": "Qozog'iston 2027 yilda davlat obligatsiyalarini tokenlaydi",
-    "description": "Qozog'iston 2027 yildan davlat obligatsiyalarini tokenlar ko'rinishida chiqarishni rejalashtirmoqda. Qo'shni davlat tajribasi va tahlil."
+    "reason": "Audit: сокращение title с 71 до 47 знаков для полного отображения в SERP.",
+    "since": "2026-12-20",
+    "title": "Qozog'iston davlat obligatsiyalarini tokenlaydi",
+    "description": "Qozog'iston 2027 yilgacha davlat obligatsiyalarini tokenlar ko'rinishida chiqaradi. Moliya vazirligi rejalari va yangi mexanizm."
   },
   "uz/news/2026-12-05-bitcoin-crashes-below-42000-lowest-since-2024": {
     "reason": "Audit: title 91 chars and description 235 chars truncated in SERP.",
@@ -523,10 +535,10 @@
     "description": "Bitkoin kursi sun'iy intellekt va kvant kompyuterlari tahdidi sabab keskin tushdi. Bozor xavotirlari va O'zbekiston uchun tahlil."
   },
   "uz/news/2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses": {
-    "reason": "Аудит: заголовок 90 символов. Сокращен до 58 символов.",
-    "since": "2026-12-08",
-    "title": "Binance $15 mlrdlik bitcoinlarni yangi manzillarga ko'chirdi",
-    "description": "Binance kriptobirjasi foydalanuvchilar xavfsizligini oshirish uchun 15 milliard dollarlik bitcoinlarni yangi hamyonlarga ko'chirdi."
+    "reason": "Audit: сокращение title с 73 до 55 символов под стандарты Google.",
+    "since": "2026-12-20",
+    "title": "Binance 15 mlrd $ bitcoinni yangi hamyonlarga ko'chirdi",
+    "description": "Binance kriptobirjasi 15 milliard dollarlik bitcoin zaxiralarini yangi sovuq hamyonlarga o'tkazdi. Sabablar va foydalanuvchilar xavfsizligi."
   },
   "uz/news/2026-12-08-bitcoin-developers-propose-post-quantum-upgrade": {
     "reason": "Аудит: заголовок 90 символов. Сокращен до 57 символов.",
@@ -595,6 +607,12 @@
     "reason": "Audit: сокращение meta description с 204 до 147 знаков для мобильной выдачи.",
     "since": "2026-12-19",
     "description": "O'zbekistondagi barcha litsenziyali kripto-do'konlar ro'yxati: НАПП rasmiy reestridagi provayderlar, manzillar va xavfsiz ayirboshlash shartlari."
+  },
+  "uz/news/2026-12-19-kripto-karta-ozbekistonda": {
+    "reason": "Audit: сокращение title с 73 до 46 знаков для устранения обрезки в поисковой выдаче.",
+    "since": "2026-12-20",
+    "title": "Kripto karta O'zbekistonda: qonun va loyihalar",
+    "description": "O'zbekistonda kripto kartalar holati: qonunchilik talablari, banklar bilan integratsiya va xavfsiz foydalanish qoidalari."
   },
   "uz/people": {
     "reason": "Audit: description 175 belgidan 138 belgiga qisqartirildi.",
