@@ -15,7 +15,7 @@
 #   TELEGRAM_BOT_TOKEN      optional, for posting to the channel
 #   TELEGRAM_NEWS_CHAT_ID   optional, e.g. @soulweb or -100…
 # Variables (same page, "Variables" tab):
-#   LLM_PROVIDER            optional, auto (default) | anthropic | gemini
+#   LLM_PROVIDER            optional, gemini (default, free) | auto | anthropic
 #   GEMINI_MODEL            optional, e.g. gemini-flash-latest
 #   TELEGRAM_NEWS_LANG      optional, uz | ru | en (default uz)
 #   NEWS_EFFORT             optional, low | medium | high (default medium)
