@@ -1,11 +1,12 @@
 // One switch for the AI that writes the news and runs the SEO agent.
 //
-// LLM_PROVIDER (repo variable), default "auto":
+// LLM_PROVIDER (repo variable), default "gemini" (the owner asked on
+// 20 Dec 2026 to run without the paid Anthropic API):
 //   auto       Claude first; if the Anthropic account is out of credit, the
 //              key is missing or rejected, or the API is overloaded, the
 //              same request goes to Google Gemini (free tier).
 //   anthropic  Claude only (the old behaviour).
-//   gemini     Gemini only.
+//   gemini     Gemini only (default).
 //
 // Gemini needs GEMINI_API_KEY (a free key from https://aistudio.google.com/apikey,
 // project without billing = free tier, nothing is ever charged).
@@ -62,7 +63,7 @@ async function geminiModels(key: string): Promise<string[]> {
 }
 
 export async function askJson<T>(ask: Ask): Promise<T> {
-  const mode = (process.env.LLM_PROVIDER || "auto").toLowerCase();
+  const mode = (process.env.LLM_PROVIDER || "gemini").toLowerCase();
   const hasClaude = !!process.env.ANTHROPIC_API_KEY;
   const hasGemini = !!process.env.GEMINI_API_KEY;
 

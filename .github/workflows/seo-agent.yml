@@ -17,7 +17,7 @@
 # to Search Console https://cryptoosh.uz/ and https://www.cryptoosh.uz/
 # (both are read and merged) and GA4 property 561607695.
 # Variables (same page, "Variables" tab), all optional:
-#   LLM_PROVIDER        auto (default: Claude, Gemini on a billing error) | anthropic | gemini
+#   LLM_PROVIDER        gemini (default, free) | auto (Claude, Gemini on a billing error) | anthropic
 #   GEMINI_MODEL        e.g. gemini-flash-latest (default: best the key may use)
 #   GSC_SITE            e.g. sc-domain:cryptoosh.uz
 #   GA4_PROPERTY        default 561607695
