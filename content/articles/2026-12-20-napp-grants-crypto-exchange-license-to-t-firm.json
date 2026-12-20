@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-20-napp-grants-crypto-exchange-license-to-t-firm",
+  "date": "2026-12-20T07:44:44+05:00",
+  "tags": [
+    "napp",
+    "exchange",
+    "regulation",
+    "uzbekistan"
+  ],
+  "sources": [
+    {
+      "name": "UzDaily",
+      "url": "https://www.uzdaily.uz/ru/v-uzbekistane-vydali-litsenziiu-novoi-kriptobirzhe-t-firm/"
+    }
+  ],
+  "uz": {
+    "title": "NAPP yangi T-FIRM kriptobirjasiga litsenziya berdi",
+    "summary": "NAPP \"T-FIRM\" MChJga kripto-birja faoliyatini yuritish uchun litsenziya berdi. Kompaniya xizmat ko'rsatuvchilarning ochiq reyestriga kiritildi.",
+    "body": [
+      "Istiqbolli loyihalar milliy agentligi \"T-FIRM\" mas'uliyati cheklangan jamiyatiga kripto-birja faoliyatini yuritish uchun litsenziya berdi.",
+      "Regulyator yangi kompaniya haqidagi ma'lumotlarni kripto-aktivlar aylanmasi sohasidagi xizmatlar provayderlarining ochiq elektron reyestriga kiritdi.",
+      "Ushbu ruxsatnoma kompaniyaga O'zbekiston yurisdiksiyasida raqamli aktivlar savdosini rasman tashkil qilish va mijozlar hisob-kitoblarini yuritish imkonini beradi."
+    ],
+    "take": "O'zbekiston qonunchiligiga ko'ra, kriptovalyutani faqat litsenziyaga ega provayderlar orqali olish va sotish mumkin, aks holda noqonuniy aylanma uchun jarima yoki ma'muriy qamoq xavfi bor. Yangi birja xavfsiz bitimlar uchun yana bitta rasmiy maydoncha ochmoqda. Ro'yxatdan o'tish va hujjat yuborishdan oldin kompaniyani napp.uz saytidagi reyestrdan topib, uning litsenziyasi amalda ekanini tekshiring."
+  },
+  "ru": {
+    "title": "НАПП выдало лицензию новой криптобирже T-FIRM",
+    "summary": "НАПП выдало ООО «T-FIRM» лицензию на осуществление деятельности криптобиржи. Компанию включили в открытый реестр провайдеров услуг.",
+    "body": [
+      "Национальное агентство перспективных проектов выдало обществу с ограниченной ответственностью «T-FIRM» лицензию на осуществление деятельности криптобиржи.",
+      "Сведения о новом участнике рынка регулятор уже внес в открытый электронный реестр провайдеров услуг в сфере оборота крипто-активов.",
+      "Полученный документ дает компании официальное право открывать торги цифровыми активами и проводить расчеты для клиентов в узбекской юрисдикции."
+    ],
+    "take": "По закону покупать и продавать криптовалюту в Узбекистане разрешено только через лицензированных провайдеров, иначе можно получить штраф или арест за незаконный оборот. Новая биржа добавляет еще одну официальную площадку для безопасных сделок. Перед регистрацией и отправкой документов найдите компанию в реестре на сайте napp.uz и убедитесь, что статус лицензии активен."
+  },
+  "en": {
+    "title": "NAPP grants crypto exchange license to T-FIRM",
+    "summary": "NAPP has granted a crypto exchange license to T-FIRM LLC. The company has been added to the public register of service providers.",
+    "body": [
+      "The National Agency for Perspective Projects issued a crypto exchange license to T-FIRM LLC.",
+      "The regulator already added the company to its public electronic register of crypto asset service providers.",
+      "The license authorizes the firm to legally organize digital asset trading and process customer settlements in Uzbekistan."
+    ],
+    "take": "Under Uzbek law, buying and selling cryptocurrency is permitted only through licensed providers, while using unauthorized platforms risks fines or administrative detention. The new exchange gives local users another official option for compliant trading. Before signing up or sending personal documents, verify the company in the registry on napp.uz to ensure its license is active."
+  }
+}
