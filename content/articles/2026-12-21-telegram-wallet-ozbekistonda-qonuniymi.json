@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-21-telegram-wallet-ozbekistonda-qonuniymi",
+  "date": "2026-12-21T09:50:42+05:00",
+  "tags": [
+    "qollanma",
+    "telegram",
+    "wallet",
+    "ton"
+  ],
+  "sources": [
+    {
+      "name": "NAPP — Litsenziyalar elektron reyestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://telegram.org/"
+    }
+  ],
+  "uz": {
+    "title": "Wallet in Telegram O'zbekistonda qonuniymi: litsenziyasi va qoidalari",
+    "summary": "Wallet in Telegram O'zbekistonda qanday litsenziyaga ega, kripto saqlash va uni so'mga xavfsiz ayirboshlash bo'yicha amaliy qo'llanma.",
+    "body": [
+      "Wallet in Telegram xizmati O'zbekistonda qonuniymi? Telegram messenjerida ishlaydigan ushbu xizmat mamlakatimizda rasmiy ro'yxatdan o'tgan bo'lib, uning faoliyati NAPP tomonidan tartibga solinadi.",
+      "Wallet in Telegram qanday litsenziyaga ega? NAPP elektron reyestridagi ma'lumotlarga ko'ra, «TGHAMYON» MChJ (Wallet in Telegram) 2025-yil 18-iyulda berilgan CD #0006 raqamli kripto-depozitariy litsenziyasiga ega. Uning yagona ta'sischisi Wallet Global Ventures Limited hisoblanadi.",
+      "Kripto-depozitariy litsenziyasi qanday huquqlarni beradi? Depozitariy litsenziyasi kripto-aktivlarni xavfsiz saqlash va hisobini yuritish huquqini beradi. Bu birja yoki do'kon litsenziyasi bo'lmagani sababli to'g'ridan-to'g'ri ayirboshlash va savdo amaliyotlarini o'z ichiga olmaydi.",
+      "Kriptovalyutani qayerda qonuniy sotib olish yoki sotish mumkin? Savdo amaliyotlari uchun NAPP litsenziyasiga ega provayderlar mavjud: ASTERIUM va COINPAY (Binance hamkori) birjalari hamda PAYNET CRYPTO (Voluto) va UNEX PAYMENTS (Unexpay) kripto-do'konlari.",
+      "UzNEX orqali operatsiyalarni amalga oshirsa bo'ladimi? Yo'q, UzNEX birjasi faoliyat ko'rsatmaydi. Regulyator ma'lumotlariga ko'ra, «KOBEA GROUP» litsenziyasi 2026-yilning may oyida bekor qilingan va birja yopilgan.",
+      "Qaysi kripto-do'konlarning litsenziyalari to'xtatilgan? NAPP reyestriga ko'ra, CRYPTOCORP (CS #0007), C-CASH (CS #0008) va T-FIRM (CS #0009) litsenziyalari 2026-yil 1-oktabrdan 6 oyga, CRYPTO MAGNAT (CS #0016) litsenziyasi esa 2026-yil 1-sentabrdan 6 oyga to'xtatilgan.",
+      "Aktivlarni so'mga qanday qilib xavfsiz o'tkazish kerak? Kriptovalyutani NAPP reyestridagi rasmiy birjaga, masalan hamkorimiz Asterium platformasiga yoki faoliyat yuritayotgan litsenziyali kripto-do'konga o'tkazib, so'mni bank kartangizga xavfsiz qabul qiling.",
+      "Eng yangi ayirboshlash kurslarini qayerdan bilsa bo'ladi? Litsenziyali platformalardagi amaldagi takliflar va kurslarni cryptoosh.uz/kurs sahifamizda solishtirishingiz mumkin."
+    ],
+    "take": "Wallet in Telegram O'zbekistonda depozitariy litsenziyasiga ega, ya'ni aktivlarni saqlash uchun qonuniy. Savdo va so'mga chiqish operatsiyalarini esa Asterium kabi litsenziyali birjalar yoki rasmiy do'konlar orqali bajaring, kurslarni esa cryptoosh.uz/kurs sahifasida tekshiring."
+  },
+  "ru": {
+    "title": "Легален ли Wallet in Telegram в Узбекистане: статус и правила",
+    "summary": "Какой статус имеет Wallet in Telegram в реестре НАПП, что разрешает лицензия депозитария и как безопасно менять криптоактивы в Узбекистане.",
+    "body": [
+      "Легален ли сервис Wallet in Telegram в Узбекистане? Сервис, встроенный в мессенджер Telegram, имеет официальное юридическое присутствие в Узбекистане и регулируется со стороны НАПП.",
+      "Какая лицензия есть у Wallet in Telegram? Согласно электронному реестру НАПП, ООО «TGHAMYON» (Wallet in Telegram) владеет действующей лицензией крипто-депозитария CD #0006 от 18 июля 2025 года. Ее учредитель — Wallet Global Ventures Limited.",
+      "Что разрешает лицензия крипто-депозитария? Лицензия депозитария дает право вести учет и хранение криптоактивов клиентов. При этом она не заменяет лицензию криптобиржи или криптомагазина и не позволяет вести прямые обменные торговые операции с сумами.",
+      "Где разрешено законно покупать и продавать криптовалюту? Торговые операции разрешены через провайдеров с действующей лицензией НАПП: криптобиржи ASTERIUM и COINPAY (партнер Binance), а также криптомагазины PAYNET CRYPTO (Voluto) и UNEX PAYMENTS (Unexpay).",
+      "Можно ли совершать сделки через UzNEX? Нет, биржа UzNEX закрыта. Лицензия ее оператора «KOBEA GROUP» была аннулирована НАПП в мае 2026 года.",
+      "У каких криптомагазинов приостановлены лицензии? По данным реестра НАПП, лицензии CRYPTOCORP (CS #0007), C-CASH (CS #0008) и T-FIRM (CS #0009) приостановлены на шесть месяцев с 1 октября 2026 года, а у CRYPTO MAGNAT (CS #0016) — с 1 сентября 2026 года.",
+      "Как безопасно вывести средства в сумы? Переведите монеты на лицензированную биржу, например к нашему партнеру Asterium, либо в активный легальный криптомагазин, чтобы без риска получить сумы на банковскую карту.",
+      "Где проверять актуальные обменные курсы? Действующие котировки лицензированных провайдеров всегда можно отслеживать на странице cryptoosh.uz/kurs."
+    ],
+    "take": "Wallet in Telegram имеет в Узбекистане лицензию депозитария для хранения активов. Для покупки и вывода в сумы пользуйтесь лицензированными биржами вроде Asterium или официальными криптомагазинами, а курсы отслеживайте на cryptoosh.uz/kurs."
+  },
+  "en": {
+    "title": "Is Wallet in Telegram Legal in Uzbekistan: License and Rules",
+    "summary": "Regulatory status of Wallet in Telegram in Uzbekistan, crypto depository scope under NAPP, and how to exchange digital assets legally.",
+    "body": [
+      "Is Wallet in Telegram legal in Uzbekistan? The service operating inside Telegram messenger has an official legal entity in the country regulated by NAPP.",
+      "What license does Wallet in Telegram hold? According to the NAPP electronic register, LLC «TGHAMYON» (Wallet in Telegram) holds active crypto depository license CD #0006 issued on July 18, 2025, owned by Wallet Global Ventures Limited.",
+      "What rights does a crypto depository license grant? A depository license authorizes the custody, storage, and accounting of crypto assets. It does not act as an exchange or crypto shop license, so it does not cover direct fiat exchange trading.",
+      "Where can you legally buy and sell crypto? Trading operations must be routed through licensed providers: crypto exchanges like ASTERIUM and COINPAY (Binance partner), or licensed crypto shops such as PAYNET CRYPTO (Voluto) and UNEX PAYMENTS (Unexpay).",
+      "Can you execute transactions via UzNEX? No, UzNEX is closed. The license of its operating entity «KOBEA GROUP» was annulled by the regulator in May 2026.",
+      "Which crypto shops have suspended licenses? According to the NAPP registry, licenses for CRYPTOCORP (CS #0007), C-CASH (CS #0008), and T-FIRM (CS #0009) were suspended for six months from October 1, 2026, while CRYPTO MAGNAT (CS #0016) was suspended from September 1, 2026.",
+      "How can you safely convert assets to local sum bank cards? Deposit your assets with a licensed provider, such as our partner Asterium exchange or an active verified crypto shop, to receive sums safely on your card.",
+      "Where can you check verified exchange rates? Real-time provider pricing and spreads can be compared directly on our cryptoosh.uz/kurs page."
+    ],
+    "take": "Wallet in Telegram holds an official NAPP crypto depository license for custody in Uzbekistan. For buying, selling, or cashing out to Uzbek sum, rely on licensed platforms like Asterium or regulated crypto shops, and monitor rates on cryptoosh.uz/kurs."
+  }
+}

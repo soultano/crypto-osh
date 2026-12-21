@@ -21,6 +21,24 @@
     "title": "USDT to UZS & Bitcoin Price in Som Today",
     "description": "Live USDT to UZS and Bitcoin prices in Uzbek som. Check licensed exchange rates in Uzbekistan, instant currency converter and CBU official rates."
   },
+  "en/kurs/usdt/1000": {
+    "reason": "GSC: pos 10.5 on conversion queries; optimize title and meta description for SERP display.",
+    "since": "2026-12-21",
+    "title": "1000 USDT to UZS: Convert Tether to Uzbek Som",
+    "description": "Convert 1000 USDT to UZS at live exchange rates in Uzbekistan. Check licensed crypto shop prices, bank card rates and instant calculator."
+  },
+  "en/news/2026-10-16-illegal-p2p-crypto-trading-uzbekistan": {
+    "reason": "GSC: pos 19.3 with 3 impressions; sharpen snippet around legal risks to gain clicks.",
+    "since": "2026-12-21",
+    "title": "Illegal P2P Crypto Trading in Uzbekistan: Penalties",
+    "description": "Penalties and legal liability for illegal P2P crypto trading in Uzbekistan: Article 155-4 penalties, arrest risks and safe licensed trading rules."
+  },
+  "en/news/2026-11-03-usdt-qanday-sotib-olinadi": {
+    "reason": "GSC: pos 7 with 2 impressions and 0% CTR; target buy usdt in uzbekistan search intent.",
+    "since": "2026-12-21",
+    "title": "How to Buy USDT in Uzbekistan Legally: Step-by-Step",
+    "description": "Learn how to buy USDT legally in Uzbekistan through licensed crypto shops and exchanges. Step-by-step verification, payment methods and NAPP rules."
+  },
   "en/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs": {
     "reason": "Audit: shortened title from 83 to 50 characters to prevent SERP truncation.",
     "since": "2026-12-18",
@@ -211,6 +229,12 @@
     "title": "Штрафы и аресты за нелегальный P2P-обмен в Узбекистане",
     "description": "Ответственность за нелегальный обмен криптовалюты и P2P в Узбекистане: статьи КоАО и УК, реальные дела и как безопасно работать по закону."
   },
+  "ru/news/2026-11-03-usdt-qanday-sotib-olinadi": {
+    "reason": "GSC: pos 7 with 2 impressions and 0% CTR; target купить usdt узбекистан intent.",
+    "since": "2026-12-21",
+    "title": "Как купить USDT в Узбекистане законно: инструкция",
+    "description": "Пошаговая инструкция по покупке USDT в Узбекистане через лицензированные крипто-магазины и биржи. Оплата картами Uzcard и Humo, комиссии и правила."
+  },
   "ru/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs": {
     "reason": "Аудит: заголовок сокращен с 89 до 44 знаков для предотвращения обрезки в Google.",
     "since": "2026-12-18",
@@ -379,6 +403,12 @@
     "reason": "Audit: description 192 belgidan 130 belgiga qisqartirildi, qidiruv tizimlari qirqib tashlamaydi.",
     "since": "2026-12-08",
     "description": "O'zbekiston treyderlari va web3 dasturchilari hamjamiyati: osh ustidagi jonli uchrashuvlar, networking va biznes uchun tadbirlar."
+  },
+  "uz/business": {
+    "reason": "Analytics: 0% engagement on 5 direct sessions; clarify business services and legal requirements.",
+    "since": "2026-12-21",
+    "title": "O'zbekistonda kripto biznes va Web3 loyihalar",
+    "description": "O'zbekistonda kriptovalyuta biznesini yo'lga qo'yish: litsenziyalash, qonuniy talablar, soliq imtiyozlari va Crypto Osh biznes hamjamiyati."
   },
   "uz/community": {
     "reason": "Audit: title 74 simvol, Google kesadi; ma'no va narx saqlandi",

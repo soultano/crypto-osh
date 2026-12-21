@@ -429,5 +429,50 @@
       "clicks": 17,
       "impressions": 110
     }
+  },
+  {
+    "date": "2026-12-21",
+    "changes": [
+      "override en/news/2026-11-03-usdt-qanday-sotib-olinadi: How to Buy USDT in Uzbekistan Legally: Step-by-Step",
+      "override ru/news/2026-11-03-usdt-qanday-sotib-olinadi: Как купить USDT в Узбекистане законно: инструкция",
+      "override en/news/2026-10-16-illegal-p2p-crypto-trading-uzbekistan: Illegal P2P Crypto Trading in Uzbekistan: Penalties",
+      "override uz/business: O'zbekistonda kripto biznes va Web3 loyihalar",
+      "override en/kurs/usdt/1000: 1000 USDT to UZS: Convert Tether to Uzbek Som",
+      "new guide 2026-12-21-telegram-wallet-ozbekistonda-qonuniymi for \"telegram wallet o'zbekistonda qonuniymi\""
+    ],
+    "articles": [
+      "2026-12-21-telegram-wallet-ozbekistonda-qonuniymi"
+    ],
+    "totals": {
+      "clicks": 17,
+      "impressions": 113
+    },
+    "pages": {
+      "en/news/2026-11-03-usdt-qanday-sotib-olinadi": {
+        "clicks": 0,
+        "impressions": 2,
+        "position": 7
+      },
+      "ru/news/2026-11-03-usdt-qanday-sotib-olinadi": {
+        "clicks": 0,
+        "impressions": 2,
+        "position": 7
+      },
+      "en/news/2026-10-16-illegal-p2p-crypto-trading-uzbekistan": {
+        "clicks": 0,
+        "impressions": 3,
+        "position": 19.3
+      },
+      "uz/business": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 4
+      },
+      "en/kurs/usdt/1000": {
+        "clicks": 0,
+        "impressions": 2,
+        "position": 10.5
+      }
+    }
   }
 ]
