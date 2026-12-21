@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-21-kyrgyzstan-halts-firm-over-eu-crypto-sanctions",
+  "date": "2026-12-21T07:43:59+05:00",
+  "tags": [
+    "kyrgyzstan",
+    "sanctions",
+    "regulation"
+  ],
+  "sources": [
+    {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/20/qirgizistonda-ei-sanktsiyalari-royxatiga-kiritilgan-kompaniya-faoliyati-toxtatildi-65701"
+    }
+  ],
+  "uz": {
+    "title": "Qirg'izistonda YEI sanksiyasidagi kompaniya yopildi",
+    "summary": "Qirg'izistonda Yevropa Ittifoqi sanksiyalari ro'yxatiga kiritilgan kompaniya o'z faoliyatini to'xtatdi. YEI ushbu davlatga nisbatan ilk bor kriptoaktivlar orqali sanksiyalarni chetlab o'tishga qarshi mexanizmni ishga tushirdi.",
+    "body": [
+      "Qirg'izistonda Yevropa Ittifoqining sanksiyalar ro'yxatiga tushgan kompaniya faoliyati to'xtatildi. Bu haqda Kun.uz xabar berdi.",
+      "Yevropa Ittifoqi Qirg'izistonga nisbatan ilk bor kriptoaktivlar orqali sanksiyalarni chetlab o'tishga qarshi choralarni qo'lladi. Ushbu mexanizm blokcheyn va raqamli aktivlar yordamida xalqaro cheklovlarni aylanib o'tish holatlariga to'sqinlik qilish uchun joriy etilgan.",
+      "Faoliyati to'xtatilgan tashkilot nomi va uning hisoblaridan o'tgan mablag' hajmi hozircha ochiqlanmadi."
+    ],
+    "take": "Markaziy Osiyodagi kripto operatsiyalari xalqaro nazorat ostiga tushmoqda. O'zbekistonda xatarlardan xoli bo'lish uchun faqat Istiqbolli loyihalar milliy agentligi litsenziyasiga ega mahalliy provayderlar orqali savdo qiling. Provayderning qonuniy maqomini ILMA rasmiy reyestridan tekshirib olishingiz mumkin."
+  },
+  "ru": {
+    "title": "В Кыргызстане закрыли компанию из-за санкций ЕС",
+    "summary": "В Кыргызстане остановили работу компании из санкционного списка ЕС. Евросоюз впервые применил в этой стране механизм против обхода ограничений через криптоактивы.",
+    "body": [
+      "В Кыргызстане прекратила работу компания, которая попала под санкции Европейского союза. Об этом сообщает Kun.uz.",
+      "Евросоюз впервые применил к Кыргызстану специальный механизм против обхода санкций через криптоактивы. Меры направлены на блокировку каналов, где цифровую валюту используют для обхода ограничений.",
+      "Название компании и объем прошедших через нее криптоактивов в официальных сообщениях не раскрывают."
+    ],
+    "take": "Контроль за криптовалютными операциями в Центральной Азии ужесточается. Чтобы защитить свои деньги в Узбекистане, покупайте и продавайте крипту только через сервисы с лицензией НАПП. Проверить статус любой площадки можно в открытом реестре агентства."
+  },
+  "en": {
+    "title": "Kyrgyzstan halts firm over EU crypto sanctions",
+    "summary": "A company on the EU sanctions list has halted operations in Kyrgyzstan. The European Union used its mechanism against sanctions evasion via crypto assets in the country for the first time.",
+    "body": [
+      "A company listed under European Union sanctions has ceased operations in Kyrgyzstan. The move follows enforcement actions reported by Kun.uz.",
+      "The European Union applied its mechanism to counter sanctions evasion through crypto assets in Kyrgyzstan for the first time. The measure targets the use of digital currencies to bypass trade and financial restrictions.",
+      "The name of the company and the turnover volume of its crypto operations have not been made public."
+    ],
+    "take": "Scrutiny of crypto transactions across Central Asia is growing. To avoid regulatory trouble in Uzbekistan, trade crypto only through local providers licensed by NAPP. You can check any platform's legal status directly in the agency's official registry."
+  }
+}
