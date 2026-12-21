@@ -1,0 +1,998 @@
+{
+ "property": "561607695",
+ "current": {
+  "startDate": "2026-12-14",
+  "endDate": "2026-12-20"
+ },
+ "previous": {
+  "startDate": "2026-12-07",
+  "endDate": "2026-12-13"
+ },
+ "total": {
+  "key": "total",
+  "sessions": 101,
+  "users": 68,
+  "newUsers": 60,
+  "views": 175,
+  "engagement": 0.5346534653465347,
+  "seconds": 131.8352690990099
+ },
+ "totalPrev": {
+  "key": "total",
+  "sessions": 133,
+  "users": 93,
+  "newUsers": 87,
+  "views": 204,
+  "engagement": 0.3157894736842105,
+  "seconds": 94.04599112030074
+ },
+ "daily": [
+  {
+   "key": "20261109",
+   "sessions": 19,
+   "users": 14,
+   "newUsers": 10,
+   "views": 30,
+   "engagement": 0.47368421052631576,
+   "seconds": 122.05519678947367
+  },
+  {
+   "key": "20261110",
+   "sessions": 15,
+   "users": 10,
+   "newUsers": 9,
+   "views": 19,
+   "engagement": 0.3333333333333333,
+   "seconds": 98.23515126666666
+  },
+  {
+   "key": "20261111",
+   "sessions": 7,
+   "users": 3,
+   "newUsers": 1,
+   "views": 7,
+   "engagement": 0.14285714285714285,
+   "seconds": 2.833005714285714
+  },
+  {
+   "key": "20261112",
+   "sessions": 6,
+   "users": 5,
+   "newUsers": 4,
+   "views": 9,
+   "engagement": 0.5,
+   "seconds": 35.975121666666666
+  },
+  {
+   "key": "20261113",
+   "sessions": 7,
+   "users": 5,
+   "newUsers": 5,
+   "views": 7,
+   "engagement": 0.42857142857142855,
+   "seconds": 43.62883014285715
+  },
+  {
+   "key": "20261114",
+   "sessions": 2,
+   "users": 1,
+   "newUsers": 1,
+   "views": 2,
+   "engagement": 0,
+   "seconds": 0
+  },
+  {
+   "key": "20261115",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 1,
+   "engagement": 0,
+   "seconds": 0
+  },
+  {
+   "key": "20261116",
+   "sessions": 10,
+   "users": 6,
+   "newUsers": 5,
+   "views": 22,
+   "engagement": 0.4,
+   "seconds": 150.8739277
+  },
+  {
+   "key": "20261117",
+   "sessions": 5,
+   "users": 3,
+   "newUsers": 2,
+   "views": 9,
+   "engagement": 0.4,
+   "seconds": 273.5131986
+  },
+  {
+   "key": "20261118",
+   "sessions": 13,
+   "users": 8,
+   "newUsers": 6,
+   "views": 19,
+   "engagement": 0.5384615384615384,
+   "seconds": 198.88929615384615
+  },
+  {
+   "key": "20261119",
+   "sessions": 7,
+   "users": 6,
+   "newUsers": 4,
+   "views": 10,
+   "engagement": 0.5714285714285714,
+   "seconds": 150.87402285714285
+  },
+  {
+   "key": "20261120",
+   "sessions": 3,
+   "users": 1,
+   "newUsers": 1,
+   "views": 4,
+   "engagement": 0.3333333333333333,
+   "seconds": 26.883646
+  },
+  {
+   "key": "20261121",
+   "sessions": 9,
+   "users": 7,
+   "newUsers": 7,
+   "views": 12,
+   "engagement": 0.5555555555555556,
+   "seconds": 37.77946577777778
+  },
+  {
+   "key": "20261122",
+   "sessions": 3,
+   "users": 1,
+   "newUsers": 1,
+   "views": 3,
+   "engagement": 0,
+   "seconds": 0
+  },
+  {
+   "key": "20261123",
+   "sessions": 12,
+   "users": 7,
+   "newUsers": 5,
+   "views": 23,
+   "engagement": 0.4166666666666667,
+   "seconds": 188.02883016666667
+  },
+  {
+   "key": "20261124",
+   "sessions": 15,
+   "users": 9,
+   "newUsers": 6,
+   "views": 25,
+   "engagement": 0.3333333333333333,
+   "seconds": 77.64118433333333
+  },
+  {
+   "key": "20261125",
+   "sessions": 5,
+   "users": 2,
+   "newUsers": 1,
+   "views": 5,
+   "engagement": 0.2,
+   "seconds": 3.2440008
+  },
+  {
+   "key": "20261126",
+   "sessions": 6,
+   "users": 2,
+   "newUsers": 1,
+   "views": 8,
+   "engagement": 0.3333333333333333,
+   "seconds": 13.448053333333334
+  },
+  {
+   "key": "20261127",
+   "sessions": 10,
+   "users": 9,
+   "newUsers": 9,
+   "views": 10,
+   "engagement": 0,
+   "seconds": 1.2108731000000001
+  },
+  {
+   "key": "20261128",
+   "sessions": 2,
+   "users": 2,
+   "newUsers": 2,
+   "views": 3,
+   "engagement": 0.5,
+   "seconds": 6.374748
+  },
+  {
+   "key": "20261129",
+   "sessions": 4,
+   "users": 2,
+   "newUsers": 1,
+   "views": 7,
+   "engagement": 0.5,
+   "seconds": 141.10612675
+  },
+  {
+   "key": "20261130",
+   "sessions": 7,
+   "users": 6,
+   "newUsers": 6,
+   "views": 19,
+   "engagement": 0.7142857142857143,
+   "seconds": 377.6039884285714
+  },
+  {
+   "key": "20261201",
+   "sessions": 12,
+   "users": 10,
+   "newUsers": 10,
+   "views": 39,
+   "engagement": 0.5,
+   "seconds": 131.08798941666666
+  },
+  {
+   "key": "20261202",
+   "sessions": 9,
+   "users": 8,
+   "newUsers": 8,
+   "views": 13,
+   "engagement": 0.5555555555555556,
+   "seconds": 191.38143266666665
+  },
+  {
+   "key": "20261203",
+   "sessions": 11,
+   "users": 9,
+   "newUsers": 7,
+   "views": 14,
+   "engagement": 0.45454545454545453,
+   "seconds": 69.85972545454545
+  },
+  {
+   "key": "20261204",
+   "sessions": 11,
+   "users": 9,
+   "newUsers": 7,
+   "views": 19,
+   "engagement": 0.6363636363636364,
+   "seconds": 212.2350368181818
+  },
+  {
+   "key": "20261205",
+   "sessions": 14,
+   "users": 9,
+   "newUsers": 8,
+   "views": 23,
+   "engagement": 0.2857142857142857,
+   "seconds": 55.32986657142857
+  },
+  {
+   "key": "20261206",
+   "sessions": 8,
+   "users": 6,
+   "newUsers": 5,
+   "views": 10,
+   "engagement": 0.625,
+   "seconds": 229.520674625
+  },
+  {
+   "key": "20261207",
+   "sessions": 13,
+   "users": 9,
+   "newUsers": 6,
+   "views": 17,
+   "engagement": 0.38461538461538464,
+   "seconds": 271.85816946153847
+  },
+  {
+   "key": "20261208",
+   "sessions": 11,
+   "users": 9,
+   "newUsers": 7,
+   "views": 19,
+   "engagement": 0.36363636363636365,
+   "seconds": 233.34613318181817
+  },
+  {
+   "key": "20261209",
+   "sessions": 10,
+   "users": 7,
+   "newUsers": 6,
+   "views": 20,
+   "engagement": 0.4,
+   "seconds": 178.1429901
+  },
+  {
+   "key": "20261210",
+   "sessions": 16,
+   "users": 9,
+   "newUsers": 7,
+   "views": 45,
+   "engagement": 0.5625,
+   "seconds": 69.933359
+  },
+  {
+   "key": "20261211",
+   "sessions": 60,
+   "users": 51,
+   "newUsers": 48,
+   "views": 58,
+   "engagement": 0.16666666666666666,
+   "seconds": 19.4488548
+  },
+  {
+   "key": "20261212",
+   "sessions": 16,
+   "users": 12,
+   "newUsers": 10,
+   "views": 28,
+   "engagement": 0.375,
+   "seconds": 42.297160125
+  },
+  {
+   "key": "20261213",
+   "sessions": 8,
+   "users": 6,
+   "newUsers": 3,
+   "views": 17,
+   "engagement": 0.625,
+   "seconds": 207.887957
+  },
+  {
+   "key": "20261214",
+   "sessions": 19,
+   "users": 15,
+   "newUsers": 12,
+   "views": 36,
+   "engagement": 0.7368421052631579,
+   "seconds": 181.27517315789473
+  },
+  {
+   "key": "20261215",
+   "sessions": 20,
+   "users": 13,
+   "newUsers": 10,
+   "views": 30,
+   "engagement": 0.45,
+   "seconds": 124.38083375000001
+  },
+  {
+   "key": "20261216",
+   "sessions": 7,
+   "users": 4,
+   "newUsers": 4,
+   "views": 13,
+   "engagement": 0.2857142857142857,
+   "seconds": 267.4714271428571
+  },
+  {
+   "key": "20261217",
+   "sessions": 9,
+   "users": 7,
+   "newUsers": 6,
+   "views": 12,
+   "engagement": 0.4444444444444444,
+   "seconds": 119.89891744444445
+  },
+  {
+   "key": "20261218",
+   "sessions": 26,
+   "users": 18,
+   "newUsers": 13,
+   "views": 42,
+   "engagement": 0.5,
+   "seconds": 104.41210861538462
+  },
+  {
+   "key": "20261219",
+   "sessions": 11,
+   "users": 10,
+   "newUsers": 8,
+   "views": 13,
+   "engagement": 0.5454545454545454,
+   "seconds": 31.659723909090914
+  },
+  {
+   "key": "20261220",
+   "sessions": 9,
+   "users": 8,
+   "newUsers": 7,
+   "views": 29,
+   "engagement": 0.6666666666666666,
+   "seconds": 152.12835333333334
+  }
+ ],
+ "channels": [
+  {
+   "key": "Organic Social",
+   "sessions": 41,
+   "users": 33,
+   "newUsers": 27,
+   "views": 76,
+   "engagement": 0.5609756097560976,
+   "seconds": 56.51228436585366
+  },
+  {
+   "key": "AI Assistant",
+   "sessions": 34,
+   "users": 17,
+   "newUsers": 15,
+   "views": 65,
+   "engagement": 0.5588235294117647,
+   "seconds": 255.33712388235296
+  },
+  {
+   "key": "Direct",
+   "sessions": 16,
+   "users": 11,
+   "newUsers": 10,
+   "views": 18,
+   "engagement": 0.25,
+   "seconds": 63.68043875
+  },
+  {
+   "key": "Organic Search",
+   "sessions": 10,
+   "users": 8,
+   "newUsers": 8,
+   "views": 16,
+   "engagement": 0.8,
+   "seconds": 129.8009288
+  }
+ ],
+ "channelsPrev": [
+  {
+   "key": "Direct",
+   "sessions": 70,
+   "users": 58,
+   "newUsers": 55,
+   "views": 79,
+   "engagement": 0.14285714285714285,
+   "seconds": 55.690743471428576
+  },
+  {
+   "key": "AI Assistant",
+   "sessions": 25,
+   "users": 9,
+   "newUsers": 8,
+   "views": 48,
+   "engagement": 0.56,
+   "seconds": 172.86153532
+  },
+  {
+   "key": "Organic Social",
+   "sessions": 24,
+   "users": 19,
+   "newUsers": 18,
+   "views": 47,
+   "engagement": 0.5,
+   "seconds": 42.0216895
+  },
+  {
+   "key": "Organic Search",
+   "sessions": 13,
+   "users": 7,
+   "newUsers": 6,
+   "views": 29,
+   "engagement": 0.46153846153846156,
+   "seconds": 170.01228107692307
+  },
+  {
+   "key": "Unassigned",
+   "sessions": 2,
+   "users": 2,
+   "newUsers": 0,
+   "views": 1,
+   "engagement": 0.5,
+   "seconds": 534.7730955
+  }
+ ],
+ "sources": [
+  {
+   "key": "telegram / social",
+   "sessions": 41,
+   "users": 33,
+   "newUsers": 27,
+   "views": 76,
+   "engagement": 0.5609756097560976,
+   "seconds": 56.51228436585366
+  },
+  {
+   "key": "chatgpt.com / ai-assistant",
+   "sessions": 34,
+   "users": 17,
+   "newUsers": 15,
+   "views": 65,
+   "engagement": 0.5588235294117647,
+   "seconds": 255.33712388235296
+  },
+  {
+   "key": "(direct) / (none)",
+   "sessions": 16,
+   "users": 11,
+   "newUsers": 10,
+   "views": 18,
+   "engagement": 0.25,
+   "seconds": 63.68043875
+  },
+  {
+   "key": "google / organic",
+   "sessions": 9,
+   "users": 7,
+   "newUsers": 7,
+   "views": 14,
+   "engagement": 0.7777777777777778,
+   "seconds": 141.50745722222223
+  },
+  {
+   "key": "bing / organic",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 2,
+   "engagement": 1,
+   "seconds": 24.442173
+  }
+ ],
+ "landings": [
+  {
+   "key": "/uz/news/2026-12-18-litsenziyali-kripto-dokonlar-royxati",
+   "sessions": 15,
+   "users": 15,
+   "newUsers": 13,
+   "views": 18,
+   "engagement": 0.5333333333333333,
+   "seconds": 46.81278773333334
+  },
+  {
+   "key": "/ru",
+   "sessions": 14,
+   "users": 7,
+   "newUsers": 5,
+   "views": 26,
+   "engagement": 0.35714285714285715,
+   "seconds": 151.1781365714286
+  },
+  {
+   "key": "/uz/kurs",
+   "sessions": 12,
+   "users": 11,
+   "newUsers": 8,
+   "views": 25,
+   "engagement": 0.75,
+   "seconds": 63.769017
+  },
+  {
+   "key": "/ru/kurs",
+   "sessions": 9,
+   "users": 2,
+   "newUsers": 1,
+   "views": 12,
+   "engagement": 0.4444444444444444,
+   "seconds": 112.21204966666666
+  },
+  {
+   "key": "/en",
+   "sessions": 7,
+   "users": 7,
+   "newUsers": 7,
+   "views": 12,
+   "engagement": 0.7142857142857143,
+   "seconds": 149.281786
+  },
+  {
+   "key": "/uz/news/2026-12-20-napp-grants-crypto-exchange-license-to-t-firm",
+   "sessions": 6,
+   "users": 5,
+   "newUsers": 4,
+   "views": 25,
+   "engagement": 0.6666666666666666,
+   "seconds": 126.74441933333333
+  },
+  {
+   "key": "/uz",
+   "sessions": 4,
+   "users": 3,
+   "newUsers": 3,
+   "views": 5,
+   "engagement": 0.25,
+   "seconds": 2.929406
+  },
+  {
+   "key": "(not set)",
+   "sessions": 3,
+   "users": 1,
+   "newUsers": 0,
+   "views": 0,
+   "engagement": 0,
+   "seconds": 0
+  },
+  {
+   "key": "/en/news/2026-12-08-usdt-qanday-sotiladi-kartaga",
+   "sessions": 3,
+   "users": 3,
+   "newUsers": 3,
+   "views": 4,
+   "engagement": 0.3333333333333333,
+   "seconds": 40.90926033333333
+  },
+  {
+   "key": "/ru/news",
+   "sessions": 3,
+   "users": 2,
+   "newUsers": 1,
+   "views": 5,
+   "engagement": 0.6666666666666666,
+   "seconds": 131.67644666666666
+  },
+  {
+   "key": "/ru/news/2026-12-09-binance-ozbekistonda-ishlaydimi-qonuniymi",
+   "sessions": 3,
+   "users": 1,
+   "newUsers": 0,
+   "views": 4,
+   "engagement": 0.3333333333333333,
+   "seconds": 66.00857066666667
+  },
+  {
+   "key": "/uz/news/2026-12-10-asterium-tokens-uzbek-equities-mirasmanda",
+   "sessions": 3,
+   "users": 3,
+   "newUsers": 2,
+   "views": 3,
+   "engagement": 0.6666666666666666,
+   "seconds": 420.55706533333336
+  },
+  {
+   "key": "/uz/news/2026-12-18-tashkent-resident-illegal-crypto-trades",
+   "sessions": 3,
+   "users": 2,
+   "newUsers": 2,
+   "views": 4,
+   "engagement": 0.3333333333333333,
+   "seconds": 14.178054333333334
+  },
+  {
+   "key": "/en/community",
+   "sessions": 2,
+   "users": 2,
+   "newUsers": 1,
+   "views": 3,
+   "engagement": 0.5,
+   "seconds": 99.66307850000001
+  },
+  {
+   "key": "/en/kurs/ton",
+   "sessions": 2,
+   "users": 2,
+   "newUsers": 2,
+   "views": 5,
+   "engagement": 1,
+   "seconds": 311.1527135
+  },
+  {
+   "key": "/ru/kurs/ton",
+   "sessions": 2,
+   "users": 2,
+   "newUsers": 1,
+   "views": 9,
+   "engagement": 0.5,
+   "seconds": 912.3498725
+  },
+  {
+   "key": "/uz/kurs/ton",
+   "sessions": 2,
+   "users": 2,
+   "newUsers": 2,
+   "views": 3,
+   "engagement": 1,
+   "seconds": 29.7574455
+  },
+  {
+   "key": "/en/kurs",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 1,
+   "engagement": 1,
+   "seconds": 346.478344
+  },
+  {
+   "key": "/en/news/2026-12-15-o-zbekistonda-kriptovalyuta-savdosi",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 1,
+   "engagement": 0,
+   "seconds": 9.486706
+  },
+  {
+   "key": "/en/news/2026-12-16-usdt-kursi-somda",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 1,
+   "engagement": 0,
+   "seconds": 0
+  }
+ ],
+ "countries": [
+  {
+   "key": "Uzbekistan",
+   "sessions": 90,
+   "users": 58,
+   "newUsers": 50,
+   "views": 161,
+   "engagement": 0.5555555555555556,
+   "seconds": 141.9245463
+  },
+  {
+   "key": "France",
+   "sessions": 2,
+   "users": 2,
+   "newUsers": 2,
+   "views": 2,
+   "engagement": 0,
+   "seconds": 0
+  },
+  {
+   "key": "(not set)",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 1,
+   "engagement": 1,
+   "seconds": 377.152227
+  },
+  {
+   "key": "Canada",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 1,
+   "engagement": 0,
+   "seconds": 0
+  },
+  {
+   "key": "Finland",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 1,
+   "engagement": 0,
+   "seconds": 0
+  },
+  {
+   "key": "Hungary",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 2,
+   "engagement": 1,
+   "seconds": 11.717624
+  },
+  {
+   "key": "Kyrgyzstan",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 1,
+   "engagement": 0,
+   "seconds": 0
+  },
+  {
+   "key": "South Korea",
+   "sessions": 1,
+   "users": 0,
+   "newUsers": 0,
+   "views": 1,
+   "engagement": 0,
+   "seconds": 0
+  },
+  {
+   "key": "Ukraine",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 3,
+   "engagement": 1,
+   "seconds": 124.373407
+  },
+  {
+   "key": "United Kingdom",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 1,
+   "engagement": 1,
+   "seconds": 28.909754
+  }
+ ],
+ "cities": [
+  {
+   "key": "Tashkent",
+   "sessions": 75,
+   "users": 47,
+   "newUsers": 40,
+   "views": 131,
+   "engagement": 0.5733333333333334,
+   "seconds": 161.68741705333335
+  },
+  {
+   "key": "Samarkand",
+   "sessions": 10,
+   "users": 8,
+   "newUsers": 7,
+   "views": 23,
+   "engagement": 0.4,
+   "seconds": 48.040971
+  },
+  {
+   "key": "(not set)",
+   "sessions": 5,
+   "users": 5,
+   "newUsers": 5,
+   "views": 6,
+   "engagement": 0.6,
+   "seconds": 86.9191546
+  },
+  {
+   "key": "Andijan",
+   "sessions": 2,
+   "users": 1,
+   "newUsers": 1,
+   "views": 1,
+   "engagement": 0.5,
+   "seconds": 22.943801
+  },
+  {
+   "key": "Bishkek",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 1,
+   "engagement": 0,
+   "seconds": 0
+  },
+  {
+   "key": "Fergana",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 0,
+   "views": 1,
+   "engagement": 1,
+   "seconds": 46.58296
+  },
+  {
+   "key": "Helsinki",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 1,
+   "engagement": 0,
+   "seconds": 0
+  },
+  {
+   "key": "Jinju-si",
+   "sessions": 1,
+   "users": 0,
+   "newUsers": 0,
+   "views": 1,
+   "engagement": 0,
+   "seconds": 0
+  },
+  {
+   "key": "Lviv",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 3,
+   "engagement": 1,
+   "seconds": 124.373407
+  },
+  {
+   "key": "Parkent",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 0,
+   "views": 1,
+   "engagement": 0,
+   "seconds": 7.606536
+  }
+ ],
+ "languages": [
+  {
+   "key": "Russian",
+   "sessions": 67,
+   "users": 36,
+   "newUsers": 31,
+   "views": 117,
+   "engagement": 0.5074626865671642,
+   "seconds": 138.11778607462688
+  },
+  {
+   "key": "Uzbek",
+   "sessions": 18,
+   "users": 17,
+   "newUsers": 16,
+   "views": 26,
+   "engagement": 0.5555555555555556,
+   "seconds": 149.68997377777777
+  },
+  {
+   "key": "English",
+   "sessions": 12,
+   "users": 11,
+   "newUsers": 9,
+   "views": 25,
+   "engagement": 0.5833333333333334,
+   "seconds": 100.17084991666667
+  },
+  {
+   "key": "Arabic",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 1,
+   "engagement": 1,
+   "seconds": 28.909754
+  },
+  {
+   "key": "German",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 1,
+   "engagement": 0,
+   "seconds": 0
+  },
+  {
+   "key": "Hebrew",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 2,
+   "engagement": 1,
+   "seconds": 11.717624
+  },
+  {
+   "key": "Ukrainian",
+   "sessions": 1,
+   "users": 1,
+   "newUsers": 1,
+   "views": 3,
+   "engagement": 1,
+   "seconds": 124.373407
+  }
+ ],
+ "devices": [
+  {
+   "key": "mobile",
+   "sessions": 59,
+   "users": 51,
+   "newUsers": 45,
+   "views": 109,
+   "engagement": 0.559322033898305,
+   "seconds": 98.20806403389831
+  },
+  {
+   "key": "desktop",
+   "sessions": 42,
+   "users": 17,
+   "newUsers": 15,
+   "views": 66,
+   "engagement": 0.5,
+   "seconds": 179.07348573809523
+  }
+ ],
+ "gsc": {
+  "clicks": 17,
+  "impressions": 115,
+  "prevClicks": 0,
+  "prevImpressions": 46
+ }
+}
