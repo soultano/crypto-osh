@@ -211,6 +211,12 @@
     "since": "2026-12-07",
     "title": "Блокчейн-эксперты в Telegram, 12 000 сум в месяц"
   },
+  "ru/kurs": {
+    "reason": "High traffic to /ru/kurs (43 views, 23 sessions); optimize title and snippet for crypto rates in UZS.",
+    "since": "2026-12-22",
+    "title": "Курс криптовалют в сумах: цены USDT и биткоина сегодня",
+    "description": "Актуальные курсы биткоина, USDT и TON в узбекских сумах. Онлайн-котировки лицензированных криптомагазинов Узбекистана и калькулятор."
+  },
   "ru/kurs/bitcoin": {
     "reason": "GSC: query 'биткоин в сумах' appeared; sharpened snippet to win top rankings.",
     "since": "2026-12-17",
@@ -364,6 +370,12 @@
     "since": "2026-12-09",
     "description": "Пошаговое руководство по продаже USDT в Узбекистане: вывод сумов на карты Uzcard и Humo, выбор лицензированных провайдеров и риски P2P-сделок."
   },
+  "ru/news/2026-12-09-binance-ozbekistonda-ishlaydimi-qonuniymi": {
+    "reason": "Analytics: 9 views with 0 sec engagement; target 'binance в узбекистане' and provide clear legal context.",
+    "since": "2026-12-22",
+    "title": "Работает ли Binance в Узбекистане: статус и риски",
+    "description": "Законна ли биржа Binance в Узбекистане: блокировка сайта, риски P2P-сделок, позиция НАПП и лицензированные альтернативы для обмена."
+  },
   "ru/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers": {
     "reason": "Аудит: заголовок был 76 знаков. Укорочен до 53 знаков под сниппеты поисковиков.",
     "since": "2026-12-09",
@@ -438,6 +450,12 @@
     "since": "2026-12-19",
     "title": "USDT narxi so'mda bugun: 1 USDT kursi va kalkulyator",
     "description": "USDT kursi so'mda va dollarda real vaqtda yangilanadi. Litsenziyali kripto-do'konlar narxlari, UZS kalkulyatori va qonuniy sotib olish yo'li."
+  },
+  "uz/news/2026-11-03-usdt-qanday-sotib-olinadi": {
+    "reason": "GSC: pos 3.3 with 0% CTR on 4 impressions; optimize for 'usdt sotib olish' query.",
+    "since": "2026-12-22",
+    "title": "USDT sotib olish: O'zbekistonda qonuniy yo'riqnoma",
+    "description": "O'zbekistonda USDT sotib olishning qonuniy yo'llari: litsenziyali kripto-do'konlar, Uzcard va Humo orqali to'lov hamda NAPP qoidalari."
   },
   "uz/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs": {
     "reason": "Audit: sarlavha 104 belgidan 49 belgiga qisqartirildi, qidiruv tizimlari kesib tashlamaydi.",
@@ -592,6 +610,12 @@
     "title": "USDT-ni so'm kartasiga yechish va sotish: 2026 qoidalari",
     "description": "O'zbekistonda USDT-ni so'm kartasiga qonuniy yechib olish va sotish bo'yicha yo'riqnoma: litsenziyalangan provayderlar va P2P xatarlari."
   },
+  "uz/news/2026-12-09-binance-ozbekistonda-ishlaydimi-qonuniymi": {
+    "reason": "Autocomplete: 'binance o zbekistonda'; clarify legality, P2P risks and NAPP requirements.",
+    "since": "2026-12-22",
+    "title": "Binance O'zbekistonda ishlaydimi: maqomi va xavflar",
+    "description": "Binance birjasi O'zbekistonda qonuniymi: bloklanish sabablari, P2P xatarlari, NAPP talablari va xavfsiz litsenziyali muqobillar."
+  },
   "uz/news/2026-12-09-p2p-kripto-ozbekiston-qoidalari": {
     "reason": "Audit: заголовок был 76 символов, сокращен до 53 символов для поисковой выдачи.",
     "since": "2026-12-10",
@@ -643,6 +667,12 @@
     "since": "2026-12-20",
     "title": "Kripto karta O'zbekistonda: qonun va loyihalar",
     "description": "O'zbekistonda kripto kartalar holati: qonunchilik talablari, banklar bilan integratsiya va xavfsiz foydalanish qoidalari."
+  },
+  "uz/news/2026-12-20-napp-grants-crypto-exchange-license-to-t-firm": {
+    "reason": "Analytics: 25 views and 67% engagement on organic social; optimize snippet for search indexing.",
+    "since": "2026-12-22",
+    "title": "T-FIRM birjasiga NAPP litsenziya berdi",
+    "description": "NAPP O'zbekistonda yangi T-FIRM kriptobirjasiga rasmiy litsenziya berdi. Platforma imkoniyatlari, savdo shartlari va qonuniy talablar."
   },
   "uz/people": {
     "reason": "Audit: description 175 belgidan 138 belgiga qisqartirildi.",

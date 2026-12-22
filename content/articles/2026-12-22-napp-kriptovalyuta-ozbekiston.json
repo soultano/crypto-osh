@@ -1,0 +1,62 @@
+{
+  "slug": "2026-12-22-napp-kriptovalyuta-ozbekiston",
+  "date": "2026-12-22T12:03:11+05:00",
+  "tags": [
+    "qollanma",
+    "napp",
+    "qonunchilik",
+    "litsenziya"
+  ],
+  "sources": [
+    {
+      "name": "NAPP rasmiy portali",
+      "url": "https://napp.uz"
+    },
+    {
+      "name": "NAPP elektron reyestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    }
+  ],
+  "uz": {
+    "title": "NAPP va O'zbekistonda kriptovalyuta qoidalari",
+    "summary": "O'zbekistonda NAPP orqali kriptoaktivlar qanday tartibga solinadi? Rasmiy litsenziyalar, reyestr va xavfsiz savdo qoidalari haqida amaliy qo'llanma.",
+    "body": [
+      "NAPP o'zi nima va nima bilan shug'ullanadi? O'zbekiston Respublikasi Istiqbolli loyihalar milliy agentligi (NAPP) mamlakatda kripto-aktivlar aylanmasini tartibga soluvchi yagona davlat organi hisoblanadi.",
+      "Litsenziyaning qanday turlari mavjud? NAPP reyestrida uch asosiy toifa amal qiladi: kripto-birja, kripto-do'kon va kripto-depozitariy.",
+      "Rasmiy litsenziyalarni qayerdan tekshirish mumkin? Barcha faol va to'xtatilgan litsenziyalar napp.uz saytidagi elektron reyestrda ochiq e'lon qilingan.",
+      "Qaysi kompaniyalar litsenziyaga ega? Masalan, Asterium (kripto-birja CE #0006), CoinPay (Binance'ning mahalliy hamkori, CE #0007), Voluto (PAYNET CRYPTO) va Unexpay (UNEX PAYMENTS) kabi xizmatlar mavjud.",
+      "Barcha xorijiy birjalar O'zbekistonda ishlaydimi? Binance, Bybit, OKX kabi global brendlar NAPP reyestrida yo'q, shuning uchun ular mahalliy litsenziyaga ega emas.",
+      "Litsenziyasi to'xtatilgan kompaniyalar bormi? Ha, masalan Cryptocorp va C-Cash kabi kripto-do'konlarning litsenziyalari vaqtincha to'xtatilgan.",
+      "Qonunbuzarlik uchun qanday choralar ko'riladi? Litsenziyasiz faoliyat va noqonuniy operatsiyalar uchun qonunchilikda tegishli choralar belgilangan, batafsil ma'lumotni lex.uz saytidan tekshiring."
+    ],
+    "take": "Kriptovalyuta bilan ishlashdan oldin har doim napp.uz saytida litsenziyani tekshiring va joriy kurslarni cryptoosh.uz/kurs sahifasida kuzating."
+  },
+  "ru": {
+    "title": "НАПП и криптовалюта в Узбекистане: правила и реестр",
+    "summary": "Как НАПП регулирует рынок цифровых активов в Узбекистане: проверка лицензий на napp.uz, список провайдеров и безопасная торговля.",
+    "body": [
+      "Чем занимается НАПП в сфере криптовалют? Национальное агентство перспективных проектов (НАПП) является уполномоченным государственным органом, регулирующим оборот криптоактивов в Узбекистане.",
+      "Какие категории лицензий существуют? В реестре агентства выделяются три основные направления: криптобиржа, криптомагазин и криптодепозитарий.",
+      "Где проверить официальный реестр? Актуальный список всех действующих и приостановленных лицензий опубликован на официальном портале napp.uz.",
+      "Кто входит в число лицензированных провайдеров? Среди них числятся Asterium (криптобиржа CE #0006), CoinPay (локальный партнер Binance, CE #0007), Voluto (PAYNET CRYPTO) и Unexpay (UNEX PAYMENTS).",
+      "Работают ли в стране зарубежные биржи? Такие глобальные платформы, как Binance, Bybit или OKX, не входят в реестр НАПП и не имеют местной лицензии.",
+      "Есть ли компании с приостановленной лицензией? Да, например, действие лицензий некоторых криптомагазинов, включая Cryptocorp и C-Cash, временно приостановлено.",
+      "Какая ответственность предусмотрена за нарушения? За незаконную деятельность и обход правил предусмотрена ответственность, детали можно уточнить на портале lex.uz."
+    ],
+    "take": "Перед совершением операций обязательно проверяйте платформу в реестре на napp.uz, а актуальные котировки смотрите на cryptoosh.uz/kurs."
+  },
+  "en": {
+    "title": "NAPP Crypto Regulations in Uzbekistan: Rules and Registry",
+    "summary": "How NAPP regulates crypto assets in Uzbekistan: checking licensed providers on napp.uz, active platforms, and safe trading.",
+    "body": [
+      "What is NAPP and what does it do? The National Agency for Perspective Projects (NAPP) is the state regulatory authority overseeing crypto asset turnover in Uzbekistan.",
+      "What licence categories exist? The NAPP register includes three main categories: crypto-exchange, crypto-store, and crypto-depository.",
+      "Where can you check the official registry? The electronic register of active and suspended licences is publicly available on the napp.uz portal.",
+      "Which companies hold licences? Approved providers include Asterium (crypto exchange CE #0006), CoinPay (Binance's local partner, CE #0007), Voluto (PAYNET CRYPTO), and Unexpay (UNEX PAYMENTS).",
+      "Do foreign exchanges operate legally? Global platforms like Binance, Bybit, and OKX are not listed in the NAPP register and lack local licences.",
+      "Are there suspended companies? Yes, the licences of certain crypto stores such as Cryptocorp and C-Cash have been temporarily suspended.",
+      "What are the penalties for violations? Unlicensed operations are subject to legal enforcement; check lex.uz for specific regulatory articles."
+    ],
+    "take": "Always verify platforms on napp.uz before trading and check current exchange rates at cryptoosh.uz/kurs."
+  }
+}
