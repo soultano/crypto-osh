@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-22T12:53:05.226Z",
+  "updatedAt": "2026-12-22T15:13:51.891Z",
   "quotes": {
     "voluto": {
       "buy": 12240,
       "sell": 12047,
       "fee": 0.6,
       "source": "voluto.uz/api/rate-setting",
-      "at": "2026-12-22T12:53:05.226Z"
+      "at": "2026-12-22T15:13:51.891Z"
     },
     "asterium": {
       "buy": 12362.4,
