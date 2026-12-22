@@ -1,0 +1,57 @@
+{
+  "slug": "2026-12-22-bitmine-amasses-five-percent-of-ether",
+  "date": "2026-12-22T12:08:09+05:00",
+  "tags": [
+    "ethereum",
+    "bitmine",
+    "investing"
+  ],
+  "sources": [
+    {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses"
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310"
+    },
+    {
+      "name": "U.Today",
+      "url": "https://u.today/tom-lees-bitmine-now-controls-5-of-all-ethereum-eth"
+    }
+  ],
+  "uz": {
+    "title": "Bitmine 11 mlrd dollar zarar bilan 5% ETH yig'di",
+    "summary": "Tom Lining Bitmine kompaniyasi 17 oy davomida 6,12 million dona efir sotib olib, maqsadiga yetdi va xaridlarni to'xtatdi.",
+    "body": [
+      "Tom Li boshchiligidagi Bitmine kompaniyasi 76 hafta ketma-ket efir sotib olib, jami 6,12 million ETH to'pladi. Bu dunyodagi jami efir zaxirasining 5 foizini tashkil qiladi. Kompaniya qog'ozdagi zarari 11 milliard dollarga, ya'ni qariyb 132,8 trillion so'mga yetganiga qaramay xaridlarni davom ettirdi.",
+      "Efir narxi 2025-yil iyun oyidan beri 40 foizdan ko'proq arzonlashib, hozir 1 476 dollarni tashkil qiladi. Li xaridlar dasturi yakunlanganini va yangi maqsad belgilanmaganini tasdiqladi.",
+      "Bitmine to'plagan efirlarining katta qismini steykingga qo'ygan. Shuning hisobiga kompaniya tarmoqni tasdiqlash orqali mukofot olib turadi."
+    ],
+    "take": "Yirik fondlar uzoq vaqt qog'ozdagi milliardlab zarar bilan yashashi mumkin, lekin oddiy odam uchun bunday tavakkal xavfli. Agar O'zbekistonda kriptovalyuta olmoqchi bo'lsangiz, faqat ortiqcha mablag' bilan kiring va xaridlarni faqat НАПП litsenziyasiga ega servislar orqali amalga oshiring."
+  },
+  "ru": {
+    "title": "Bitmine собрала 5% всех ETH с убытком 11 млрд $",
+    "summary": "Компания Тома Ли завершила 76 недель покупок эфира, доведя долю до 6,12 миллиона монет.",
+    "body": [
+      "Компания Bitmine Тома Ли покупала эфир 76 недель подряд и довела свои запасы до 6,12 миллиона ETH. Это ровно 5% всей эмиссии криптовалюты. Бумажный убыток фирмы от этой стратегии составил 11 млрд $, что по курсу ЦБ равно примерно 132,8 трлн сумов.",
+      "С июня 2025 года цена эфира упала более чем на 40% и опустилась до 1 476 $. Несмотря на эту просадку, компания не останавливала сделки, но теперь Ли подтвердил: программа покупок завершена, новых целей компания не объявляет.",
+      "Большую часть накопленных монет Bitmine перевела в стейкинг. Доход от валидации сети отчасти перекрывает текущие потери на балансе."
+    ],
+    "take": "Крупные институционалы могут позволить себе пересиживать убытки в миллиарды долларов, но частному инвестору повторять такое опасно. Если покупаете крипту в Узбекистане, не заходите на заемные деньги и пользуйтесь только лицензированными крипто-магазинами из реестра НАПП."
+  },
+  "en": {
+    "title": "Bitmine amasses 5% of Ether supply despite $11B loss",
+    "summary": "Tom Lee's firm wrapped up a 76-week buying campaign after accumulating 6.12 million ETH.",
+    "body": [
+      "Tom Lee's firm Bitmine bought ether for 76 consecutive weeks and reached 6.12 million ETH. That amounts to 5% of the total circulating supply. The company continued its buying spree despite sitting on $11 billion in paper losses, or roughly 132.8 trillion som.",
+      "Ether dropped by more than 40% since June 2025, falling to $1,476. Lee told reporters that the treasury accumulation is complete and the firm has set no new target.",
+      "Bitmine put most of its ether holdings into staking. Those staking operations generate network validation rewards while the firm holds its position."
+    ],
+    "take": "Large corporate treasuries can absorb billions in unrealized losses, but retail holders rarely have that cushion. If you buy crypto in Uzbekistan, keep allocations small and use only platforms licensed by NAPP."
+  }
+}
