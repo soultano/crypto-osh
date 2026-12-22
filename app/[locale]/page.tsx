@@ -13,9 +13,9 @@ import { allNews } from "@/lib/news";
 import { getPrices } from "@/lib/prices";
 import { photos } from "@/lib/site";
 
-// Re-rendered every 10 minutes for the crypto prices (lib/prices); this also
+// Re-rendered at most once an hour for the crypto prices (lib/prices); this also
 // retires a USDT rate older than a day even if the morning update stops.
-export const revalidate = 600;
+export const revalidate = 3600;
 
 export const generateMetadata = ({ params }: { params: Promise<{ locale: string }> }) => pageMetadata(params, "");
 

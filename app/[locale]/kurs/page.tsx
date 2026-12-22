@@ -10,8 +10,8 @@ import type { Locale } from "@/lib/i18n";
 import { customPageMetadata } from "@/lib/meta";
 import { fmtUzs, getPrices } from "@/lib/prices";
 
-// Rebuilt in the background at most every 10 minutes (matches lib/prices).
-export const revalidate = 600;
+// Rebuilt in the background at most once an hour (matches lib/prices).
+export const revalidate = 3600;
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;

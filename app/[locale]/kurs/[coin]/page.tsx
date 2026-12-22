@@ -13,7 +13,7 @@ import { fmtUsd, fmtUzs, getPrices, type CoinPrice } from "@/lib/prices";
 import { site } from "@/lib/site";
 
 // One page per coin: "bitcoin narxi so'mda", "1 usdt necha so'm", "курс TON в сумах".
-export const revalidate = 600;
+export const revalidate = 3600;
 export const dynamicParams = false;
 
 type Params = Promise<{ locale: string; coin: string }>;

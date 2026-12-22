@@ -18,7 +18,7 @@ export type UsdQuote = { usd: number; change24h: number | null };
 export type CoinQuotes = Record<string, UsdQuote>;
 export type CbuRate = { rate: number; date: string };
 
-export const REVALIDATE = 600;
+export const REVALIDATE = 3600;
 
 async function getJson(url: string, headers: Record<string, string> = {}): Promise<unknown> {
   const res = await fetch(url, {

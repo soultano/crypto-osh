@@ -171,7 +171,7 @@ export const coinText: Record<Locale, {
 }> = {
   uz: {
     metaTitle: (name, sym) => `${name} narxi so'mda bugun: 1 ${sym} necha so'm`,
-    metaDescription: (name, sym, price) => `1 ${sym} hozir ${price} so'm. ${name} kursi so'mda va dollarda har 10 daqiqada yangilanadi, kalkulyator va O'zbekistonda qonuniy sotib olish yo'li.`,
+    metaDescription: (name, sym, price) => `1 ${sym} hozir ${price} so'm. ${name} kursi so'mda va dollarda har soatda yangilanadi, kalkulyator va O'zbekistonda qonuniy sotib olish yo'li.`,
     h1: (name) => `${name} narxi so'mda`,
     answer: (sym, price, usd) => `1 ${sym} = ${price} so'm ($${usd})`,
     kicker: "Kripto kursi",
@@ -192,7 +192,7 @@ export const coinText: Record<Locale, {
     faqTitle: "Ko'p beriladigan savollar",
     faq: (name, sym, price, usd, change) => [
       { q: `1 ${sym} necha so'm?`, a: `Hozir 1 ${sym} taxminan ${price} so'm yoki $${usd} turadi${change ? `, 24 soatda ${change}` : ""}. Narx dollar narxi va O'zbekiston Markaziy banki kursidan hisoblanadi.` },
-      { q: `${name} narxi qanchalik tez-tez yangilanadi?`, a: "Bu sahifada narx har 10 daqiqada yangilanadi. Birjalarda narx har soniyada o'zgaradi, shuning uchun litsenziyali provayderdagi yakuniy summa biroz farq qilishi mumkin." },
+      { q: `${name} narxi qanchalik tez-tez yangilanadi?`, a: "Bu sahifada narx har soatda yangilanadi. Birjalarda narx har soniyada o'zgaradi, shuning uchun litsenziyali provayderdagi yakuniy summa biroz farq qilishi mumkin." },
       { q: `O'zbekistonda ${name} sotib olish qonuniymi?`, a: "Ha, agar NAPP litsenziyasiga ega provayder (kripto-birja yoki kripto-do'kon) orqali sotib olsangiz. Litsenziyasiz platformalar va qo'ldan savdo qonunga zid." },
     ],
     source: "Manba: CoinGecko va Binance (dollar narxi), O'zbekiston Markaziy banki (dollar kursi). Ma'lumot uchun, investitsiya tavsiyasi emas.",
@@ -200,7 +200,7 @@ export const coinText: Record<Locale, {
   },
   ru: {
     metaTitle: (name, sym) => `Курс ${name} в сумах сегодня: 1 ${sym} в сумах`,
-    metaDescription: (name, sym, price) => `1 ${sym} сейчас стоит ${price} сум. Курс в сумах и долларах обновляется каждые 10 минут, калькулятор и как законно купить в Узбекистане.`,
+    metaDescription: (name, sym, price) => `1 ${sym} сейчас стоит ${price} сум. Курс в сумах и долларах обновляется каждый час, калькулятор и как законно купить в Узбекистане.`,
     h1: (name) => `Курс ${name} в сумах`,
     answer: (sym, price, usd) => `1 ${sym} = ${price} сум ($${usd})`,
     kicker: "Курс криптовалюты",
@@ -221,7 +221,7 @@ export const coinText: Record<Locale, {
     faqTitle: "Частые вопросы",
     faq: (name, sym, price, usd, change) => [
       { q: `Сколько стоит 1 ${sym} в сумах?`, a: `Сейчас 1 ${sym} стоит примерно ${price} сум или $${usd}${change ? `, за 24 часа ${change}` : ""}. Цена считается по долларовой цене и курсу ЦБ Узбекистана.` },
-      { q: `Как часто обновляется курс ${name}?`, a: "На этой странице каждые 10 минут. На биржах цена меняется каждую секунду, поэтому итоговая сумма у лицензированного провайдера может немного отличаться." },
+      { q: `Как часто обновляется курс ${name}?`, a: "На этой странице каждый час. На биржах цена меняется каждую секунду, поэтому итоговая сумма у лицензированного провайдера может немного отличаться." },
       { q: `Законно ли покупать ${sym} в Узбекистане?`, a: "Да, если покупать через провайдера с лицензией НАПП (криптобиржу или криптомагазин). Нелицензированные платформы и сделки «с рук» запрещены." },
     ],
     source: "Источник: CoinGecko и Binance (цена в долларах), ЦБ Узбекистана (курс доллара). Для информации, не инвестиционный совет.",
@@ -229,7 +229,7 @@ export const coinText: Record<Locale, {
   },
   en: {
     metaTitle: (name, sym) => `${name} price in UZS today: 1 ${sym} to som`,
-    metaDescription: (name, sym, price) => `1 ${sym} is ${price} UZS right now. ${name} price in Uzbek som and dollars, updated every 10 minutes, with a calculator and how to buy legally in Uzbekistan.`,
+    metaDescription: (name, sym, price) => `1 ${sym} is ${price} UZS right now. ${name} price in Uzbek som and dollars, updated every hour, with a calculator and how to buy legally in Uzbekistan.`,
     h1: (name) => `${name} price in Uzbek som`,
     answer: (sym, price, usd) => `1 ${sym} = ${price} UZS ($${usd})`,
     kicker: "Crypto rate",
@@ -250,7 +250,7 @@ export const coinText: Record<Locale, {
     faqTitle: "FAQ",
     faq: (name, sym, price, usd, change) => [
       { q: `How much is 1 ${sym} in Uzbek som?`, a: `1 ${sym} is about ${price} UZS or $${usd} right now${change ? `, ${change} in 24 hours` : ""}. The price is the dollar price times the Central Bank of Uzbekistan rate.` },
-      { q: `How often is the ${name} price updated?`, a: "Every 10 minutes on this page. Exchange prices move every second, so the final amount at a licensed provider can differ slightly." },
+      { q: `How often is the ${name} price updated?`, a: "Every hour on this page. Exchange prices move every second, so the final amount at a licensed provider can differ slightly." },
       { q: `Is it legal to buy ${name} in Uzbekistan?`, a: "Yes, through a provider licensed by NAPP (a crypto exchange or crypto shop). Unlicensed platforms and hand-to-hand deals are banned." },
     ],
     source: "Source: CoinGecko and Binance (dollar price), Central Bank of Uzbekistan (dollar rate). For information only, not investment advice.",
