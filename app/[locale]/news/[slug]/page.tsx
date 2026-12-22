@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ArticleShare } from "@/components/ArticleShare";
 import { ChannelCta } from "@/components/ChannelCta";
 import { Guides } from "@/components/Guides";
+import { UsdtRateBox, linkPages } from "@/components/UsdtRateBox";
 import { storyText } from "@/content/story";
 import { NewsList } from "@/components/News";
 import { newsText, pricesText } from "@/content/news";
@@ -117,7 +118,7 @@ export default async function Article({ params }: { params: Params }) {
                 {p.slice(3)}
               </h2>
             ) : (
-              <p key={i}>{p}</p>
+              <p key={i}>{linkPages(p, locale)}</p>
             ),
           )}
           {t.faq && t.faq.length > 0 && (
@@ -133,6 +134,7 @@ export default async function Article({ params }: { params: Params }) {
               </div>
             </>
           )}
+          {/usdt/i.test([t.title, t.summary, ...t.body].join(" ")) && <UsdtRateBox locale={locale} />}
           <aside className="take">
             <Art name="choynak" className="take-art" />
             <h2>{n.take}</h2>
