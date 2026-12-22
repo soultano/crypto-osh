@@ -3934,3 +3934,21 @@ main:has(.cm-page) > #community {
 .usdt-index-quote {
   overflow-wrap: anywhere;
 }
+
+/* USDT rate card under articles that mention USDT (components/UsdtRateBox). */
+.usdt-box {
+  margin: 28px 0;
+  padding: 18px 22px;
+  border-radius: var(--radius);
+  border: 2px solid #26a17b;
+  background: linear-gradient(180deg, rgba(38, 161, 123, 0.1), transparent 80%), var(--surface);
+}
+
+.usdt-box h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5em;
+}
+
+.usdt-box p:last-child {
+  margin-bottom: 0;
+}

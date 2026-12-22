@@ -3,6 +3,9 @@ import { notFound } from "next/navigation";
 import { ChannelCta } from "@/components/ChannelCta";
 import { Converter } from "@/components/Converter";
 import { Guides } from "@/components/Guides";
+import { UsdtDisclaimer, UsdtRates } from "@/components/UsdtRates";
+import { getNews } from "@/lib/news";
+import { best, fmtSom, rateRows } from "@/lib/usdt";
 import { coinBySlug, coinPages, coinText, type CoinInfo } from "@/content/coins";
 import { usdtAmounts } from "@/content/usdt-amounts";
 import { usdtIndexText } from "@/content/usdt-index";
@@ -29,6 +32,49 @@ const fmtQty = (n: number) => n.toLocaleString("ru-RU", { maximumFractionDigits:
 // Dollar amounts in the table: cents only, no thousands separator mixups.
 const fmtUsdAmount = (n: number) => n.toLocaleString("en-US", { minimumFractionDigits: n < 1 ? 3 : 2, maximumFractionDigits: n < 1 ? 3 : 2 });
 const fmtChange = (c: CoinPrice) => (c.change24h === null ? "" : `${c.change24h >= 0 ? "+" : ""}${c.change24h.toFixed(2)}%`);
+
+// USDT is the page people want for "usdt kursi" / "курс usdt": on top of
+// the market price it shows the licensed providers' buy and sell table,
+// FAQ on where and how to buy, and links to the guides about it.
+const usdtGuides = [
+  "2026-12-18-toshkentda-usdt-sotib-olish",
+  "2026-12-18-litsenziyali-kripto-dokonlar-royxati",
+  "2026-11-03-usdt-qanday-sotib-olinadi",
+  "2026-12-08-usdt-qanday-sotiladi-kartaga",
+];
+
+const usdtExtra: Record<Locale, { guides: string; faq: (buy: string | null, sell: string | null, buyAt: string, sellAt: string) => { q: string; a: string }[] }> = {
+  uz: {
+    guides: "USDT bo'yicha qo'llanmalar",
+    faq: (buy, sell, buyAt, sellAt) => [
+      ...(buy && sell
+        ? [{ q: "Bugun USDT qayerda arzonroq?", a: `Litsenziyali provayderlar orasida bugun USDT'ni eng arzon ${buyAt}da sotib olish mumkin: ${buy} so'm. Eng qimmat ${sellAt} sotib oladi: ${sell} so'm. Kurslar kuniga ikki marta yangilanadi.` }]
+        : []),
+      { q: "USDT kursi nega Markaziy bank dollar kursidan farq qiladi?", a: "Provayder USDT'ni bozor narxida oladi va o'z xarajatlari hamda foydasini qo'shadi. Shuning uchun sotib olish kursi dollar kursidan biroz yuqori, sotish kursi esa past bo'ladi. Ular orasidagi farq (spred) har bir provayderda har xil." },
+      { q: "Toshkentda USDT'ni naqd pulga qayerda sotib olsa bo'ladi?", a: "Faqat NAPP litsenziyasiga ega kripto-do'konlarning ofislarida. Yuqoridagi jadvalda har bir provayderning Toshkentdagi ofislari xaritaga havola bilan ko'rsatilgan. Qo'ldan ayirboshlash MJtK 155-4-moddasi bo'yicha jarimaga olib keladi." },
+    ],
+  },
+  ru: {
+    guides: "Гайды про USDT",
+    faq: (buy, sell, buyAt, sellAt) => [
+      ...(buy && sell
+        ? [{ q: "Где сегодня дешевле купить USDT?", a: `Среди лицензированных провайдеров сегодня дешевле всего купить USDT в ${buyAt}: ${buy} сум. Дороже всего покупает ${sellAt}: ${sell} сум. Курсы обновляются дважды в день.` }]
+        : []),
+      { q: "Почему курс USDT отличается от курса доллара ЦБ?", a: "Провайдер берёт USDT по рыночной цене и добавляет свои расходы и маржу. Поэтому курс покупки немного выше курса доллара, а курс продажи ниже. Разница между ними (спред) у каждого провайдера своя." },
+      { q: "Где купить USDT за наличные в Ташкенте?", a: "Только в офисах криптомагазинов с лицензией НАПП. В таблице выше у каждого провайдера указаны офисы в Ташкенте со ссылкой на карту. Обмен «с рук» карается штрафом по статье 155-4 КоАО." },
+    ],
+  },
+  en: {
+    guides: "USDT guides",
+    faq: (buy, sell, buyAt, sellAt) => [
+      ...(buy && sell
+        ? [{ q: "Where is USDT cheapest today?", a: `Among licensed providers, USDT is cheapest to buy at ${buyAt} today: ${buy} UZS. ${sellAt} pays the most when you sell: ${sell} UZS. Rates are checked twice a day.` }]
+        : []),
+      { q: "Why is the USDT rate different from the Central Bank dollar rate?", a: "A provider gets USDT at the market price and adds its costs and margin, so the buy rate is a little above the dollar rate and the sell rate a little below. The gap between them (the spread) differs from provider to provider." },
+      { q: "Where can I buy USDT for cash in Tashkent?", a: "Only at the offices of crypto shops licensed by NAPP. The table above lists each provider's Tashkent offices with a map link. Hand-to-hand exchange is fined under Article 155-4 of the Administrative Code." },
+    ],
+  },
+};
 
 export async function generateMetadata({ params }: { params: Params }) {
   const { locale, coin } = await params;
@@ -58,7 +104,17 @@ export default async function CoinPage({ params }: { params: Params }) {
   const price = c ? fmtUzs(c.uzs) : "…";
   const usd = c ? fmtUsd(c.usd) : "…";
   const change = c ? fmtChange(c) : "";
-  const faq = t.faq(name, info.symbol, price, usd, change);
+  const isUsdt = info.slug === "usdt";
+  const top = isUsdt ? best(rateRows()) : null;
+  const topBuy = top?.buy?.quote?.buy;
+  const topSell = top?.sell?.quote?.sell;
+  const faq = [
+    ...t.faq(name, info.symbol, price, usd, change),
+    ...(isUsdt
+      ? usdtExtra[locale].faq(topBuy != null ? fmtSom(topBuy) : null, topSell != null ? fmtSom(topSell) : null, top?.buy?.name ?? "", top?.sell?.name ?? "")
+      : []),
+  ];
+  const guideLinks = isUsdt ? usdtGuides.map(getNews).filter((g): g is NonNullable<typeof g> => !!g) : [];
   const updated = prices
     ? new Intl.DateTimeFormat(locale === "uz" ? "uz-Latn" : locale, {
         day: "numeric",
@@ -118,6 +174,8 @@ export default async function CoinPage({ params }: { params: Params }) {
           )}
         </div>
       </section>
+
+      {isUsdt && <UsdtRates locale={locale} />}
 
       <section className="section">
         <div className="container">
@@ -202,6 +260,19 @@ export default async function CoinPage({ params }: { params: Params }) {
             </p>
           )}
 
+          {guideLinks.length > 0 && (
+            <>
+              <h2 className="h3">{usdtExtra[locale].guides}</h2>
+              <ul>
+                {guideLinks.map((g) => (
+                  <li key={g.slug}>
+                    <Link href={`/${locale}/news/${g.slug}`}>{g[locale].title}</Link>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+
           <ChannelCta locale={locale} />
 
           <h2 className="faq-title">{t.faqTitle}</h2>
@@ -237,6 +308,7 @@ export default async function CoinPage({ params }: { params: Params }) {
           <p className="legal news-legal">{t.source}</p>
         </div>
       </section>
+      {isUsdt && <UsdtDisclaimer locale={locale} />}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
