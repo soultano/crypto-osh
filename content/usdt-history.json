@@ -68,5 +68,6 @@
 {"day":"2026-12-19","quotes":{"voluto":{"buy":12288,"sell":12094},"unexpay":{"buy":12340,"sell":12130},"asterium":{"buy":12413.4,"sell":12118.67}}},
 {"day":"2026-12-20","quotes":{"voluto":{"buy":12288,"sell":12094},"asterium":{"buy":12413.4,"sell":12118.67}}},
 {"day":"2026-12-21","quotes":{"voluto":{"buy":12288,"sell":12094},"asterium":{"buy":12413.4,"sell":12071.14},"unexpay":{"buy":12250,"sell":12125}}},
-{"day":"2026-12-22","quotes":{"voluto":{"buy":12240,"sell":12047},"asterium":{"buy":12362.4,"sell":12071.14},"unexpay":{"buy":12230,"sell":12080}}}
+{"day":"2026-12-22","quotes":{"voluto":{"buy":12240,"sell":12047},"asterium":{"buy":12362.4,"sell":12071.14},"unexpay":{"buy":12230,"sell":12080}}},
+{"day":"2026-12-23","quotes":{"voluto":{"buy":12240,"sell":12047}}}
 ]}
