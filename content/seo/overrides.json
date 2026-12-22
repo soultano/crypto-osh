@@ -33,6 +33,12 @@
     "title": "Illegal P2P Crypto Trading in Uzbekistan: Penalties",
     "description": "Penalties and legal liability for illegal P2P crypto trading in Uzbekistan: Article 155-4 penalties, arrest risks and safe licensed trading rules."
   },
+  "en/news/2026-11-03-bitcoin-narxi-somda": {
+    "reason": "GSC: pos 4 on bitcoin price uzs intent; optimize English snippet to secure top-3 clicks.",
+    "since": "2026-12-22",
+    "title": "Bitcoin Price in Uzbek Som: Calculation and Rates",
+    "description": "Understand how Bitcoin price in Uzbek som is calculated: exchange spreads, licensed shops in Uzbekistan, and why rates differ across platforms."
+  },
   "en/news/2026-11-03-usdt-qanday-sotib-olinadi": {
     "reason": "GSC: pos 7 with 2 impressions and 0% CTR; target buy usdt in uzbekistan search intent.",
     "since": "2026-12-21",
@@ -202,9 +208,10 @@
     "description": "Сообщество криптоэнтузиастов Узбекистана: крипто-новости дня, курс биткоина и USDT в сумах, гайды, люди блокчейна и офлайн-встречи за пловом."
   },
   "ru/about": {
-    "reason": "Аудит: сокращение description со 174 до 143 символов для корректного отображения сниппета.",
-    "since": "2026-12-08",
-    "description": "Крипто-сообщество трейдеров и web3-разработчиков Узбекистана: живые встречи за пловом, полезный нетворкинг и закрытые мероприятия для бизнеса."
+    "reason": "Traffic: strengthen brand snippet and search presence following successful en/about pattern.",
+    "since": "2026-12-22",
+    "description": "Сообщество трейдеров, майнеров и Web3-разработчиков Узбекистана. Регулярные встречи за пловом в Ташкенте, аналитика рынка и нетворкинг.",
+    "title": "Crypto Osh: крипто-сообщество Узбекистана"
   },
   "ru/community": {
     "reason": "Аудит: title 72 символа, Google обрезает; смысл и цена сохранены",
@@ -412,9 +419,10 @@
     "description": "O'zbekiston kripto hamjamiyati: kunlik kripto yangiliklar, bitcoin va USDT narxi so'mda, qo'llanmalar, blokcheyn odamlari va osh ustidagi uchrashuvlar."
   },
   "uz/about": {
-    "reason": "Audit: description 192 belgidan 130 belgiga qisqartirildi, qidiruv tizimlari qirqib tashlamaydi.",
-    "since": "2026-12-08",
-    "description": "O'zbekiston treyderlari va web3 dasturchilari hamjamiyati: osh ustidagi jonli uchrashuvlar, networking va biznes uchun tadbirlar."
+    "reason": "GSC: pos 4.1 with 9.1% CTR on 11 impressions; apply high-CTR formula from en/about.",
+    "since": "2026-12-22",
+    "description": "O'zbekiston treyderlari, maynerlari va Web3 asoschilari hamjamiyati. Toshkentda osh ustidagi jonli uchrashuvlar, tahlil va networking.",
+    "title": "Crypto Osh: O'zbekiston kripto hamjamiyati"
   },
   "uz/business": {
     "reason": "Analytics: 0% engagement on 5 direct sessions; clarify business services and legal requirements.",
@@ -675,9 +683,10 @@
     "description": "NAPP O'zbekistonda yangi T-FIRM kriptobirjasiga rasmiy litsenziya berdi. Platforma imkoniyatlari, savdo shartlari va qonuniy talablar."
   },
   "uz/people": {
-    "reason": "Audit: description 175 belgidan 138 belgiga qisqartirildi.",
-    "since": "2026-12-08",
-    "description": "O'zbekiston blokcheyn mutaxassislari, dasturchilar va Web3 tadbirkorlari ro'yxati. Kripto Osh hamjamiyati ishtirokchilarining profillari."
+    "reason": "GSC: pos 7.7 on people queries; add targeted title to capture specialist searches.",
+    "since": "2026-12-22",
+    "description": "O'zbekiston blokcheyn mutaxassislari, Web3 dasturchilari va treyderlari ro'yxati. Hamjamiyat a'zolari profillari va tajribasi.",
+    "title": "O'zbekiston blokcheyn va kripto mutaxassislari"
   },
   "uz/videos": {
     "reason": "Audit: 'Biz haqimizda' matni takrorlanishini bartaraf etish va tavsifni 137 belgiga moslash.",
