@@ -1,7 +1,7 @@
 // Crypto prices in Uzbek som: dollar prices times the Central Bank of
 // Uzbekistan dollar rate. They come only from content/prices-snapshot.json,
 // saved once a day with the USDT rates (.github/workflows/daily-rates.yml), so
-// pages stay static and use no Vercel functions or hourly cache writes. The
+// pages stay static and use no Vercel functions or repeated cache writes. The
 // page shows the snapshot's own time.
 
 import snapshotFile from "@/content/prices-snapshot.json";
