@@ -538,5 +538,44 @@
         "position": 4
       }
     }
+  },
+  {
+    "date": "2026-12-23",
+    "changes": [
+      "override ru/kurs/usdt: Курс USDT в сумах: купить USDT за сумы онлайн",
+      "override uz/kurs/usdt: USDT kursi so'mda bugun: 1 USDT necha so'm",
+      "override ru/news/2026-10-16-illegal-p2p-crypto-trading-uzbekistan: Нелегальный P2P-обмен криптовалюты в Узбекистане: штрафы",
+      "override uz/news/2026-11-04-binance-hack-began-with-fake-job-interview: Binance buzilishi soxta ish suhbatidan boshlandi",
+      "new guide 2026-12-23-arzon-usdt-sotib-olish-va-komissiyalar for \"arzon usdt sotib olish\""
+    ],
+    "articles": [
+      "2026-12-23-arzon-usdt-sotib-olish-va-komissiyalar"
+    ],
+    "totals": {
+      "clicks": 19,
+      "impressions": 166
+    },
+    "pages": {
+      "ru/kurs/usdt": {
+        "clicks": 0,
+        "impressions": 5,
+        "position": 11.8
+      },
+      "uz/kurs/usdt": {
+        "clicks": 0,
+        "impressions": 4,
+        "position": 20.8
+      },
+      "ru/news/2026-10-16-illegal-p2p-crypto-trading-uzbekistan": {
+        "clicks": 0,
+        "impressions": 7,
+        "position": 5.9
+      },
+      "uz/news/2026-11-04-binance-hack-began-with-fake-job-interview": {
+        "clicks": 0,
+        "impressions": 3,
+        "position": 6
+      }
+    }
   }
 ]

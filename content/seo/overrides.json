@@ -231,16 +231,16 @@
     "description": "Биткоин в сумах и долларах с обновлением каждые 10 минут. Калькулятор перевода BTC в UZS, график и законная покупка в Узбекистане."
   },
   "ru/kurs/usdt": {
-    "reason": "Targeting: удаление фиксированной цены из сниппета, оптимизация под поисковый запрос 'курс usdt сум'.",
-    "since": "2026-12-19",
-    "title": "Курс USDT в сумах сегодня: онлайн-калькулятор и цена",
-    "description": "Актуальный курс USDT к узбекскому суму в реальном времени. Цены покупки и продажи у лицензированных провайдеров НАПП, калькулятор обмена."
+    "reason": "GSC: query 'usdt som' at pos 8 with 5 impressions; optimize title to capture buy/convert intent.",
+    "since": "2026-12-23",
+    "title": "Курс USDT в сумах: купить USDT за сумы онлайн",
+    "description": "Актуальный курс USDT к узбекскому суму. Цены покупки и продажи в сумах у провайдеров НАПП, калькулятор и официальные курсы."
   },
   "ru/news/2026-10-16-illegal-p2p-crypto-trading-uzbekistan": {
-    "reason": "GSC: pos 5.5 with 0% CTR on p2p queries; enhanced snippet clarity to boost CTR and engagement.",
-    "since": "2026-12-16",
-    "title": "Штрафы и аресты за нелегальный P2P-обмен в Узбекистане",
-    "description": "Ответственность за нелегальный обмен криптовалюты и P2P в Узбекистане: статьи КоАО и УК, реальные дела и как безопасно работать по закону."
+    "reason": "GSC: pos 5.9 with 7 impressions; sharpen title with direct keyword match on penalties and laws.",
+    "since": "2026-12-23",
+    "title": "Нелегальный P2P-обмен криптовалюты в Узбекистане: штрафы",
+    "description": "Наказание за нелегальный P2P-обмен криптовалюты в Узбекистане: статьи КоАО 155-4, риски блокировки карт и правила законных сделок."
   },
   "ru/news/2026-11-03-usdt-qanday-sotib-olinadi": {
     "reason": "GSC: pos 7 with 2 impressions and 0% CTR; target купить usdt узбекистан intent.",
@@ -454,16 +454,22 @@
     "description": "1 TON kursi so'mda va dollarda har 10 daqiqada yangilanadi. O'zbekistonda TON sotib olish yo'llari, kalkulyator va qonuniy qoidalar."
   },
   "uz/kurs/usdt": {
-    "reason": "GSC: запрос 'usdt' на позиции 24.3, замена статичной цены на живой интент курса и конвертера.",
-    "since": "2026-12-19",
-    "title": "USDT narxi so'mda bugun: 1 USDT kursi va kalkulyator",
-    "description": "USDT kursi so'mda va dollarda real vaqtda yangilanadi. Litsenziyali kripto-do'konlar narxlari, UZS kalkulyatori va qonuniy sotib olish yo'li."
+    "reason": "Autocomplete & GSC: target query '1 usdt necha so'm' and 'usdt' to improve CTR.",
+    "since": "2026-12-23",
+    "title": "USDT kursi so'mda bugun: 1 USDT necha so'm",
+    "description": "USDT kursi so'mda bugun va 1 USDT necha so'm bo'lishini bilib oling. Litsenziyali provayderlar narxlari hamda tezkor kalkulyator."
   },
   "uz/news/2026-11-03-usdt-qanday-sotib-olinadi": {
     "reason": "GSC: pos 3.3 with 0% CTR on 4 impressions; optimize for 'usdt sotib olish' query.",
     "since": "2026-12-22",
     "title": "USDT sotib olish: O'zbekistonda qonuniy yo'riqnoma",
     "description": "O'zbekistonda USDT sotib olishning qonuniy yo'llari: litsenziyali kripto-do'konlar, Uzcard va Humo orqali to'lov hamda NAPP qoidalari."
+  },
+  "uz/news/2026-11-04-binance-hack-began-with-fake-job-interview": {
+    "reason": "GSC: pos 6.0 with 3 impressions; shorten title to 51 chars for full SERP visibility.",
+    "since": "2026-12-23",
+    "title": "Binance buzilishi soxta ish suhbatidan boshlandi",
+    "description": "Binance birjasidagi xakerlik hujumi soxta vakansiya va suhbat orqali amalga oshirildi. Kripto xavfsizligi hamda kiberxavflar."
   },
   "uz/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs": {
     "reason": "Audit: sarlavha 104 belgidan 49 belgiga qisqartirildi, qidiruv tizimlari kesib tashlamaydi.",
