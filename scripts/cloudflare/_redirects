@@ -1,0 +1,5 @@
+# Copies of redirects() in next.config.ts (keep both in step).
+/:locale/auction /:locale 301
+/uz/people/mukhriddin /uz/people/mukhiddin 301
+/ru/people/mukhriddin /ru/people/mukhiddin 301
+/en/people/mukhriddin /en/people/mukhiddin 301

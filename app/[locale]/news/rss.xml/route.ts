@@ -6,6 +6,7 @@ import { site } from "@/lib/site";
 // RSS feed of the latest news, one per language: /uz/news/rss.xml and so on.
 // Yandex, news aggregators and feed readers pick new stories up from here.
 
+export const dynamic = "force-static";
 export const dynamicParams = false;
 
 export function generateStaticParams() {

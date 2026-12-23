@@ -3,6 +3,12 @@ import { gaId } from "./lib/site";
 
 const isDev = process.env.NODE_ENV !== "production";
 
+// STATIC_EXPORT=1 (scripts/cloudflare/build.sh) builds a plain static site for
+// Cloudflare Pages: every page is rendered at build time into out/. Next.js
+// does not serve redirects() and headers() in an export, so their copies live
+// in scripts/cloudflare/_redirects and _headers: change both places together.
+const staticExport = process.env.STATIC_EXPORT === "1";
+
 // Google Analytics hosts, allowed only while analytics is on.
 const ga = gaId()
   ? " https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com"
@@ -38,7 +44,24 @@ const securityHeaders = [
   { key: "Cross-Origin-Resource-Policy", value: "same-origin" },
 ];
 
-const nextConfig: NextConfig = {
+const siteRedirects = [
+  { source: "/:locale(uz|ru|en)/auction", destination: "/:locale", permanent: true },
+  {
+    source: "/:locale(uz|ru|en)/people/mukhriddin",
+    destination: "/:locale/people/mukhiddin",
+    permanent: true,
+  },
+];
+
+const nextConfig: NextConfig = staticExport
+  ? {
+      output: "export",
+      poweredByHeader: false,
+      reactStrictMode: true,
+      // No image optimizer on a static host; the photos are already WebP.
+      images: { unoptimized: true },
+    }
+  : {
   poweredByHeader: false,
   reactStrictMode: true,
   images: {
@@ -48,14 +71,7 @@ const nextConfig: NextConfig = {
   // The auction page was removed; old links go to the home page.
   // A profile slug was corrected after publishing; keep the old URL working.
   async redirects() {
-    return [
-      { source: "/:locale(uz|ru|en)/auction", destination: "/:locale", permanent: true },
-      {
-        source: "/:locale(uz|ru|en)/people/mukhriddin",
-        destination: "/:locale/people/mukhiddin",
-        permanent: true,
-      },
-    ];
+    return siteRedirects;
   },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];

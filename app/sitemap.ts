@@ -9,6 +9,9 @@ import { site } from "@/lib/site";
 const pages = ["", "/news", "/kurs", ...coinPages.map((c) => `/kurs/${c.slug}`), ...usdtAmounts.map((a) => `/kurs/usdt/${a}`), "/kurs/usdt/indeks", "/about", "/business", "/community", "/videos", "/people", ...people.map((p) => `/people/${p.slug}`)];
 const daily = new Set(["", "/news", "/kurs", ...coinPages.map((c) => `/kurs/${c.slug}`)]);
 
+// Plain files, also in a static export (scripts/cloudflare/build.sh).
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const news = allNews().map((n) => ({ path: `/news/${n.slug}`, date: n.updated ?? n.date }));
   const entries: { path: string; date?: string }[] = [...pages.map((path) => ({ path })), ...news];
