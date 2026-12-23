@@ -1,5 +1,6 @@
-// Live price sources, shared by the site (lib/prices.ts) and the snapshot
-// script (scripts/rates/prices.mts), so plain TypeScript with no "@/" imports.
+// Live price sources, read once a day by scripts/rates/prices.mts, so plain
+// TypeScript with no "@/" imports. The site itself never calls them: it shows
+// the saved snapshot (lib/prices.ts).
 
 export const coins = [
   { id: "bitcoin", symbol: "BTC", name: "Bitcoin" },
@@ -18,14 +19,11 @@ export type UsdQuote = { usd: number; change24h: number | null };
 export type CoinQuotes = Record<string, UsdQuote>;
 export type CbuRate = { rate: number; date: string };
 
-export const REVALIDATE = 3600;
-
 async function getJson(url: string, headers: Record<string, string> = {}): Promise<unknown> {
   const res = await fetch(url, {
     headers: { accept: "application/json", ...headers },
-    next: { revalidate: REVALIDATE },
     signal: AbortSignal.timeout(8000),
-  } as RequestInit);
+  });
   if (!res.ok) throw new Error(`${url}: ${res.status}`);
   return res.json();
 }

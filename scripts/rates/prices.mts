@@ -1,6 +1,5 @@
 // Saves the current crypto prices and Central Bank dollar rate to
-// content/prices-snapshot.json. The site falls back to this file when its own
-// live requests fail, so the /kurs page never sits on an error. Runs with the
+// content/prices-snapshot.json. The site shows only this file (lib/prices.ts). Runs with the
 // USDT rates (daily-rates.yml); a failed source keeps its last saved value.
 //
 //   node scripts/rates/prices.mts

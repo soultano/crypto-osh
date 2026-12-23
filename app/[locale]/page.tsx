@@ -13,9 +13,9 @@ import { allNews } from "@/lib/news";
 import { getPrices } from "@/lib/prices";
 import { photos } from "@/lib/site";
 
-// Re-rendered at most once an hour for the crypto prices (lib/prices); this also
-// retires a USDT rate older than a day even if the morning update stops.
-export const revalidate = 3600;
+// Prices change once a day, with the morning deploy. The daily re-render only
+// retires a USDT rate older than a day if that morning run fails.
+export const revalidate = 86400;
 
 export const generateMetadata = ({ params }: { params: Promise<{ locale: string }> }) => pageMetadata(params, "");
 

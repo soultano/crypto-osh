@@ -17,7 +17,7 @@
 //
 // Rates for the others are entered by hand: scripts/rates/manual.mts.
 //
-// Runs twice a day (.github/workflows/daily-rates.yml).
+// Runs once a day, in the morning (.github/workflows/daily-rates.yml).
 // Run: node scripts/rates/update.mts   (RATES_DRY_RUN=1 prints, writes nothing)
 
 import fs from "node:fs";

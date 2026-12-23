@@ -9,7 +9,7 @@ import { site } from "@/lib/site";
 import { best, fmtSom, rateRows } from "@/lib/usdt";
 
 // "100 usdt necha so'm": one page per common amount.
-export const revalidate = 3600;
+export const revalidate = 86400;
 export const dynamicParams = false;
 
 type Params = Promise<{ locale: string; amount: string }>;

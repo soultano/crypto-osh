@@ -16,7 +16,7 @@ import { fmtUsd, fmtUzs, getPrices, type CoinPrice } from "@/lib/prices";
 import { site } from "@/lib/site";
 
 // One page per coin: "bitcoin narxi so'mda", "1 usdt necha so'm", "курс TON в сумах".
-export const revalidate = 3600;
+export const revalidate = 86400;
 export const dynamicParams = false;
 
 type Params = Promise<{ locale: string; coin: string }>;
@@ -48,7 +48,7 @@ const usdtExtra: Record<Locale, { guides: string; faq: (buy: string | null, sell
     guides: "USDT bo'yicha qo'llanmalar",
     faq: (buy, sell, buyAt, sellAt) => [
       ...(buy && sell
-        ? [{ q: "Bugun USDT qayerda arzonroq?", a: `Litsenziyali provayderlar orasida bugun USDT'ni eng arzon ${buyAt}da sotib olish mumkin: ${buy} so'm. Eng qimmat ${sellAt} sotib oladi: ${sell} so'm. Kurslar kuniga ikki marta yangilanadi.` }]
+        ? [{ q: "Bugun USDT qayerda arzonroq?", a: `Litsenziyali provayderlar orasida bugun USDT'ni eng arzon ${buyAt}da sotib olish mumkin: ${buy} so'm. Eng qimmat ${sellAt} sotib oladi: ${sell} so'm. Kurslar kuniga bir marta, ertalab yangilanadi.` }]
         : []),
       { q: "USDT kursi nega Markaziy bank dollar kursidan farq qiladi?", a: "Provayder USDT'ni bozor narxida oladi va o'z xarajatlari hamda foydasini qo'shadi. Shuning uchun sotib olish kursi dollar kursidan biroz yuqori, sotish kursi esa past bo'ladi. Ular orasidagi farq (spred) har bir provayderda har xil." },
       { q: "Toshkentda USDT'ni naqd pulga qayerda sotib olsa bo'ladi?", a: "Faqat NAPP litsenziyasiga ega kripto-do'konlarning ofislarida. Yuqoridagi jadvalda har bir provayderning Toshkentdagi ofislari xaritaga havola bilan ko'rsatilgan. Qo'ldan ayirboshlash MJtK 155-4-moddasi bo'yicha jarimaga olib keladi." },
@@ -58,7 +58,7 @@ const usdtExtra: Record<Locale, { guides: string; faq: (buy: string | null, sell
     guides: "Гайды про USDT",
     faq: (buy, sell, buyAt, sellAt) => [
       ...(buy && sell
-        ? [{ q: "Где сегодня дешевле купить USDT?", a: `Среди лицензированных провайдеров сегодня дешевле всего купить USDT в ${buyAt}: ${buy} сум. Дороже всего покупает ${sellAt}: ${sell} сум. Курсы обновляются дважды в день.` }]
+        ? [{ q: "Где сегодня дешевле купить USDT?", a: `Среди лицензированных провайдеров сегодня дешевле всего купить USDT в ${buyAt}: ${buy} сум. Дороже всего покупает ${sellAt}: ${sell} сум. Курсы обновляются раз в день, утром.` }]
         : []),
       { q: "Почему курс USDT отличается от курса доллара ЦБ?", a: "Провайдер берёт USDT по рыночной цене и добавляет свои расходы и маржу. Поэтому курс покупки немного выше курса доллара, а курс продажи ниже. Разница между ними (спред) у каждого провайдера своя." },
       { q: "Где купить USDT за наличные в Ташкенте?", a: "Только в офисах криптомагазинов с лицензией НАПП. В таблице выше у каждого провайдера указаны офисы в Ташкенте со ссылкой на карту. Обмен «с рук» карается штрафом по статье 155-4 КоАО." },
@@ -68,7 +68,7 @@ const usdtExtra: Record<Locale, { guides: string; faq: (buy: string | null, sell
     guides: "USDT guides",
     faq: (buy, sell, buyAt, sellAt) => [
       ...(buy && sell
-        ? [{ q: "Where is USDT cheapest today?", a: `Among licensed providers, USDT is cheapest to buy at ${buyAt} today: ${buy} UZS. ${sellAt} pays the most when you sell: ${sell} UZS. Rates are checked twice a day.` }]
+        ? [{ q: "Where is USDT cheapest today?", a: `Among licensed providers, USDT is cheapest to buy at ${buyAt} today: ${buy} UZS. ${sellAt} pays the most when you sell: ${sell} UZS. Rates are checked once a day, in the morning.` }]
         : []),
       { q: "Why is the USDT rate different from the Central Bank dollar rate?", a: "A provider gets USDT at the market price and adds its costs and margin, so the buy rate is a little above the dollar rate and the sell rate a little below. The gap between them (the spread) differs from provider to provider." },
       { q: "Where can I buy USDT for cash in Tashkent?", a: "Only at the offices of crypto shops licensed by NAPP. The table above lists each provider's Tashkent offices with a map link. Hand-to-hand exchange is fined under Article 155-4 of the Administrative Code." },

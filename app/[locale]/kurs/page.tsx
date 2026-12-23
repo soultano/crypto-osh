@@ -10,8 +10,9 @@ import type { Locale } from "@/lib/i18n";
 import { customPageMetadata } from "@/lib/meta";
 import { fmtUzs, getPrices } from "@/lib/prices";
 
-// Rebuilt in the background at most once an hour (matches lib/prices).
-export const revalidate = 3600;
+// Prices change once a day, with the morning deploy. The daily re-render only
+// retires old rates if that morning run fails.
+export const revalidate = 86400;
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;

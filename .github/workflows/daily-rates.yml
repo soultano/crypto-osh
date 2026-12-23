@@ -1,11 +1,10 @@
-# Refreshes the USDT/UZS rates table at 08:00, 10:30, 12:30 and 18:00 Tashkent
-# (10:30 and 12:30 pick up Unexpay's post in its Telegram channel)
-# from each exchanger's own API, commits content/usdt-rates.json to main so
-# Vercel redeploys the home page, saves a crypto price snapshot
-# (content/prices-snapshot.json) as the site's fallback, then posts the table
-# to Telegram once a day: from the first run that has Unexpay's rate for the
-# day (it posts it around 10:00), or from the first run after 12:00 without it
-# (scripts/rates/telegram.mts decides; content/telegram-posted.json remembers).
+# Refreshes the USDT/UZS rates and the crypto prices once a day, in the
+# morning (about 10:00 Tashkent), commits them to main so Vercel redeploys the
+# site once, and posts the table to Telegram.
+# What starts it: the end of the SEO agent's morning run, or GitHub's own
+# schedule as a backup (it often fires hours late). The "check" job lets only
+# the first automatic start between 09:45 and 20:00 Tashkent through, so there
+# is one commit and one Vercel build a day. A manual run always works.
 # Secrets (repo → Settings → Secrets and variables → Actions):
 #   ASTERIUM_API_USER       login for shop-rates.asterium.dev
 #   ASTERIUM_API_PASS       password for shop-rates.asterium.dev
@@ -14,11 +13,13 @@
 name: Daily USDT rates
 
 on:
+  workflow_run:
+    workflows: ["SEO agent"]
+    types: [completed]
   schedule:
-    - cron: "0 3 * * *"
-    - cron: "30 5 * * *"
-    - cron: "30 7 * * *"
-    - cron: "0 13 * * *"
+    - cron: "7 5 * * *"
+    - cron: "37 5 * * *"
+    - cron: "17 6 * * *"
   workflow_dispatch:
     inputs:
       post:
@@ -34,17 +35,44 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.today.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: today
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          now=$(TZ=Asia/Tashkent date +%H%M)
+          last=$(TZ=Asia/Tashkent date -d "$(jq -r '.fetchedAt // "2000-01-01"' content/prices-snapshot.json)" +%F)
+          echo "Tashkent time $now, last update $last"
+          if [ "$last" != "$(TZ=Asia/Tashkent date +%F)" ] && [ "$((10#$now))" -ge 945 ] && [ "$((10#$now))" -lt 2000 ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
   rates:
+    needs: check
+    if: needs.check.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 24
 
       - name: Save a snapshot of crypto prices
-        # The site's fallback when its own live requests fail (lib/prices.ts).
+        # The prices the site shows (lib/prices.ts).
         continue-on-error: true
         run: node scripts/rates/prices.mts
 
@@ -64,9 +92,9 @@ jobs:
           git push
 
       - name: Post to Telegram
-        # Every scheduled run asks; the script posts once a day (see above).
+        # The script posts once a day.
         # A manual run with "post" ticked posts right away.
-        if: github.event_name == 'schedule' || inputs.post
+        if: github.event_name != 'workflow_dispatch' || inputs.post
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_NEWS_CHAT_ID: ${{ secrets.TELEGRAM_NEWS_CHAT_ID }}
@@ -74,7 +102,7 @@ jobs:
         run: node scripts/rates/telegram.mts
 
       - name: Remember today's post
-        if: github.event_name == 'schedule' || inputs.post
+        if: github.event_name != 'workflow_dispatch' || inputs.post
         run: |
           git add content/telegram-posted.json 2>/dev/null || exit 0
           git diff --cached --quiet && exit 0
