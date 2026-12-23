@@ -52,7 +52,7 @@ export const usdtIndexText: Record<Locale, T> = {
     bestSell: (name, som) => `Sotishda eng ko'p to'lagan: ${name}, o'rtacha ${som} so'm.`,
     methodTitle: "Indeks qanday hisoblanadi",
     method: [
-      "Har kuni ikki marta NAPP litsenziyasiga ega provayderlarning (Voluto, Asterium, tcrypto, Unexpay va boshqalar) rasmiy sayti yoki ilovasidan 1 USDT sotib olish va sotish kursi olinadi.",
+      "Har kuni ertalab NAPP litsenziyasiga ega provayderlarning (Voluto, Asterium, tcrypto, Unexpay va boshqalar) rasmiy sayti yoki ilovasidan 1 USDT sotib olish va sotish kursi olinadi.",
       "Kunlik kurs: provayderlar kurslarining medianasi, shuning uchun bitta g'alati kurs indeksni siljitmaydi. Haftalik kurs: hafta kunlarining o'rtachasi (dushanbadan yakshanbagacha, Toshkent vaqti).",
       "Kurs tekshirilmagan kun hisobga olinmaydi, taxmin qilinmaydi. Ma'lumotlar 2026-yil 14-oktabrdan beri yig'ilmoqda.",
     ],
@@ -84,7 +84,7 @@ export const usdtIndexText: Record<Locale, T> = {
     bestSell: (name, som) => `Больше всего платил при продаже: ${name}, в среднем ${som} сум.`,
     methodTitle: "Как считается индекс",
     method: [
-      "Дважды в день мы берём курс покупки и продажи 1 USDT с официального сайта или приложения каждого провайдера с лицензией НАПП (Voluto, Asterium, tcrypto, Unexpay и другие).",
+      "Раз в день, утром, мы берём курс покупки и продажи 1 USDT с официального сайта или приложения каждого провайдера с лицензией НАПП (Voluto, Asterium, tcrypto, Unexpay и другие).",
       "Курс дня: медиана по провайдерам, поэтому один странный курс не сдвигает индекс. Курс недели: среднее по дням недели (с понедельника по воскресенье, по Ташкенту).",
       "День без проверенного курса не учитывается и не додумывается. Данные собираются с 14 октября 2026 года.",
     ],
@@ -116,7 +116,7 @@ export const usdtIndexText: Record<Locale, T> = {
     bestSell: (name, som) => `Paid the most when selling: ${name}, ${som} som on average.`,
     methodTitle: "How the index is calculated",
     method: [
-      "Twice a day we take the buy and sell rate for 1 USDT from the official site or app of each provider licensed by NAPP (Voluto, Asterium, tcrypto, Unexpay and others).",
+      "Once a day, in the morning, we take the buy and sell rate for 1 USDT from the official site or app of each provider licensed by NAPP (Voluto, Asterium, tcrypto, Unexpay and others).",
       "The day's rate is the median across providers, so one odd quote does not move the index. The week's rate is the average of its days (Monday to Sunday, Tashkent time).",
       "A day without a verified rate is left out, never guessed. Data has been collected since 14 October 2026.",
     ],

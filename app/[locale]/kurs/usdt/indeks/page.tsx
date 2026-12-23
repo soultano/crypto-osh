@@ -9,7 +9,7 @@ import { daily, weeks, type Week } from "@/lib/usdt-index";
 import { fmtSom } from "@/lib/usdt";
 
 // Weekly USDT/UZS index: a citable number for the press (kun.uz, gazeta.uz),
-// built from the rates the site already checks twice a day.
+// built from the rates the site already checks once a day.
 export const dynamicParams = false;
 
 type Params = Promise<{ locale: string }>;

@@ -228,7 +228,7 @@
     "reason": "GSC: query 'биткоин в сумах' appeared; sharpened snippet to win top rankings.",
     "since": "2026-12-17",
     "title": "Курс биткоина в сумах: сколько стоит 1 BTC сегодня",
-    "description": "Биткоин в сумах и долларах с обновлением каждые 10 минут. Калькулятор перевода BTC в UZS, график и законная покупка в Узбекистане."
+    "description": "Биткоин в сумах и долларах с обновлением каждое утро. Калькулятор перевода BTC в UZS, график и законная покупка в Узбекистане."
   },
   "ru/kurs/usdt": {
     "reason": "GSC: query 'usdt som' at pos 8 with 5 impressions; optimize title to capture buy/convert intent.",
@@ -451,7 +451,7 @@
     "reason": "GSC: pos 11 on 'ton sotib olish'; added purchase intent to title and meta description.",
     "since": "2026-12-17",
     "title": "TON narxi so'mda bugun va sotib olish: 1 TON kursi",
-    "description": "1 TON kursi so'mda va dollarda har 10 daqiqada yangilanadi. O'zbekistonda TON sotib olish yo'llari, kalkulyator va qonuniy qoidalar."
+    "description": "1 TON kursi so'mda va dollarda har kuni ertalab yangilanadi. O'zbekistonda TON sotib olish yo'llari, kalkulyator va qonuniy qoidalar."
   },
   "uz/kurs/usdt": {
     "reason": "Autocomplete & GSC: target query '1 usdt necha so'm' and 'usdt' to improve CTR.",

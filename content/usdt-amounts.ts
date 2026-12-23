@@ -49,7 +49,7 @@ export const usdtAmountText: Record<
       { q: `${n} USDT'ni qayerda sotib olish mumkin?`, a: "Faqat NAPP litsenziyasiga ega kripto-birja yoki kripto-do'konda. Telegram'dagi qo'ldan savdo va xorijiy birjalar P2P bo'limi jarimaga olib keladi." },
       { q: "Nega sotib olish va sotish narxi har xil?", a: "Provayder sotib olish va sotish kursi o'rtasidagi farqdan daromad oladi, ayrimlari komissiya ham oladi. Shuning uchun summani hisoblashda ikkala kursga ham qarang." },
     ],
-    legal: "Kurslar har bir provayderning saytidan kuniga ikki marta tekshiriladi. Ma'lumot uchun, investitsiya tavsiyasi emas.",
+    legal: "Kurslar har bir provayderning saytidan kuniga bir marta, ertalab tekshiriladi. Ma'lumot uchun, investitsiya tavsiyasi emas.",
   },
   ru: {
     metaTitle: (n) => `${n} USDT в сумах сегодня: сколько стоит`,
@@ -73,7 +73,7 @@ export const usdtAmountText: Record<
       { q: `Где купить ${n} USDT в Узбекистане?`, a: "Только на криптобирже или в криптомагазине с лицензией НАПП. Сделки «с рук» в Telegram и P2P на иностранных биржах грозят штрафом." },
       { q: "Почему цена покупки и продажи разная?", a: "Провайдер зарабатывает на разнице между курсом покупки и продажи, некоторые берут ещё и комиссию. Поэтому смотрите оба курса." },
     ],
-    legal: "Курсы проверяются на сайте каждого провайдера два раза в день. Для информации, не инвестиционный совет.",
+    legal: "Курсы проверяются на сайте каждого провайдера раз в день, утром. Для информации, не инвестиционный совет.",
   },
   en: {
     metaTitle: (n) => `${n} USDT to UZS today: price in som`,
@@ -97,6 +97,6 @@ export const usdtAmountText: Record<
       { q: `Where can I buy ${n} USDT in Uzbekistan?`, a: "Only at a crypto exchange or crypto shop licensed by NAPP. Hand-to-hand deals on Telegram and P2P on foreign exchanges carry fines." },
       { q: "Why are buy and sell prices different?", a: "Providers earn on the spread between their buy and sell rates, and some add a fee. Check both." },
     ],
-    legal: "Rates are checked on each provider's own site twice a day. For information only, not investment advice.",
+    legal: "Rates are checked on each provider's own site once a day, in the morning. For information only, not investment advice.",
   },
 };

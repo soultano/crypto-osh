@@ -25,7 +25,7 @@ function usdtBlock(): string[] {
   return [
     `## USDT to UZS today (${day(rates.updatedAt)})`,
     "",
-    `Rates of 1 USDT in Uzbek som at licensed providers, checked from each provider's own site or API twice a day: ${list}.` +
+    `Rates of 1 USDT in Uzbek som at licensed providers, checked from each provider's own site or API once a day: ${list}.` +
       (top.buy && top.sell ? ` Cheapest to buy: ${top.buy.name}. Best to sell: ${top.sell.name}.` : "") +
       ` Live table: ${url("ru", "/kurs")} (Russian), ${url("uz", "/kurs")} (Uzbek), ${url("en", "/kurs")} (English).`,
     "",
