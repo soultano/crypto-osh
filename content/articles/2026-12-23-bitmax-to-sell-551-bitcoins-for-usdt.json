@@ -1,0 +1,58 @@
+{
+  "slug": "2026-12-23-bitmax-to-sell-551-bitcoins-for-usdt",
+  "date": "2026-12-23T07:46:11+05:00",
+  "tags": [
+    "bitmax",
+    "bitcoin",
+    "usdt",
+    "treasury"
+  ],
+  "sources": [
+    {
+      "name": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/finance/bitmax-shares-surge-30-percent-firm-plans-sell-all-bitcoin/"
+    },
+    {
+      "name": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all"
+    },
+    {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc"
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc"
+    }
+  ],
+  "uz": {
+    "title": "Bitmax 301 mlrd so'mlik 551 bitkoinni sotadi",
+    "summary": "Janubiy Koreyaning Bitmax kompaniyasi o'z zaxirasidagi barcha 551,5 bitkoinni USDT ga almashtirishini e'lon qildi. Ushbu qarordan so'ng kompaniya aksiyalari birjada 30 foizga qimmatlashdi.",
+    "body": [
+      "Janubiy Koreya birjasida eng ko'p bitkoinga ega bo'lgan Bitmax kompaniyasi 551,5 BTC aktivini to'liq sotadi. Bu qariyb 25 million dollar, ya'ni Markaziy bank kursi bo'yicha taxminan 301 milliard so'm degani.",
+      "Kompaniya direktorlar kengashi bu qarorni 21-dekabr kuni tasdiqladi. Barcha tangalar bosqichma-bosqich birjalarda USDT stabilkoinlariga almashtiriladi. KOSDAQ birjasida hisobot e'lon qilingach, Bitmax aksiyalari bir kunda ruxsat etilgan 30 foizlik cheklovgacha ko'tarildi.",
+      "Bitmax bitkoin sotib olishni 2025-yilning mart oyida boshlagan edi. O'sha yilning birinchi yarmida kompaniya aksiyalari 420 foizga o'sgan bo'lsa, keyinchalik bozor pasayishga yuz tutdi. Rahbariyat narxlarning tez orada tiklanishiga ishonch yo'qligi sababli yo'qotishlarni to'xtatishga va mablag'ni energetika sohasiga yo'naltirishga qaror qildi."
+    ],
+    "take": "Yirik kompaniyalar tavakkalchilikdan qochish uchun zaxiralarini USDT kabi barqaror tangalarga o'tkazmoqda. O'zbekistondagi foydalanuvchilar ham bozor tebranishlarida mablag'larini asrash uchun stabilkoinlardan foydalanishi mumkin. USDT sotib olish yoki sotishda faqat NAPP litsenziyasiga ega mahalliy kripto-do'konlar va birjalar orqali ish yuriting."
+  },
+  "ru": {
+    "title": "Bitmax продаст 551 биткоин на 301 млрд сумов",
+    "summary": "Южнокорейская компания Bitmax объявила о продаже всех 551,5 биткоина за стейблкоины USDT. Совет директоров решил зафиксировать убытки, после чего акции фирмы взлетели на 30%.",
+    "body": [
+      "Bitmax, крупнейший корпоративный держатель биткоина на бирже Южной Кореи, переведёт в стейблкоины USDT все 551,5 BTC. Это почти 25 млн долларов, или около 301 млрд сумов по курсу Центрального банка.",
+      "Совет директоров компании утвердил это решение 21 декабря. Монеты планируют продавать частями на криптобиржах. Сразу после раскрытия информации на бирже KOSDAQ акции Bitmax выросли на 30%, уперевшись в дневной лимит роста.",
+      "Фирма начала скупать криптовалюту в марте 2025 года. В первой половине того года её акции подорожали на 420%, но позже рынок пошёл вниз. Руководство объяснило продажу тем, что сомневается в скором восстановлении курса биткоина, и решило перенаправить ресурсы на энергетические проекты."
+    ],
+    "take": "Когда публичные компании выходят из первой криптовалюты, они часто выбирают USDT как тихую гавань. Для держателей криптовалюты в Узбекистане это напоминание о том, как опасно держать резервы только в высоковолатильных активах. Если планируете зафиксировать прибыль или переждать колебания рынка, покупайте и продавайте USDT только через провайдеров с лицензией НАПП."
+  },
+  "en": {
+    "title": "Bitmax to sell 551 bitcoins worth $25M for USDT",
+    "summary": "South Korean treasury firm Bitmax plans to liquidate its entire 551.5 bitcoin holding into USDT. The company's shares jumped 30% following the announcement.",
+    "body": [
+      "Bitmax, South Korea's largest listed corporate bitcoin holder, plans to sell all 551.5 BTC in its treasury for USDT stablecoins. The holding is worth roughly $25 million, which equals about 301 billion Uzbek som at the official exchange rate.",
+      "The company's board approved the liquidation on December 21. Bitmax intends to sell the coins in batches across crypto exchanges. Following the regulatory filing, its shares surged 30% on the KOSDAQ exchange, hitting the daily upper limit.",
+      "Bitmax launched its bitcoin treasury strategy in March 2025, sending its stock up 420% during the first half of that year. Board members cited uncertainty over bitcoin's short-term price recovery, deciding to cut further losses and redirect capital into energy projects."
+    ],
+    "take": "Corporate treasuries often rotate out of volatile tokens into USDT to preserve liquidity during market downturns. Crypto owners in Uzbekistan who want to protect their savings from price swings should also evaluate their exposure. When rebalancing into stablecoins, stick strictly to exchanges and crypto shops licensed by NAPP."
+  }
+}
