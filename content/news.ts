@@ -100,7 +100,7 @@ export const newsText = { uz, ru, en };
 const pricesUz = {
   kicker: "Kripto kurslari",
   title: "Kripto narxi so'mda",
-  lead: "Bitcoin, Ethereum, USDT va boshqa mashhur kriptovalyutalarning bugungi narxi so'mda va dollarda. Narxlar har soatda yangilanadi.",
+  lead: "Bitcoin, Ethereum, USDT va boshqa mashhur kriptovalyutalarning bugungi narxi so'mda va dollarda. Narxlar har kuni ertalab yangilanadi.",
   metaTitle: "Bitcoin narxi so'mda bugun — kripto kurslari",
   metaDescription:
     "Bitcoin, Ethereum, USDT, TON va boshqa kriptovalyutalarning bugungi narxi so'mda. 1 bitcoin necha so'm, kalkulyator va Markaziy bank dollar kursi.",
@@ -131,7 +131,7 @@ const pricesUz = {
 const pricesRu: typeof pricesUz = {
   kicker: "Курс криптовалют",
   title: "Курс крипты в сумах",
-  lead: "Сегодняшняя цена биткоина, эфира, USDT и других популярных криптовалют в сумах и долларах. Цены обновляются каждый час.",
+  lead: "Сегодняшняя цена биткоина, эфира, USDT и других популярных криптовалют в сумах и долларах. Цены обновляются каждое утро.",
   metaTitle: "Курс биткоина в сумах сегодня — курсы криптовалют",
   metaDescription:
     "Курс биткоина, эфира, USDT, TON и других криптовалют в сумах на сегодня. Сколько стоит 1 биткоин в сумах, калькулятор и курс доллара ЦБ Узбекистана.",
@@ -162,7 +162,7 @@ const pricesRu: typeof pricesUz = {
 const pricesEn: typeof pricesUz = {
   kicker: "Crypto rates",
   title: "Crypto prices in Uzbek som",
-  lead: "Today's price of Bitcoin, Ether, USDT and other popular cryptocurrencies in som and dollars. Prices refresh every hour.",
+  lead: "Today's price of Bitcoin, Ether, USDT and other popular cryptocurrencies in som and dollars. Prices are updated every morning.",
   metaTitle: "Bitcoin price in UZS today — crypto rates",
   metaDescription:
     "Today's Bitcoin, Ether, USDT, TON and other crypto prices in Uzbek som. How much is 1 bitcoin in UZS, a converter and the Central Bank dollar rate.",
