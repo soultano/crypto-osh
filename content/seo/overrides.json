@@ -196,6 +196,12 @@
     "since": "2026-12-19",
     "description": "Complete list of licensed crypto shops in Uzbekistan for December 2026: official NAPP registry, locations and safe crypto exchange rules."
   },
+  "en/news/2026-12-21-telegram-wallet-ozbekistonda-qonuniymi": {
+    "reason": "Audit: title was 73 chars, shortened to 50 chars for Google display limits.",
+    "since": "2026-12-24",
+    "title": "Is Telegram Wallet Legal in Uzbekistan: NAPP Rules",
+    "description": "Legal status of Telegram Wallet in Uzbekistan: NAPP licensing rules, P2P risks under local laws, and safe custody practices for users."
+  },
   "en/videos": {
     "reason": "Audit: shortened description to 142 chars to prevent Google truncation.",
     "since": "2026-12-08",
@@ -406,6 +412,12 @@
     "since": "2026-12-19",
     "title": "Лицензированные криптомагазины Узбекистана: список",
     "description": "Полный реестр лицензированных крипто-магазинов Узбекистана на декабрь 2026 года: официальные провайдеры НАПП, адреса и безопасный обмен."
+  },
+  "ru/news/2026-12-21-telegram-wallet-ozbekistonda-qonuniymi": {
+    "reason": "Audit: title was 74 chars, shortened to 50 chars to avoid SERP cutoff.",
+    "since": "2026-12-24",
+    "title": "Telegram Wallet в Узбекистане: законность и риски",
+    "description": "Законен ли бот Wallet в Telegram в Узбекистане: позиция НАПП, риски нелицензированного P2P и правила безопасного хранения криптоактивов."
   },
   "ru/videos": {
     "reason": "Аудит: устранение дублирования описания раздела о нас и приведение длины к 138 символам.",
@@ -636,12 +648,6 @@
     "title": "O'zbekistonda P2P kripto savdosi: qoidalar va xavflar",
     "description": "O'zbekistonda jismoniy shaxslar o'rtasida P2P kriptovalyuta savdosi qoidalari, qonuniy cheklovlar, firibgarlik xavflari va НАПП talablari."
   },
-  "uz/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers": {
-    "reason": "Аудит: заголовок был 82 знака, description 183 знака. Сокращено для мобильной выдачи Google.",
-    "since": "2026-12-09",
-    "title": "SEC brokerlarga kriptovalyuta saqlashga ruxsat bermoqchi",
-    "description": "AQSH SEC komissiyasi litsenziyalangan brokerlarga mijozlar kripto aktivlarini saqlash qoidalarini yengillashtirishni taklif qildi."
-  },
   "uz/news/2026-12-10-kriptovalyuta-nima-oddiy-tilda": {
     "reason": "Audit: sarlavha 75 belgidan 55 belgiga qisqartirilib, mobil qidiruv talablariga moslandi.",
     "since": "2026-12-11",
@@ -687,6 +693,30 @@
     "since": "2026-12-22",
     "title": "T-FIRM birjasiga NAPP litsenziya berdi",
     "description": "NAPP O'zbekistonda yangi T-FIRM kriptobirjasiga rasmiy litsenziya berdi. Platforma imkoniyatlari, savdo shartlari va qonuniy talablar."
+  },
+  "uz/news/2026-12-20-o-zbekistonda-kriptovalyuta-sotib-olish": {
+    "reason": "Audit: title was 71 chars, trimmed to 49 chars for search snippet visibility.",
+    "since": "2026-12-24",
+    "title": "O'zbekistonda kriptovalyuta sotib olish yo'llari",
+    "description": "O'zbekistonda kriptovalyutani qonuniy sotib olish bo'yicha qo'llanma: НАПП litsenziyali birjalari, do'konlar va bank kartalari orqali to'lov."
+  },
+  "uz/news/2026-12-21-telegram-wallet-ozbekistonda-qonuniymi": {
+    "reason": "Audit: title was 82 chars, shortened to 50 chars for mobile snippet.",
+    "since": "2026-12-24",
+    "title": "Telegram Wallet O'zbekistonda qonuniymi: qoidalar",
+    "description": "Telegram Wallet hamyonining O'zbekistondagi huquqiy maqomi: НАПП talablari, P2P xatarlari va qonuniy foydalanish bo'yicha tavsiyalar."
+  },
+  "uz/news/2026-12-22-uznex-kriptobirjasi-ozbekistonda": {
+    "reason": "Audit: title was 83 chars and description 186 chars; trimmed to fit Google SERP.",
+    "since": "2026-12-24",
+    "title": "UZNEX kriptobirjasi: faoliyati va mablag'ni qaytarish",
+    "description": "UZNEX kriptobirjasining O'zbekistondagi faoliyati to'xtatilishi, mijozlar mablag'larini qaytarish tartibi va НАПП talablari tafsilotlari."
+  },
+  "uz/news/2026-12-23-arzon-usdt-sotib-olish-va-komissiyalar": {
+    "reason": "Audit: title was 71 chars, shortened to 49 chars to prevent SERP truncation.",
+    "since": "2026-12-24",
+    "title": "Arzon USDT sotib olish: provayderlar va xavflar",
+    "description": "O'zbekistonda arzon USDT sotib olish yo'llari: НАПП litsenziyasiga ega provayderlar komissiyalari va P2P firibgarliklaridan saqlanish choralari."
   },
   "uz/people": {
     "reason": "GSC: pos 7.7 on people queries; add targeted title to capture specialist searches.",

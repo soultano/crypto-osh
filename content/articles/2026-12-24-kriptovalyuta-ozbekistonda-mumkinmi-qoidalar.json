@@ -1,0 +1,70 @@
+{
+  "slug": "2026-12-24-kriptovalyuta-ozbekistonda-mumkinmi-qoidalar",
+  "date": "2026-12-24T15:33:59+05:00",
+  "tags": [
+    "qollanma",
+    "qonunchilik",
+    "napp",
+    "xavfsizlik"
+  ],
+  "sources": [
+    {
+      "name": "NAPP litsenziyalar reyestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "Prezidentning PQ-3926-son qarori",
+      "url": "https://lex.uz/ru/docs/-3891616"
+    },
+    {
+      "name": "Gazeta.uz (MJtK 155-4-moddasi bo'yicha sud amaliyoti)",
+      "url": "https://www.gazeta.uz/oz/2024/06/13/crypto/"
+    },
+    {
+      "name": "Kursiv Media Uzbekistan",
+      "url": "https://uz.kursiv.media/uz/2024-02-02/ozbekistonda-kriptoindustriyasining-rivojlanishi/"
+    }
+  ],
+  "uz": {
+    "title": "Kriptovalyuta O'zbekistonda qonuniy: asosiy qoidalar",
+    "summary": "Kriptovalyuta O'zbekistonda mumkinmi degan savolga aniq javob: nima qonuniy, nima taqiqlangan va jarimaga tushmaslik uchun nimalarni bilish shart.",
+    "body": [
+      "O'zbekistonda kriptovalyuta taqiqlanganmi? Yo'q, kriptovalyuta taqiqlanmagan. Fuqarolar kripto-aktivlarni qonuniy sotib olishi, saqlashi va sotishi mumkin, biroq operatsiyalar faqat NAPPda litsenziyadan o'tgan mahalliy provayderlar orqali bajarilishi shart.",
+      "Kriptovalyuta bilan to'lov qilsa bo'ladimi? Yo'q, O'zbekiston hududida kriptoaktivlardan to'lov vositasi sifatida foydalanish qat'iyan man etilgan. Do'konlarda, kafelarda yoki xizmatlar uchun bitkoin yoki USDT qabul qilish qonunga ziddir.",
+      "Qayerdan qonuniy xarid qilish mumkin? Faqat NAPPdan tegishli litsenziya olgan kripto-birjalar va kripto-do'konlar orqali. Masalan, birjalar orasida Asterium hamda CoinPay litsenziyaga ega, kripto-do'konlar qatorida esa Voluto, Unexpay, tcrypto faoliyat yuritmoqda. Ilk UzNEX birjasining litsenziyasi esa 2026-yilda bekor qilingan.",
+      "Xarid qilish jarayoni qanday kechadi? Foydalanuvchi litsenziyali platformada ro'yxatdan o'tadi va shaxsini tasdiqlovchi KYC tekshiruvidan o'tadi. Shundan so'ng hisobni Uzcard yoki Humo bank kartalari orqali so'mda to'ldirib, kripto xarid qilish mumkin.",
+      "Noqonuniy P2P savdosi uchun qanday jazo bor? Litsenziyasiz xorijiy birjalar yoki Telegram orqali noqonuniy savdo qilganlarga Ma'muriy javobgarlik to'g'risidagi kodeksning 155-4-moddasi qo'llaniladi. Sud amaliyotida qoidabuzarlarga ma'muriy qamoq, jarima va operatsiyada ishlatilgan smartfonlarni musodara qilish choralari belgilangan; to'liq matnni lex.uz orqali tekshirish mumkin.",
+      "Kripto savdosidan olingan daromadga soliq bormi? Prezidentning PQ-3926-son qaroriga asosan jismoniy va yuridik shaxslarning kripto-aktivlar aylanmasi bilan bog'liq operatsiyalari soliqqa tortilmaydi va olingan foyda soliq bazasiga kiritilmaydi.",
+      "Provayderlar kurslarini qayerda solishtirish mumkin? Turli litsenziyali kripto-do'konlar va birjalar taklif etayotgan narxlarni /kurs sahifasida kuzatib borishingiz mumkin."
+    ],
+    "take": "O'zbekistonda kriptovalyuta qonuniy, lekin to'lov vositasi emas. Barcha operatsiyalarni faqat NAPP reyestridagi litsenziyali provayderlar orqali amalga oshiring va noqonuniy P2P bitimlaridan saqlaning."
+  },
+  "ru": {
+    "title": "Криптовалюта в Узбекистане разрешена: правила оборота",
+    "summary": "Разрешена ли криптовалюта в Узбекистане: что законно делать с активами, что строго запрещено и как избежать наказания по статье 155-4 КоАО.",
+    "body": [
+      "Запрещена ли криптовалюта в Узбекистане? Нет, не запрещена. Граждане имеют право покупать, хранить и продавать цифровые активы, но исключительно через зарегистрированных провайдеров услуг с лицензией НАПП.",
+      "Можно ли расплачиваться криптой за покупки? Нет, использование крипто-активов в качестве средства платежа на территории страны прямо запрещено. Оплачивать товары или услуги биткоином или USDT нельзя, расчеты ведутся исключительно в национальной валюте.",
+      "Где покупать активы легально? Только через лицензированные НАПП криптобиржи и криптомагазины. В реестре активны биржа Asterium и CoinPay, а также магазины Voluto, Unexpay, tcrypto и другие. Первая биржа UzNEX лишилась лицензии в 2026 году и закрылась.",
+      "Как устроен процесс покупки? Клиент проходит регистрацию и обязательную идентификацию KYC на платформе провайдера. После проверки аккаунта пополнить счет для сделки можно сумами с карт Uzcard или Humo.",
+      "Что грозит за нелегальный P2P-обмен? Сделки через иностранные площадки без местной лицензии подпадают под статью 155-4 КоАО. Суды назначают нарушителям административный арест, штрафы и конфискацию смартфонов; точные санкции проверяйте на lex.uz.",
+      "Платят ли физические лица налог на доход? Согласно постановлению Президента № ПП-3926, операции физических и юридических лиц по обороту крипто-активов не являются объектом налогообложения, а полученные доходы не включаются в налоговую базу.",
+      "Где проверять курсы перед сделкой? Актуальные котировки официальных криптомагазинов и бирж собраны на странице /kurs."
+    ],
+    "take": "Криптовалюта в Узбекистане законна как инвестиционный актив, но не как средство платежа. Покупайте активы только через компании из реестра НАПП и не рискуйте деньгами на нелегальном P2P."
+  },
+  "en": {
+    "title": "Crypto legality in Uzbekistan: official rules",
+    "summary": "Is cryptocurrency permitted in Uzbekistan: learn what trading activities are legal, what is prohibited, and how to avoid liability under local law.",
+    "body": [
+      "Is cryptocurrency banned in Uzbekistan? No, digital assets are legal. Citizens and residents can buy, hold, and sell them, provided all trades are conducted through locally licensed providers approved by NAPP.",
+      "Can cryptocurrency be used for payments? No, utilizing crypto-assets as a direct means of payment on the territory of Uzbekistan is strictly prohibited. Paying for goods, dining, or services with Bitcoin or USDT is unlawful.",
+      "Where can one trade legally? Strictly through NAPP-licensed crypto exchanges and shops. Active licensed exchanges include Asterium as well as CoinPay, while retail shops include Voluto, Unexpay, and tcrypto. Uzbekistan's first exchange, UzNEX, had its licence annulled in 2026.",
+      "How does the onboarding process work? Users register on a licensed provider platform and pass mandatory KYC verification. Following verification, Som balances can be funded using domestic bank cards such as Uzcard or Humo.",
+      "What are the penalties for unlicensed P2P trading? Off-platform transactions and trading on unauthorized foreign services are prosecuted under Article 155-4 of the Code of Administrative Responsibility. Documented court rulings apply detention, fines, and device confiscation; verify full statute texts on lex.uz.",
+      "Are individual crypto gains subject to income tax? Under Presidential Resolution PP-3926, operations related to crypto-asset circulation are exempt from taxation, and generated profits are excluded from the personal income tax base.",
+      "Where should users check rates? Before exchanging assets, compare live offerings from licensed domestic platforms directly on /kurs."
+    ],
+    "take": "Cryptocurrency in Uzbekistan is recognized as property, not legal tender. Transact only through entities listed in the official NAPP registry to remain safe and fully compliant."
+  }
+}

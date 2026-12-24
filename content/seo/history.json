@@ -577,5 +577,25 @@
         "position": 6
       }
     }
+  },
+  {
+    "date": "2026-12-24",
+    "changes": [
+      "removed override uz/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers",
+      "override uz/news/2026-12-23-arzon-usdt-sotib-olish-va-komissiyalar: Arzon USDT sotib olish: provayderlar va xavflar",
+      "override uz/news/2026-12-22-uznex-kriptobirjasi-ozbekistonda: UZNEX kriptobirjasi: faoliyati va mablag'ni qaytarish",
+      "override uz/news/2026-12-21-telegram-wallet-ozbekistonda-qonuniymi: Telegram Wallet O'zbekistonda qonuniymi: qoidalar",
+      "override ru/news/2026-12-21-telegram-wallet-ozbekistonda-qonuniymi: Telegram Wallet в Узбекистане: законность и риски",
+      "override en/news/2026-12-21-telegram-wallet-ozbekistonda-qonuniymi: Is Telegram Wallet Legal in Uzbekistan: NAPP Rules",
+      "override uz/news/2026-12-20-o-zbekistonda-kriptovalyuta-sotib-olish: O'zbekistonda kriptovalyuta sotib olish yo'llari",
+      "new guide 2026-12-24-kriptovalyuta-ozbekistonda-mumkinmi-qoidalar for \"kriptovalyuta o zbekistonda mumkinmi\""
+    ],
+    "articles": [
+      "2026-12-24-kriptovalyuta-ozbekistonda-mumkinmi-qoidalar"
+    ],
+    "totals": {
+      "clicks": 19,
+      "impressions": 172
+    }
   }
 ]
