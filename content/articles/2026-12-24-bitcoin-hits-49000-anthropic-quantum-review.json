@@ -1,0 +1,58 @@
+{
+  "slug": "2026-12-24-bitcoin-hits-49000-anthropic-quantum-review",
+  "date": "2026-12-24T07:57:25+05:00",
+  "tags": [
+    "bitcoin",
+    "anthropic",
+    "security",
+    "regulation"
+  ],
+  "sources": [
+    {
+      "name": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/house-leaders-urge-financial-institutions"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts"
+    },
+    {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621"
+    }
+  ],
+  "uz": {
+    "title": "Anthropic hisoboti ortidan bitkoin 49 000 dollarga yetdi",
+    "summary": "Anthropic kompaniyasi kvant xavflariga qarshi himoya bo'yicha tahlilini e'lon qilgach, bitkoin narxi 49 000 dollargacha ko'tarildi. Zcash esa 30 foizdan ko'proq qimmatlashdi.",
+    "body": [
+      "Anthropic kompaniyasining kriptografiya bo'yicha tadqiqoti e'lon qilingach, bitkoin narxi 7 foizga oshib, 49 000 dollarga yetdi. O'zbekiston Markaziy banki kursi bo'yicha bu taxminan 591 million so'm degani. Maxfiylikka yo'naltirilgan Zcash kriptovalyutasi esa 30 foizdan ko'proq qimmatlashdi.",
+      "Sun'iy intellekt ishlab chiqaruvchi Anthropic kompaniyasi bitkoin dasturchilarining hamyonlarga kvant kompyuterlariga chidamli zaxira imzolarini qo'shish taklifini o'rganib chiqdi. Kompaniya kriptovalyuta protokollarining himoyasi yetarli darajada ekanini qayd etdi va Zcash shifrlash tizimini eng mukammallaridan biri deb atadi.",
+      "Shu bilan birga, AQSH Kongressining Moliya va Razvedka qo'mitalari rahbarlari moliyaviy tashkilotlarga xat yuborib, post-kvant kriptografiyasiga o'tishni tezlashtirishni talab qildi. Keyinroq AQSHda inflyatsiya ko'rsatkichlari kutilganidan yuqori chiqqani sababli bitkoin narxi 47 000 dollargacha, ya'ni 567 million so'mgacha qaytdi."
+    ],
+    "take": "Kvant xavfi haqidagi xabarlar bozorga kuchli ta'sir qilishda davom etadi. Dasturchilar tarmoqni himoyalash ustida ishlayotganini ko'rib turibmiz, shuning uchun har bir texnik mish-mish ortidan vahimaga tushib tangalarni sotish shart emas. Agar kriptovalyutani so'mga aylantirmoqchi bo'lsangiz, bank kartangiz bloklanmasligi uchun faqat NAPPdagi litsenziyaga ega do'konlar va birjalardan foydalaning."
+  },
+  "ru": {
+    "title": "Биткоин вырос до 49 000 $ после отчета Anthropic",
+    "summary": "После публикации исследования Anthropic о защите сетей от квантовых угроз биткоин поднялся до 49 000 долларов, а монета Zcash прибавила более 30%.",
+    "body": [
+      "Биткоин поднялся на 7% и достиг отметки 49 000 $, что по курсу Центрального банка Узбекистана составляет около 591 млн сумов. Поводом для скачка стал отчет компании Anthropic о криптографической защите блокчейнов. Приватная монета Zcash на этих новостях подорожала более чем на 30%.",
+      "Anthropic провела анализ предложения разработчиков Биткоина, которые планируют добавить в кошельки резервные квантово-устойчивые подписи. Разработчики искусственного интеллекта пришли к выводу, что алгоритмы шифрования способны противостоять угрозам, а криптографию Zcash назвали одной из самых совершенных.",
+      "Тему поддержали в Конгрессе США: главы комитетов по финансовым услугам и разведке направили письмо банкам с призывом готовиться к переходу на постквантовое шифрование. Позже цена биткоина скорректировалась до 47 000 $ (около 567 млн сумов) из-за данных по инфляции в США."
+    ],
+    "take": "Колебания курса вокруг темы квантовых компьютеров показывают, что паниковать из-за технических заголовков не стоит: базовые блокчейны уже готовят обновления безопасности. Если вы выводите криптовалюту в сумы на узбекистанские карты, проверяйте платформу в реестре лицензированных провайдеров НАПП, чтобы не столкнуться с блокировками."
+  },
+  "en": {
+    "title": "Bitcoin hits $49,000 following Anthropic quantum review",
+    "summary": "Bitcoin rose to $49,000 and Zcash jumped over 30% after Anthropic published research evaluating post-quantum cryptography in crypto protocols.",
+    "body": [
+      "Bitcoin rose 7% to $49,000, which equals roughly 591 million som at the Central Bank of Uzbekistan exchange rate. The privacy coin Zcash jumped more than 30% on the same news.",
+      "The rally followed a research note by AI firm Anthropic reviewing a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets. Anthropic highlighted the strength of current encryption defenses and singled out Zcash cryptography as among the most sophisticated in use.",
+      "The discussion reached the US Capitol, where leaders of the House Financial Services and Intelligence committees sent letters urging financial institutions to adopt post-quantum cryptography without delay. Bitcoin later eased back to around $47,000, roughly 567 million som, following fresh US inflation data."
+    ],
+    "take": "Technical debates over quantum risks will keep swaying market prices, but core networks are actively testing protocol upgrades. Uzbek crypto holders do not need to dump assets on every technical headline. When cashing out to som cards, make sure to trade only through NAPP-licensed crypto shops and exchanges to prevent banking blocks."
+  }
+}
