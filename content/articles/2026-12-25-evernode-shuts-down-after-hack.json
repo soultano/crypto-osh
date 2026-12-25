@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-25-evernode-shuts-down-after-hack",
+  "date": "2026-12-25T07:57:19+05:00",
+  "tags": [
+    "evernode",
+    "hacks",
+    "security"
+  ],
+  "sources": [
+    {
+      "name": "CryptoSlate",
+      "url": "https://cryptoslate.com/evernode-plans-to-shut-down-after-hack-and-warns-against-buying-evr/"
+    },
+    {
+      "name": "The Defiant",
+      "url": "https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack"
+    },
+    {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr"
+    }
+  ],
+  "uz": {
+    "title": "Evernode xakerlik hujumi ortidan tarmoqni yopmoqda",
+    "summary": "Evernode loyihasi xakerlik hujumidan so'ng o'z tarmog'ini yopishini e'lon qildi va foydalanuvchilarni EVR tokenini sotib olmaslikka chaqirdi.",
+    "body": [
+      "Evernode xosting platformasi jamoasi xakerlik hujumi tufayli tarmoq faoliyatini to'xtatishga va uni qayta ishga tushirishga qaror qildi. Loyiha vakillari foydalanuvchilarga EVR tokenlarini xarid qilmaslik haqida qat'iy ogohlantirish berdi.",
+      "Protokolning aqlli shartnomalarida favqulodda to'xtatish imkoniyati ko'zda tutilmagan. Tizim qoidalarini o'zgartirish esa besh kundan ortiq vaqt oladi. Ovoz beruvchilar soni kamaygani sababli tajovuzkor qolgan EVR mablag'larini o'zlashtirib olish xavfi yuzaga keldi.",
+      "Dasturchilar hujumdan oldingi balanslar asosida yangi token chiqarishni rejalashtirmoqda. Yangi aktivlar tarmoq buzilishidan oldin EVR saqlagan foydalanuvchilarga tarqatiladi."
+    ],
+    "take": "O'zbekistondagi foydalanuvchilar uchun bu holat muammoga uchragan loyihalar tokenlarini arzon narxda sotib olish xavfli ekanini ko'rsatadi. Buzib kirilgan protokollar tokenini arzonlashdi deb olish o'rniga, rasmiy manbalardagi xabarlarni kuzatish zarur. Agar portfelingizda shubhali aktivlar bo'lsa, ularni tekshirib, xavfli shartnomalarga berilgan ruxsatlarni bekor qiling."
+  },
+  "ru": {
+    "title": "Evernode остановит сеть из-за взлома смарт-контрактов",
+    "summary": "Разработчики Evernode объявили об остановке сети после взлома и предупредили пользователей об опасности покупки токена EVR.",
+    "body": [
+      "Разработчики хостинг-платформы Evernode решили полностью закрыть и перезапустить сеть после взлома. Команда предупредила пользователей, что сейчас ни в коем случае нельзя покупать токен EVR на биржах.",
+      "В смарт-контрактах проекта не оказалось функции экстренной остановки, поэтому остановить вывод средств на ходу разработчики не смогли. При этом внесение изменений в код занимает больше пяти дней. Из-за снижения числа голосующих участников хакер мог вывести оставшиеся в пулах токены EVR.",
+      "Команда пообещала выпустить новый токен взамен скомпрометированного EVR. Его распределят между владельцами по снимку балансов, который зафиксировали до момента атаки."
+    ],
+    "take": "Для криптосообщества в Узбекистане эта история напоминает о рисках покупки подешевевших токенов после взлома проектов. Если проект взломали, спекулировать на просадке опасно: разработчики могут просто отказаться от старого токена и сделать перезапуск. Проверяйте новости проекта в официальных каналах перед любой сделкой на децентрализованных площадках."
+  },
+  "en": {
+    "title": "Evernode shuts down network after smart contract hack",
+    "summary": "Evernode announced it will shut down and relaunch its network after an exploit, warning users against purchasing EVR tokens.",
+    "body": [
+      "Hosting platform Evernode decided to shut down and relaunch its entire network following a smart contract exploit. The team urged users to avoid buying EVR tokens on the open market.",
+      "The project smart contracts lacked an emergency pause function, leaving developers unable to freeze funds immediately. Applying contract updates requires more than five days. A drop in active voters created the risk that the attacker could drain the remaining EVR reserves.",
+      "Evernode plans to deploy a replacement token to recover from the incident. The team stated that the new tokens will be distributed based on wallet balances recorded prior to the attack."
+    ],
+    "take": "This incident highlights why buying sharply discounted tokens after a protocol hack carries severe risks for crypto holders in Uzbekistan. Developers frequently abandon compromised contracts and launch fresh tokens based on pre-hack snapshots. Always verify announcements through official project channels before attempting to trade affected assets."
+  }
+}
