@@ -196,6 +196,12 @@
     "since": "2026-12-19",
     "description": "Complete list of licensed crypto shops in Uzbekistan for December 2026: official NAPP registry, locations and safe crypto exchange rules."
   },
+  "en/news/2026-12-21-kyrgyzstan-halts-firm-over-eu-crypto-sanctions": {
+    "reason": "Audit: сокращение meta description со 188 до 132 символов для Google SERP.",
+    "since": "2026-12-25",
+    "title": "Kyrgyzstan Suspends Firm Over EU Crypto Sanctions",
+    "description": "Kyrgyz authorities halted operations of a crypto firm amid EU sanctions compliance. Regulatory developments and Central Asian impact."
+  },
   "en/news/2026-12-21-telegram-wallet-ozbekistonda-qonuniymi": {
     "reason": "Audit: title was 73 chars, shortened to 50 chars for Google display limits.",
     "since": "2026-12-24",
@@ -419,6 +425,12 @@
     "title": "Telegram Wallet в Узбекистане: законность и риски",
     "description": "Законен ли бот Wallet в Telegram в Узбекистане: позиция НАПП, риски нелицензированного P2P и правила безопасного хранения криптоактивов."
   },
+  "ru/news/2026-12-23-bitmax-to-sell-551-bitcoins-for-usdt": {
+    "reason": "Audit: сокращение meta description со 174 до 130 знаков под лимиты поисковых сниппетов.",
+    "since": "2026-12-25",
+    "title": "Bitmax продаст 551 биткоин на 301 млрд сумов",
+    "description": "Bitmax выставит на продажу 551 BTC за стейблкоины USDT. Как крупная ликвидация скажется на курсе биткоина и сумовом эквиваленте."
+  },
   "ru/videos": {
     "reason": "Аудит: устранение дублирования описания раздела о нас и приведение длины к 138 символам.",
     "since": "2026-12-08",
@@ -615,10 +627,10 @@
     "description": "Binance kriptobirjasi 15 milliard dollarlik bitcoin zaxiralarini yangi sovuq hamyonlarga o'tkazdi. Sabablar va foydalanuvchilar xavfsizligi."
   },
   "uz/news/2026-12-08-bitcoin-developers-propose-post-quantum-upgrade": {
-    "reason": "Аудит: заголовок 90 символов. Сокращен до 57 символов.",
-    "since": "2026-12-08",
-    "title": "Bitcoin dasturchilari kvant himoyasi rejasini taklif qildi",
-    "description": "Bitcoin tarmog'ini kvant kompyuterlari buzishidan saqlash uchun yangilanish rejasi e'lon qilindi. Tafsilotlar va O'zbekiston uchun ma'nosi."
+    "reason": "Audit: сокращение title с 71 до 50 символов во избежание усечения в поиске.",
+    "since": "2026-12-25",
+    "title": "Bitcoin dasturchilari kvant himoyasini taklif qildi",
+    "description": "Bitcoin tarmog'ini kvant hisoblash xavfidan himoyalash bo'yicha yangi taklif kiritildi. Texnik jihatlar va xavfsizlik choralari."
   },
   "uz/news/2026-12-08-kripto-soliq-ozbekistonda": {
     "reason": "Аудит: description был 205 знаков. Сокращен до 127 знаков.",
@@ -700,6 +712,12 @@
     "title": "O'zbekistonda kriptovalyuta sotib olish yo'llari",
     "description": "O'zbekistonda kriptovalyutani qonuniy sotib olish bo'yicha qo'llanma: НАПП litsenziyali birjalari, do'konlar va bank kartalari orqali to'lov."
   },
+  "uz/news/2026-12-21-kyrgyzstan-halts-firm-over-eu-crypto-sanctions": {
+    "reason": "Audit: укорочен meta description с 226 до 130 знаков для корректного мобильного сниппета.",
+    "since": "2026-12-25",
+    "title": "Qirg'izistonda YEI sanksiyalari sabab kompaniya yopildi",
+    "description": "Qirg'iziston hukumati Yevroittifoq sanksiyalari tufayli kripto kompaniya faoliyatini to'xtatdi. Mintaqadagi xavflar va qoidalar."
+  },
   "uz/news/2026-12-21-telegram-wallet-ozbekistonda-qonuniymi": {
     "reason": "Audit: title was 82 chars, shortened to 50 chars for mobile snippet.",
     "since": "2026-12-24",
@@ -717,6 +735,18 @@
     "since": "2026-12-24",
     "title": "Arzon USDT sotib olish: provayderlar va xavflar",
     "description": "O'zbekistonda arzon USDT sotib olish yo'llari: НАПП litsenziyasiga ega provayderlar komissiyalari va P2P firibgarliklaridan saqlanish choralari."
+  },
+  "uz/news/2026-12-23-bitmax-to-sell-551-bitcoins-for-usdt": {
+    "reason": "Audit: сокращение meta description со 188 до 122 знаков для стандартов поисковой выдачи.",
+    "since": "2026-12-25",
+    "title": "Bitmax 551 bitcoinni 301 mlrd so'mga sotadi",
+    "description": "Bitmax birjasi 551 BTC aktivini USDT-ga almashtirishini e'lon qildi. Bozor likvidligi va so'mdagi hisob-kitoblar tahlili."
+  },
+  "uz/news/2026-12-24-bitcoin-hits-49000-anthropic-quantum-review": {
+    "reason": "Audit: сокращение meta description со 174 до 129 символов для предотвращения обрезки в SERP.",
+    "since": "2026-12-25",
+    "title": "Bitkoin $49 000 ga ko'tarildi: Anthropic hisoboti",
+    "description": "Anthropic shifrlash tahlilidan so'ng bitkoin 49 000 dollargacha o'sdi. Bozor tiklanishi va O'zbekiston treyderlari uchun xulosalar."
   },
   "uz/people": {
     "reason": "GSC: pos 7.7 on people queries; add targeted title to capture specialist searches.",

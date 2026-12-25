@@ -597,5 +597,24 @@
       "clicks": 19,
       "impressions": 172
     }
+  },
+  {
+    "date": "2026-12-25",
+    "changes": [
+      "override uz/news/2026-12-24-bitcoin-hits-49000-anthropic-quantum-review: Bitkoin $49 000 ga ko'tarildi: Anthropic hisoboti",
+      "override ru/news/2026-12-23-bitmax-to-sell-551-bitcoins-for-usdt: Bitmax продаст 551 биткоин на 301 млрд сумов",
+      "override uz/news/2026-12-23-bitmax-to-sell-551-bitcoins-for-usdt: Bitmax 551 bitcoinni 301 mlrd so'mga sotadi",
+      "override uz/news/2026-12-21-kyrgyzstan-halts-firm-over-eu-crypto-sanctions: Qirg'izistonda YEI sanksiyalari sabab kompaniya yopildi",
+      "override en/news/2026-12-21-kyrgyzstan-halts-firm-over-eu-crypto-sanctions: Kyrgyzstan Suspends Firm Over EU Crypto Sanctions",
+      "override uz/news/2026-12-08-bitcoin-developers-propose-post-quantum-upgrade: Bitcoin dasturchilari kvant himoyasini taklif qildi",
+      "new guide 2026-12-25-ton-sotib-olish-ozbekistonda-qollanma for \"ton sotib olish\""
+    ],
+    "articles": [
+      "2026-12-25-ton-sotib-olish-ozbekistonda-qollanma"
+    ],
+    "totals": {
+      "clicks": 19,
+      "impressions": 181
+    }
   }
 ]

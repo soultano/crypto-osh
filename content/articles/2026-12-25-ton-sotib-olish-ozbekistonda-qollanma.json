@@ -1,0 +1,70 @@
+{
+  "slug": "2026-12-25-ton-sotib-olish-ozbekistonda-qollanma",
+  "date": "2026-12-25T15:43:34+05:00",
+  "tags": [
+    "qollanma",
+    "ton",
+    "kriptovalyuta",
+    "uzcard",
+    "humo"
+  ],
+  "sources": [
+    {
+      "name": "NAPP litsenziyalar reestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "Aspiro blogi: Toncoin qanday sotib olinadi",
+      "url": "https://www.aspiroapp.com/uz/blog/toncoin-ton-sotib-olish/"
+    },
+    {
+      "name": "Bitget: O'zbekistonda TON sotib olish",
+      "url": "https://www.bitget.com/uz/how-to-buy/toncoin/uzbekistan"
+    }
+  ],
+  "uz": {
+    "title": "TON sotib olish: O'zbekistonda amaliy qo'llanma",
+    "summary": "O'zbekistonda TON sotib olish bo'yicha amaliy yo'riqnoma: NAPP litsenziyalari, birja va do'konlar, to'lov usullari, memo qoidalari va xavfsizlik choralari.",
+    "body": [
+      "TON nima va u nima uchun kerak? TON — dastlab Telegram jamoasi tomonidan ishlab chiqilgan blokcheyn bo'lib, keyinchalik uni ochiq dasturchilar hamjamiyati rivojlantirishda davom etdi. Tarmoq Telegram ichidagi hamyon, mini-ilovalar va turli xizmatlar bilan bog'langan. Toncoin tangasi tarmoq komissiyalarini to'lash va hisob-kitoblar uchun ishlatiladi.",
+      "O'zbekistonda kripto sohasini kim nazorat qiladi? O'zbekistonda kripto-aktivlar aylanmasi sohasini tartibga solish, ruxsat berish va litsenziyalash bilan Istiqbolli loyihalar milliy agentligi (NAPP) shug'ullanadi. Agentlik soha bo'yicha me'yoriy hujjatlar va litsenziyalar hisobini yuritadi.",
+      "NAPP reestridan qaysi provayderlarni topish mumkin? NAPP elektron reestrida faoliyat yurituvchi litsenziyali subyektlar ro'yxatga olingan. Ular orasida hamkorimiz Asterium birjasi, Binance hamkori hisoblangan CoinPay birjasi, shuningdek Voluto (PAYNET CRYPTO), Unexpay (UNEX PAYMENTS), tcrypto (T-REX) va @MONETEXbot kabi kripto-do'konlar mavjud. Telegramdagi hamyon xizmatlari uchun esa TGHAMYON kripto-depozitariysi ro'yxatdan o'tgan.",
+      "Ro'yxatdan o'tish va verifikatsiya (KYC) qanday o'tadi? Litsenziyali servislar va birjalarda hisob ochishda pasport yoki ID-karta orqali shaxsni tasdiqlash (KYC) talab etiladi. Akkauntingiz xavfsizligini ta'minlash uchun hisobni to'ldirishdan avval ikki bosqichli autentifikatsiya (2FA) va antifishing kodini faollashtirish zarur.",
+      "Hisobni to'ldirish va xarid qilish qanday kechadi? Foydalanuvchilar platformalarda bank kartalari orqali to'lov qilishi yoki balansni USDT yordamida to'ldirib, TON xaridini amalga oshirishi mumkin. Notanish shaxslarning shaxsiy kartalariga to'g'ridan-to'g'ri pul o'tkazish firibgarlarga mablag' yo'qotish xavfini keltirib chiqaradi.",
+      "Birja balansiga o'tkazishda memo nima uchun kerak? TON tangalarini shaxsiy hamyonda saqlash yoki birja hisobiga o'tkazish mumkin. Mablag'ni birjaga yo'naltirayotganda manzil bilan birga platforma beradigan izoh yoki kommentni (memo) aniq kiritish shart, aks holda tizim o'tkazma aynan sizga tegishli ekanini aniqlay olmaydi.",
+      "Saqlashda qanday xavflardan ehtiyot bo'lish zarur? Telegramdagi soxta kanallar, botlar va «bepul TON tarqatish» aksiyalari keng tarqalgan fishing usullaridan hisoblanadi. Shuningdek, litsenziyasi to'xtatilgan yoki muddati tugagan tashkilotlar bilan ishlashdan ehtiyot bo'lish lozim.",
+      "Joriy kurslar va takliflarni qayerda kuzatish mumkin? Har bir platformaning xizmat haqi va almashuv ko'rsatkichlari mustaqil shakllanadi. Litsenziyali mahalliy provayderlarning takliflarini taqqoslash va yangilangan ma'lumotlarni ko'rish uchun /kurs sahifasiga kiring."
+    ],
+    "take": "TON bilan ishlashda NAPP reestridagi provayderlar holatini tekshiring, birjaga o'tkazishda memoni unutmang va yangilanishlarni /kurs orqali kuzatib boring."
+  },
+  "ru": {
+    "title": "Как купить TON в Узбекистане: практический гид",
+    "summary": "Руководство по покупке TON в Узбекистане: реестр НАПП, лицензированные биржи и магазины, оплата, правила memo и защита от мошенников.",
+    "body": [
+      "Что такое TON и для чего он нужен? TON — блокчейн, созданный командой Telegram, дальнейшее развитие которого продолжило открытое сообщество разработчиков. Сеть интегрирована с сервисами мессенджера: встроенным кошельком, мини-приложениями и внутренними расчетами. Toncoin необходим для оплаты сетевых комиссий и транзакций.",
+      "Кто регулирует крипто-активы в Узбекистане? Государственным учреждением по регулированию, лицензированию и осуществлению разрешительных процедур в сфере оборота крипто-активов в Узбекистане выступает Национальное агентство перспективных проектов (НАПП).",
+      "Какие провайдеры есть в реестре НАПП? В официальном реестре НАПП указаны действующие участники рынка. Среди них крипто-биржа Asterium (наш партнер), биржа CoinPay (партнер Binance), а также крипто-магазины Voluto (PAYNET CRYPTO), Unexpay (UNEX PAYMENTS), tcrypto (T-REX) и @MONETEXbot. Для сервиса кошелька в Telegram зарегистрирован крипто-депозитарий TGHAMYON.",
+      "Как проходит регистрация и верификация (KYC)? На платформах провайдеров пользователь регистрируется и проходит подтверждение личности по ID-карте или паспорту. Для защиты аккаунта перед внесением средств необходимо подключить двухфакторную аутентификацию (2FA) и антифишинговый код.",
+      "Как пополнить счет и оплатить покупку? Пополнение и покупка на сервисах доступны с использованием банковских карт, а также через торговые пары с USDT. Переводы на карты неизвестных частных лиц вне официальных сервисов сопряжены с высоким риском потери денег.",
+      "Зачем нужен комментарий (memo) при переводе на биржу? TON можно хранить на некастодиальном кошельке или переводить на баланс биржи. При отправке монет на биржевой адрес обязательно указывайте комментарий (memo), иначе биржа не сможет зачислить средства на ваш аккаунт без обращения в поддержку.",
+      "Каких рисков и мошенников следует остерегаться? Основные угрозы в сети TON связаны с фишингом: поддельными ботами, копиями каналов и предложениями «бесплатной раздачи TON». Также важно обращать внимание на статус лицензий организаций в реестре НАПП.",
+      "Где проверить актуальные курсы и предложения? Условия сделок и котировки на платформах различаются. Сравнить предложения местных лицензированных провайдеров можно в специальном разделе /kurs."
+    ],
+    "take": "Перед операциями с TON проверяйте статус провайдера в реестре НАПП, всегда вводите memo при переводах на биржу и следите за условиями на /kurs."
+  },
+  "en": {
+    "title": "How to Buy TON in Uzbekistan: A Practical Guide",
+    "summary": "A practical guide to buying TON in Uzbekistan: NAPP licence registry, exchanges and shops, payment methods, memo rules, and fraud protection.",
+    "body": [
+      "What is TON and what is it used for? TON is a blockchain originally designed by the Telegram team and subsequently maintained by an open developer community. The network powers ecosystem services such as Telegram's built-in wallet and mini-apps, with Toncoin used to pay transaction fees and settlements.",
+      "Who regulates crypto-assets in Uzbekistan? The National Agency for Perspective Projects (NAPP) is the state authority responsible for regulation, licensing, and permitting procedures in the sphere of crypto-asset turnover in Uzbekistan.",
+      "Which providers are listed in the NAPP registry? Active licence holders can be verified in NAPP's electronic registry. These include our partner exchange Asterium, Binance's local partner exchange CoinPay, alongside crypto shops such as Voluto (PAYNET CRYPTO), Unexpay (UNEX PAYMENTS), tcrypto (T-REX), and @MONETEXbot. For Telegram wallet services, TGHAMYON holds a crypto depository licence.",
+      "How do registration and KYC verification work? Users register on licensed platforms by completing identity verification (KYC) using a passport or national ID card. To keep accounts secure, enable two-factor authentication (2FA) and an anti-phishing code before depositing any funds.",
+      "How do funding and payments work? Accounts can typically be funded via domestic bank cards or through spot pairs with USDT. Transferring funds directly to personal cards of unverified third parties carries a significant risk of financial fraud.",
+      "Why is a memo required when transferring to an exchange? You can store TON in a private wallet or transfer it to an exchange balance. When sending funds to an exchange address, you must include the memo or comment tag provided by the platform, otherwise the system cannot automatically credit your deposit.",
+      "What risks and scams should you watch out for? The most frequent scams involve phishing through fraudulent Telegram bots, copycat channels, and fake 'free TON giveaway' campaigns. Also check that service providers do not have suspended licences in the NAPP registry.",
+      "Where can you check live rates and offers? Fees and pricing differ across platforms. To review live quotes and compare market offerings from local licensed providers, visit /kurs."
+    ],
+    "take": "When acquiring TON, verify provider details in the official NAPP registry, never omit the memo tag when transferring to exchanges, and check live rates at /kurs."
+  }
+}
