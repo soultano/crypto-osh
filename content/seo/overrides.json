@@ -51,6 +51,12 @@
     "title": "Bitcoin Core Discloses Three Patched Security Bugs",
     "description": "Bitcoin Core developers disclosed three patched security vulnerabilities in the node software. Technical details and user safety implications."
   },
+  "en/news/2026-11-12-msci-removes-strategy-from-its-usa-index": {
+    "reason": "Audit: title was 86 chars; trimmed to 45 chars to avoid search truncation.",
+    "since": "2026-12-26",
+    "title": "MSCI Drops MicroStrategy from US Equity Index",
+    "description": "Index compiler MSCI excluded Michael Saylor's MicroStrategy from its US stock index. Rationale behind the decision and market reaction."
+  },
   "en/news/2026-11-13-bitcoin-falls-below-69000-lowest-since-august": {
     "reason": "GSC: pos 4.3 with 0% CTR; shortened title from 71 to 48 chars and description from 174 to 136 chars.",
     "since": "2026-12-16",
@@ -74,6 +80,12 @@
     "since": "2026-12-15",
     "title": "Nakamoto Owes Kraken More Than Its Market Capital",
     "description": "Bitcoin holding firm Nakamoto owes Kraken exchange more than its total capital. Financial disclosures and implications for crypto markets."
+  },
+  "en/news/2026-11-14-trump-names-democrats-and-republicans-to-sec-cftc": {
+    "reason": "Audit: title was 82 chars, description 188 chars; adjusted to fit Google limits.",
+    "since": "2026-12-26",
+    "title": "Trump Nominates Bipartisan Candidates to SEC and CFTC",
+    "description": "Donald Trump announced nominees from both parties for leadership roles at the SEC and CFTC. Potential regulatory shifts for the crypto industry."
   },
   "en/news/2026-11-15-bitcoin-drops-below-63000-as-liquidations-hit-2": {
     "reason": "Audit: title shortened from 84 to 51 characters to fit SERP display limits.",
@@ -259,6 +271,18 @@
     "since": "2026-12-21",
     "title": "Как купить USDT в Узбекистане законно: инструкция",
     "description": "Пошаговая инструкция по покупке USDT в Узбекистане через лицензированные крипто-магазины и биржи. Оплата картами Uzcard и Humo, комиссии и правила."
+  },
+  "ru/news/2026-11-10-north-korea-launders-binance-loot-through-memecoins": {
+    "reason": "Audit: title was 87 chars; shortened to 47 chars for clean SERP appearance.",
+    "since": "2026-12-26",
+    "title": "КНДР отмывает похищенную крипту через мемкоины",
+    "description": "Хакеры из Северной Кореи отмывают украденные с бирж активы через мемкоины и децентрализованные пулы. Аналитический отчет о схемах отмывания."
+  },
+  "ru/news/2026-11-11-binance-warns-ios-flaw-exposes-wallet-seed-phrases": {
+    "reason": "Audit: title was 73 chars, description 191 chars; shortened for SERP display.",
+    "since": "2026-12-26",
+    "title": "Binance предупредила об уязвимости iOS для сид-фраз",
+    "description": "Binance предупредила пользователей об ошибке в iOS, угрожающей сид-фразам криптокошельков. Рекомендации по безопасности и обновлению системы."
   },
   "ru/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs": {
     "reason": "Аудит: заголовок сокращен с 89 до 44 знаков для предотвращения обрезки в Google.",
@@ -495,6 +519,12 @@
     "title": "Binance buzilishi soxta ish suhbatidan boshlandi",
     "description": "Binance birjasidagi xakerlik hujumi soxta vakansiya va suhbat orqali amalga oshirildi. Kripto xavfsizligi hamda kiberxavflar."
   },
+  "uz/news/2026-11-10-north-korea-launders-binance-loot-through-memecoins": {
+    "reason": "Audit: title was 99 chars; shortened to 54 chars for mobile and desktop SERP.",
+    "since": "2026-12-26",
+    "title": "KXDR o'g'irlangan kriptoni memkoinlar orqali yuvmoqda",
+    "description": "Shimoliy Koreya xakerlari birjalardan o'g'irlangan kriptovalyutalarni memkoinlar orqali yuvmoqda. Kiberxavfsizlik hisoboti va sxemalar tahlili."
+  },
   "uz/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs": {
     "reason": "Audit: sarlavha 104 belgidan 49 belgiga qisqartirildi, qidiruv tizimlari kesib tashlamaydi.",
     "since": "2026-12-18",
@@ -659,6 +689,12 @@
     "since": "2026-12-10",
     "title": "O'zbekistonda P2P kripto savdosi: qoidalar va xavflar",
     "description": "O'zbekistonda jismoniy shaxslar o'rtasida P2P kriptovalyuta savdosi qoidalari, qonuniy cheklovlar, firibgarlik xavflari va НАПП talablari."
+  },
+  "uz/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers": {
+    "reason": "Audit: title was 82 chars, description 183 chars; trimmed to prevent truncation.",
+    "since": "2026-12-26",
+    "title": "SEC brokerlarga kripto saqlash qoidalarini taklif qildi",
+    "description": "AQSH SEC broker-dilerlarga mijozlar kriptovalyutasini saqlash bo'yicha yangi qoidalarni taqdim etdi. Moliyaviy bozorlar uchun asosiy talablar."
   },
   "uz/news/2026-12-10-kriptovalyuta-nima-oddiy-tilda": {
     "reason": "Audit: sarlavha 75 belgidan 55 belgiga qisqartirilib, mobil qidiruv talablariga moslandi.",

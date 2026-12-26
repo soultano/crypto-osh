@@ -616,5 +616,24 @@
       "clicks": 19,
       "impressions": 181
     }
+  },
+  {
+    "date": "2026-12-26",
+    "changes": [
+      "override uz/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers: SEC brokerlarga kripto saqlash qoidalarini taklif qildi",
+      "override ru/news/2026-11-11-binance-warns-ios-flaw-exposes-wallet-seed-phrases: Binance предупредила об уязвимости iOS для сид-фраз",
+      "override en/news/2026-11-14-trump-names-democrats-and-republicans-to-sec-cftc: Trump Nominates Bipartisan Candidates to SEC and CFTC",
+      "override ru/news/2026-11-10-north-korea-launders-binance-loot-through-memecoins: КНДР отмывает похищенную крипту через мемкоины",
+      "override uz/news/2026-11-10-north-korea-launders-binance-loot-through-memecoins: KXDR o'g'irlangan kriptoni memkoinlar orqali yuvmoqda",
+      "override en/news/2026-11-12-msci-removes-strategy-from-its-usa-index: MSCI Drops MicroStrategy from US Equity Index",
+      "new guide 2026-12-26-kriptovalyuta-hamyon-ozbekistonda for \"kriptovalyuta hamyon o'zbekiston\""
+    ],
+    "articles": [
+      "2026-12-26-kriptovalyuta-hamyon-ozbekistonda"
+    ],
+    "totals": {
+      "clicks": 19,
+      "impressions": 183
+    }
   }
 ]

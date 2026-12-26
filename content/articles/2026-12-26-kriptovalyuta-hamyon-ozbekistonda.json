@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-26-kriptovalyuta-hamyon-ozbekistonda",
+  "date": "2026-12-26T15:12:19+05:00",
+  "tags": [
+    "qollanma",
+    "hamyon",
+    "xavfsizlik",
+    "napp"
+  ],
+  "sources": [
+    {
+      "name": "NAPP litsenziyalar reyestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "O'zbekiston Respublikasi Qonunchilik ma'lumotlari milliy bazasi Lex.uz (PQ-3926)",
+      "url": "https://lex.uz/ru/docs/-3891616"
+    },
+    {
+      "name": "UzDaily: Telegram hamyoni O'zbekistonda",
+      "url": "https://www.uzdaily.uz/uz/o%CA%BBzbekistonda-kriptovalyuta-uchun-telegram-hamyoni-rasman-ishga-tushirildi/"
+    }
+  ],
+  "uz": {
+    "title": "O'zbekistonda kriptovalyuta hamyon: tanlash va qoidalar",
+    "summary": "O'zbekistonda kriptovalyuta hamyon ochish, aktivlarni xavfsiz saqlash va NAPP talablariga muvofiq qonuniy foydalanish bo'yicha amaliy qo'llanma.",
+    "body": [
+      "Kriptovalyuta hamyoni nima?",
+      "Kriptovalyuta hamyoni tangalarning o'zini emas, balki ularni boshqarish imkonini beruvchi maxfiy kalitlarni saqlaydi. Aktivlarning barchasi taqsimlangan blokcheyn tarmog'ida turadi, hamyon esa ma'lum bir manzil ustidan egalik huquqini tasdiqlaydi.",
+      "Qanday hamyon turlari mavjud?",
+      "Hamyonlar kastedial va nokastedial turlarga ajratiladi. Nokastedial hamyonlarda tiklash iborasi va maxfiy kalitlar to'liq egasining o'zida bo'ladi. Kastedial xizmatlarda esa kalitlar litsenziyaga ega operator yoki depozitariy serverlarida saqlanadi.",
+      "O'zbekiston qonunchiligi saqlashga ruxsat beradimi?",
+      "Ha, fuqarolarga kriptovalyutani shaxsiy hamyonlarda saqlash taqiqlanmagan. Biroq aktivlarni sotib olish va sotish operatsiyalari faqat NAPP tomonidan litsenziyalangan milliy provayderlar orqali amalga oshirilishi shart. Shuningdek, tovar va xizmatlar uchun to'lov qilish taqiqlangan.",
+      "Qaysi depozitariylar va hamyonlar rasmiy litsenziyaga ega?",
+      "O'zbekistonda depozitariy litsenziyasiga ega xizmatlar orqali mablag'larni qonuniy saqlash mumkin. Masalan, hamkorimiz Asterium (CD #0007, birja CE #0006), Lockton Hub (CD #0001), Paynet Crypto (Voluto, CD #0002), City Pay Gate (CD #0004) hamda Telegram ichidagi Wallet operatori TGHAMYON (CD #0006) NAPP reyestridan joy olgan.",
+      "Kriptovalyutani qayerdan olish va qayerga yechish mumkin?",
+      "Aktivlarni litsenziyali birjalar va do'konlar orqali Uzcard yoki Humo kartalari yordamida so'mga olish mumkin. Masalan, CoinPay yoki Asterium birjalarida xarid qilib, so'ng shaxsiy manzilga o'tkazish mumkin. Joriy narxlarni bilish uchun /kurs sahifasiga qarang.",
+      "Kripto saqlash va savdoga soliq bormi?",
+      "Prezidentning PQ-3926-son qaroriga asosan jismoniy va yuridik shaxslarning kripto-aktivlar aylanmasi bilan bog'liq operatsiyalari soliq solish obyekti hisoblanmaydi. Ushbu operatsiyalardan olingan daromadlar soliq bazasiga kiritilmaydi.",
+      "Maxfiy kalitlarni qanday himoyalash zarur?",
+      "Hamyon yaratishda beriladigan 12 yoki 24 ta so'zdan iborat tiklash iborasini hech qachon skrinshot qilmang va internetga ulamang. Katta summalarni apparat vositalarida saqlash va maxfiy kalitlarni qog'ozga yozib xavfsiz joyda saqlash tavsiya etiladi."
+    ],
+    "take": "Kriptovalyutani shaxsiy hamyonda yoki NAPP litsenziyasiga ega depozitariylarda saqlash qonuniy. So'mga almashtirishda faqat rasmiy provayderlardan foydalaning: notanish shaxslar bilan noqonuniy P2P qilish MJtK 155-4-moddasi bo'yicha javobgarlikka olib keladi."
+  },
+  "ru": {
+    "title": "Криптокошелек в Узбекистане: выбор и безопасность",
+    "summary": "Как выбрать и безопасно использовать криптокошелек в Узбекистане. Хранение активов, лицензированные сервисы и требования НАПП.",
+    "body": [
+      "Что такое криптокошелек?",
+      "Криптокошелек хранит не сами монеты, а криптографические ключи доступа к ним. Сами цифровые активы находятся в распределенной сети блокчейн, а кошелек удостоверяет право подписывать транзакции по конкретному адресу.",
+      "В чем разница кастодиальных и некастодиальных решений?",
+      "Некастодиальные кошельки дают полный контроль над сид-фразой только владельцу. В кастодиальных сервисах приватные ключи хранятся у оператора инфраструктуры, например, у лицензированного криптодепозитария или криптобиржи.",
+      "Разрешено ли хранить криптовалюту по законам Узбекистана?",
+      "Да, хранение криптовалюты на личных адресах гражданам не запрещено. Однако операции купли-продажи и обмена за сумы должны проходить исключительно через национальных провайдеров услуг с лицензией НАПП. Платить криптовалютой за обычные товары и услуги нельзя.",
+      "Какие депозитарии и кошельки имеют лицензию НАПП?",
+      "В официальном реестре НАПП в категории криптодепозитариев зарегистрированы Lockton Hub (CD #0001), Paynet Crypto под брендом Voluto (CD #0002), City Pay Gate (CD #0004), TGHAMYON для сервиса Wallet в Telegram (CD #0006) и наш партнер Asterium (CD #0007, также криптобиржа CE #0006).",
+      "Как безопасно покупать активы и выводить их на кошелек?",
+      "Покупка за сумы через Uzcard и Humo доступна на официальных платформах, таких как биржи Asterium и CoinPay (CE #0007). После покупки криптовалюту можно перевести на собственный некастодиальный адрес. Текущие курсы проверяйте на странице /kurs.",
+      "Облагаются ли доходы от криптовалюты налогом?",
+      "Согласно постановлению Президента № ПП-3926, операции физических и юридических лиц с криптоактивами не признаются объектом налогообложения. Полученные доходы не включаются в налогооблагаемую базу.",
+      "Как уберечь сид-фразу и ключи от кражи?",
+      "Фразу восстановления из 12 или 24 слов нельзя сохранять на скриншотах, в заметках смартфона или в мессенджерах. Для долгосрочного хранения крупных сумм подходят аппаратные устройства, а сид-фразу следует записать на бумаге и спрятать в надежном месте."
+    ],
+    "take": "Держать криптовалюту на личном кошельке или у лицензированных депозитариев законно. Покупайте и продавайте активы только через провайдеров из реестра НАПП: нелегальный P2P грозит ответственностью по статье 155-4 КоАО РУз."
+  },
+  "en": {
+    "title": "Crypto Wallet in Uzbekistan: Best Choices and Safety",
+    "summary": "Practical guide to choosing and securing a crypto wallet in Uzbekistan under NAPP rules and national legislation.",
+    "body": [
+      "What is a crypto wallet?",
+      "A crypto wallet does not hold actual coins; it stores the cryptographic private keys that allow you to manage funds on the blockchain. The assets live on the distributed ledger, while the wallet confirms your access rights.",
+      "Custodial versus self-custodial options",
+      "Self-custodial wallets keep the seed phrase entirely under your personal control. Custodial services, on the other hand, manage private keys via licensed infrastructure providers, such as local depositories or exchanges.",
+      "Is it legal to hold crypto in Uzbekistan?",
+      "Yes, citizens can lawfully hold digital assets in personal wallets. However, buying and selling crypto for Uzbek som is restricted to NAPP-licensed domestic providers. Using crypto assets as direct payment for goods and services is prohibited.",
+      "Which depositories and platforms hold official licences?",
+      "NAPP has licensed several entities under the crypto depository category: Lockton Hub (CD #0001), Paynet Crypto operating as Voluto (CD #0002), City Pay Gate (CD #0004), TGHAMYON for Wallet in Telegram (CD #0006), and our partner Asterium (CD #0007, along with exchange licence CE #0006).",
+      "How can you fund and withdraw from your wallet?",
+      "You can legally acquire assets using Uzcard or Humo bank cards via licensed exchanges such as Asterium or CoinPay (CE #0007) and then transfer them to your personal wallet. For real-time conversion rates, visit the /kurs page.",
+      "Are crypto assets subject to national income tax?",
+      "Under Presidential Decree PP-3926, operations involving crypto turnover by individuals and legal entities are exempt from taxation, and gains are not included in taxable income.",
+      "How should you protect your recovery phrase?",
+      "Never store your 12 or 24-word seed phrase in screenshots, text files, or cloud services. For significant holdings, use offline hardware devices, and write down the backup phrase on physical paper stored in a secure location."
+    ],
+    "take": "Holding cryptocurrency in self-custody or licensed depositories is legal in Uzbekistan. Always use NAPP-licensed providers for conversions to som; unauthorized P2P deals carry penalties under Article 155-4 of the Code of Administrative Responsibility."
+  }
+}
