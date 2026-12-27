@@ -1,0 +1,67 @@
+{
+  "slug": "2026-12-27-toshkentda-kripto-almashish-qoidalari",
+  "date": "2026-12-27T15:26:57+05:00",
+  "tags": [
+    "qollanma",
+    "toshkent",
+    "kripto-dokon",
+    "xavfsizlik"
+  ],
+  "sources": [
+    {
+      "name": "NAPP E-Registry",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "Crypto Osh Provider List",
+      "url": "https://www.cryptoosh.uz/uz/news/2026-12-18-litsenziyali-kripto-dokonlar-royxati"
+    },
+    {
+      "name": "Spot.uz",
+      "url": "https://www.spot.uz/oz/2026/11/24/crypto-operation/"
+    },
+    {
+      "name": "Gazeta.uz",
+      "url": "https://www.gazeta.uz/oz/2026/11/30/call-centr/"
+    }
+  ],
+  "uz": {
+    "title": "Toshkentda kripto almashish: litsenziyalar va xavfsiz yo'llar",
+    "summary": "Toshkentda USDT va kriptovalyuta almashish qoidalari: НАПП litsenziyasiga ega provayderlar, noqonuniy p2p xatarlari va rasmiy xizmatlar.",
+    "body": [
+      "Toshkentda ko'chadagi yoki Telegramdagi kriptoobmenniklar qonuniymi? Yo'q, O'zbekistonda xususiy ko'cha ayirboshlash shoxobchalari va Telegram orqali noqonuniy P2P bitimlar taqiqlangan. Kripto-aktivlar oldi-sotdisi faqat Istiqbolli loyihalar milliy agentligi (NAPP) litsenziyasiga ega bo'lgan provayderlar — kripto-birjalar va kripto-do'konlar orqali amalga oshirilishi shart.",
+      "Toshkentda qonuniy kripto almashish qanday ishlaydi? Rasmiy provayderlar mijozlarga USDT va boshqa aktivlarni so'mga xarid qilish yoki sotish imkonini beradi. Bitimlar Uzcard va Humo bank kartalari, bank hisobvaraqlari hamda rasmiy ofislar va Paynet terminallari orqali bajariladi. Har bir mijoz shaxsini tasdiqlovchi hujjat (pasport yoki ID-karta) bilan identifikatsiyadan o'tishi kerak.",
+      "Toshkentda qaysi provayderlar amaldagi NAPP litsenziyasiga ega? NAPP reestridan o'tgan rasmiy birjalar qatoriga hamkorimiz Asterium hamda Binance'ning mahalliy hamkori CoinPay kiradi. Amaldagi kripto-do'konlar safiga Voluto (PAYNET CRYPTO), tcrypto (T-REX), Unexpay (UNEX PAYMENTS), CityPay (CITY PAY GATE), NAQD-EX va Monetex kiradi. Crypto Express litsenziyasi bekor qilingan, CRYPTOCORP, C-CASH hamda T-FIRM do'koni litsenziyalari esa vaqtincha to'xtatilgan.",
+      "Noqonuniy kripto ayirboshlash uchun qanday javobgarlik bor? Litsenziyasiz platformalarda (masalan Bitget) yoki qo'lda noqonuniy kripto operatsiyalarini o'tkazish Jinoyat kodeksining 278-8-moddasi bo'yicha jinoiy javobgarlikka sabab bo'ladi. Qonunchilikdagi barcha normativ tafsilotlar va o'zgarishlarni lex.uz saytidan tekshirish mumkin.",
+      "Telegram va ko'chada naqd pulga almashishning qanday xatarlari bor? Huquqni muhofaza qiluvchi organlar Toshkentda yashirin koll-markazlar va noqonuniy zanjirlarni fosh etmoqda. Anonim shaxslar bilan bitim tuzganda firibgarlikka uchrash, soxta pul olish yoki jinoiy mablag'lar aylanmasiga aralashib qolib, bank kartalaringiz muzlatilishi xavfi yuqori.",
+      "Amaldagi USDT va kriptovalyuta kurslarini qayerda tekshirish mumkin? Har bir litsenziyali provayder o'z marjasini belgilaydi. Toshkentdagi rasmiy provayderlarning jonli kurslarini cryptoosh.uz/kurs sahifasida kuzatib borishingiz va taqqoslashingiz mumkin."
+    ],
+    "take": "Toshkentda kripto almashishdan oldin provayder litsenziyasini napp.uz reestridan tekshiring. Anonim Telegram guruhlardan qoching va kurslarni cryptoosh.uz/kurs sahifasida kuzating."
+  },
+  "ru": {
+    "title": "Обмен крипты в Ташкенте: лицензии НАПП и безопасные способы",
+    "summary": "Правила обмена USDT и криптовалюты в Ташкенте: провайдеры с лицензией НАПП, риски нелегального P2P и официальные сервисы.",
+    "body": [
+      "Законны ли уличные и Telegram-обменники в Ташкенте? Нет, работа частных обменных пунктов и нелегальный P2P-обмен через Telegram в Узбекистане запрещены. Торговля цифровыми активами разрешена исключительно через провайдеров с лицензией Национального агентства перспективных проектов (НАПП) — крипто-биржи и крипто-магазины.",
+      "Как устроен легальный обмен криптовалюты в Ташкенте? Лицензированные сервисы позволяют покупать и продавать USDT и другие монеты за сумы. Расчеты проходят через банковские карты Uzcard и Humo, банковские счета, а также наличными в официальных офисах или терминалах Paynet. Прохождение верификации по паспорту или ID-карте обязательно.",
+      "Какие провайдеры имеют действующие лицензии НАПП в Ташкенте? В реестре НАПП работают крипто-биржи Asterium (наш партнёр) и CoinPay (партнёр Binance), а также активные крипто-магазины Voluto (PAYNET CRYPTO), tcrypto (T-REX), Unexpay (UNEX PAYMENTS), CityPay (CITY PAY GATE), NAQD-EX и Monetex. Лицензия Crypto Express аннулирована, а у CRYPTOCORP, C-CASH и магазина T-FIRM действие лицензий приостановлено.",
+      "Какое наказание грозит за нелегальный обмен криптовалюты? Нелегальные операции без лицензии (например, на площадках вроде Bitget или с рук) подпадают под уголовную ответственность по статье 278-8 Уголовного кодекса. Подробные формулировки законов проверяйте на lex.uz.",
+      "В чём риски обмена криптовалюты с рук или через Telegram? Правоохранительные органы регулярно закрывают теневые колл-центры и нелегальные схемы в Ташкенте. Сделки с анонимами грозят потерей средств, получением фальшивых денег или блокировкой банковских карт из-за участия в обороте грязных средств.",
+      "Где проверять актуальные курсы USDT и криптовалют? Каждый лицензированный провайдер устанавливает свою комиссию. Сравнить текущие котировки всех официальных сервисов Узбекистана можно на странице cryptoosh.uz/kurs."
+    ],
+    "take": "Перед обменом крипты в Ташкенте проверьте лицензию провайдера в реестре napp.uz. Избегайте анонимных Telegram-групп и следите за курсами на cryptoosh.uz/kurs."
+  },
+  "en": {
+    "title": "Crypto Exchange in Tashkent: NAPP Licenses and Safe Ways",
+    "summary": "Rules for exchanging USDT and crypto in Tashkent: NAPP-licensed providers, underground P2P risks, and legal exchange channels.",
+    "body": [
+      "Are street and Telegram crypto exchangers legal in Tashkent? No, private offline exchange booths and illegal P2P trading via Telegram are prohibited in Uzbekistan. All cryptocurrency trades must strictly go through providers licensed by the National Agency for Perspective Projects (NAPP), such as crypto exchanges and crypto shops.",
+      "How does legal crypto exchange work in Tashkent? Licensed platforms allow clients to buy and sell USDT and digital assets for Uzbek som. Transactions are conducted via Uzcard and Humo bank cards, bank accounts, or in cash at official branch offices and Paynet terminals. Identity verification using a passport or ID card is mandatory.",
+      "Which providers hold active NAPP licenses in Tashkent? Active exchange license holders in the NAPP registry include our partner Asterium and Binance's local partner CoinPay. Active crypto shops include Voluto (PAYNET CRYPTO), tcrypto (T-REX), Unexpay (UNEX PAYMENTS), CityPay (CITY PAY GATE), NAQD-EX, and Monetex. Crypto Express's license was annulled, while CRYPTOCORP, C-CASH, and T-FIRM's shop license are suspended.",
+      "What penalties exist for illegal crypto trading? Conducting unlicensed crypto transactions (for instance, on platforms like Bitget or peer-to-peer with unlicensed brokers) triggers criminal prosecution under Article 278-8 of the Criminal Code. Exact statutory provisions can be checked on lex.uz.",
+      "What are the risks of P2P cash or Telegram exchanges? Law enforcement agencies frequently shut down illegal shadow call centers and fraud networks in Tashkent. Trading with anonymous entities exposes you to scams, counterfeit cash, or frozen bank cards due to money laundering investigations.",
+      "Where can you check current USDT and crypto exchange rates? Licensed providers set their own exchange fee margins. You can track and compare live USDT rates across authorized platforms on cryptoosh.uz/kurs."
+    ],
+    "take": "Always check the provider's active license on napp.uz before trading crypto in Tashkent. Avoid anonymous Telegram deals and track live rates at cryptoosh.uz/kurs."
+  }
+}

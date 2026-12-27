@@ -635,5 +635,24 @@
       "clicks": 19,
       "impressions": 183
     }
+  },
+  {
+    "date": "2026-12-27",
+    "changes": [
+      "override en/news/2026-11-14-twenty-one-capital-billion-profit-mostly-on-paper: Twenty One Capital: $1B Profit Remains on Paper",
+      "override uz/news/2026-11-11-binance-warns-ios-flaw-exposes-wallet-seed-phrases: Binance iOS zaifligi haqida ogohlantirdi",
+      "override en/news/2026-11-11-binance-warns-ios-flaw-exposes-wallet-seed-phrases: Binance Warns of iOS Flaw Exposing Seed Phrases",
+      "override ru/news/2026-11-11-goldman-citi-banks-270-million-stablecoin-project-faro: Goldman и Citi вложили $270 млн в проект Faro",
+      "override uz/news/2026-11-11-goldman-citi-banks-270-million-stablecoin-project-faro: Goldman va Citi Faro loyihasiga 270 mln $ tikdi",
+      "override en/news/2026-11-11-goldman-citi-banks-270-million-stablecoin-project-faro: Goldman and Citi Invest $270M in Faro Stablecoin",
+      "new guide 2026-12-27-toshkentda-kripto-almashish-qoidalari for \"toshkentda kripto almashish\""
+    ],
+    "articles": [
+      "2026-12-27-toshkentda-kripto-almashish-qoidalari"
+    ],
+    "totals": {
+      "clicks": 20,
+      "impressions": 190
+    }
   }
 ]

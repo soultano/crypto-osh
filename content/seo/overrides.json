@@ -45,6 +45,18 @@
     "title": "How to Buy USDT in Uzbekistan Legally: Step-by-Step",
     "description": "Learn how to buy USDT legally in Uzbekistan through licensed crypto shops and exchanges. Step-by-step verification, payment methods and NAPP rules."
   },
+  "en/news/2026-11-11-binance-warns-ios-flaw-exposes-wallet-seed-phrases": {
+    "reason": "Audit: title was 79 chars, description 191 chars; trimmed to ensure clean search appearance.",
+    "since": "2026-12-27",
+    "title": "Binance Warns of iOS Flaw Exposing Seed Phrases",
+    "description": "Binance warned users of an iOS security bug potentially exposing crypto wallet seed phrases. Security advice and recommended precautions."
+  },
+  "en/news/2026-11-11-goldman-citi-banks-270-million-stablecoin-project-faro": {
+    "reason": "Audit: shortened title from 92 to 48 characters to fit SERP display limits.",
+    "since": "2026-12-27",
+    "title": "Goldman and Citi Invest $270M in Faro Stablecoin",
+    "description": "Wall Street giants Goldman Sachs and Citigroup backed stablecoin project Faro with $270 million. Project details and banking integration."
+  },
   "en/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs": {
     "reason": "Audit: shortened title from 83 to 50 characters to prevent SERP truncation.",
     "since": "2026-12-18",
@@ -86,6 +98,12 @@
     "since": "2026-12-26",
     "title": "Trump Nominates Bipartisan Candidates to SEC and CFTC",
     "description": "Donald Trump announced nominees from both parties for leadership roles at the SEC and CFTC. Potential regulatory shifts for the crypto industry."
+  },
+  "en/news/2026-11-14-twenty-one-capital-billion-profit-mostly-on-paper": {
+    "reason": "Audit: title 86 chars and description 185 chars truncated in Google; shortened to fit SERP limits.",
+    "since": "2026-12-27",
+    "title": "Twenty One Capital: $1B Profit Remains on Paper",
+    "description": "Twenty One Capital recorded over $1B in profit, but most gains remain on paper. Breakdown of the fund balance sheet and market reaction."
   },
   "en/news/2026-11-15-bitcoin-drops-below-63000-as-liquidations-hit-2": {
     "reason": "Audit: title shortened from 84 to 51 characters to fit SERP display limits.",
@@ -283,6 +301,12 @@
     "since": "2026-12-26",
     "title": "Binance предупредила об уязвимости iOS для сид-фраз",
     "description": "Binance предупредила пользователей об ошибке в iOS, угрожающей сид-фразам криптокошельков. Рекомендации по безопасности и обновлению системы."
+  },
+  "ru/news/2026-11-11-goldman-citi-banks-270-million-stablecoin-project-faro": {
+    "reason": "Audit: заголовок сокращен с 87 до 45 символов для предотвращения обрезки в поисковой выдаче.",
+    "since": "2026-12-27",
+    "title": "Goldman и Citi вложили $270 млн в проект Faro",
+    "description": "Банки Goldman Sachs и Citigroup инвестировали 270 млн долларов в проект стейблкоина Faro. Детали сделки и влияние на банковский сектор."
   },
   "ru/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs": {
     "reason": "Аудит: заголовок сокращен с 89 до 44 знаков для предотвращения обрезки в Google.",
@@ -524,6 +548,18 @@
     "since": "2026-12-26",
     "title": "KXDR o'g'irlangan kriptoni memkoinlar orqali yuvmoqda",
     "description": "Shimoliy Koreya xakerlari birjalardan o'g'irlangan kriptovalyutalarni memkoinlar orqali yuvmoqda. Kiberxavfsizlik hisoboti va sxemalar tahlili."
+  },
+  "uz/news/2026-11-11-binance-warns-ios-flaw-exposes-wallet-seed-phrases": {
+    "reason": "Audit: sarlavha 85 belgidan 40 belgiga, tavsif 212 belgidan 137 belgiga qisqartirildi.",
+    "since": "2026-12-27",
+    "title": "Binance iOS zaifligi haqida ogohlantirdi",
+    "description": "Binance iOS tizimidagi xatolik sabab kriptohamyonlarning sid-iboralari xavf ostida qolishi mumkinligini bildirdi. Xavfsizlik choralari."
+  },
+  "uz/news/2026-11-11-goldman-citi-banks-270-million-stablecoin-project-faro": {
+    "reason": "Audit: sarlavha 96 belgidan 47 belgiga qisqartirildi, qidiruv tizimlari qirqib tashlamaydi.",
+    "since": "2026-12-27",
+    "title": "Goldman va Citi Faro loyihasiga 270 mln $ tikdi",
+    "description": "Goldman Sachs va Citigroup Faro steyblkoin loyihasiga 270 million dollar sarmoya kiritdi. Bitim tafsilotlari va bank sektori uchun ta'siri."
   },
   "uz/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs": {
     "reason": "Audit: sarlavha 104 belgidan 49 belgiga qisqartirildi, qidiruv tizimlari kesib tashlamaydi.",
