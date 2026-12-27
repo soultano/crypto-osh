@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-27-uzbek-sgb-busts-250m-illegal-crypto-network",
+  "date": "2026-12-27T07:58:47+05:00",
+  "tags": [
+    "uzbekistan",
+    "sgb",
+    "crime",
+    "p2p"
+  ],
+  "sources": [
+    {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/26/fargonada-250-mln-dollarlik-kriptoaktivlar-aylanmasini-amalga-oshirgan-jinoiy-guruh-fosh-etildi-66664"
+    },
+    {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/26/fargonada-250-mln-dollarlik-kriptoaktivlar-aylanmasiga-aloqador-jinoiy-uyushma-fosh-etildi/"
+    }
+  ],
+  "uz": {
+    "title": "Farg'onada 250 mln dollarlik aylanma fosh etildi",
+    "summary": "DXX Farg'ona viloyatida 250 million dollarlik noqonuniy kripto aylanmasini yo'lga qo'ygan jinoiy guruhni qo'lga oldi.",
+    "body": [
+      "DXX Farg'ona viloyatida 250 million dollar, ya'ni qariyb 3 trillion so'm noqonuniy kripto aylanmasiga ega jinoiy guruhni to'xtatdi.",
+      "Guruhni Quva tumanida yashovchi 1997, 2002 va 2003 yillarda tug'ilgan uch yigit tuzgan. Ular boshqa fuqarolarni jalb qilib, Farg'ona va Toshkent shaharlari hamda Quva tumanidagi 10 ta ofis va 12 ta xonadon orqali ishlagan.",
+      "Tintuv paytida tezkor xodimlar 7378 dona bank kartasi, 403 ta telefon, 21 ta noutbuk va 6 ta planshet topdi. Shuningdek, 38 ming dollar va 57 million so'm naqd pul, pnevmatik pistolet, kastet hamda elektroshoker olib qo'yildi."
+    ],
+    "take": "Bank kartangizni yoki uning ma'lumotlarini hech kimga bermang va ijaraga topshirmang. Bunday kartalardan noqonuniy P2P sxemalarida pul yuvish uchun foydalaniladi, karta egasi esa jinoyat sherigiga aylanadi. Kripto savdosi bilan faqat NAPP reyestridagi litsenziyaga ega servislar orqali shug'ullaning."
+  },
+  "ru": {
+    "title": "СГБ накрыла сеть криптообнала на 250 млн $",
+    "summary": "В Ферганской области силовики ликвидировали теневую сеть криптооборота на 250 млн долларов и изъяли более 7 тысяч банковских карт.",
+    "body": [
+      "СГБ пресекла в Ферганской области работу группы с оборотом криптовалюты в 250 млн $, это больше 3 трлн сумов.",
+      "Схему организовали трое жителей Кувинского района 1997, 2002 и 2003 годов рождения. Они открыли сеть из 10 офисов и 12 квартир в Ташкенте, Фергане и Куве.",
+      "Силовики изъяли 7378 банковских карт, 403 смартфона, 21 ноутбук и 6 планшетов. В помещениях также нашли 38 тыс. $ и 57 млн сумов наличными, пневматический пистолет, кастет и электрошокер."
+    ],
+    "take": "Не передавайте свои банковские карты третьим лицам за процент или разовую плату. Организаторы теневого криптооборота используют чужой пластик как дроп-карты, а владельцы счетов рискуют получить уголовную статью за соучастие. Покупайте и продавайте криптоактивы только через лицензированных провайдеров из реестра НАПП."
+  },
+  "en": {
+    "title": "Uzbek SGB busts $250M illegal crypto network",
+    "summary": "State Security Service seized over 7,300 bank cards while breaking up an illicit 250 million dollar crypto ring in Fergana region.",
+    "body": [
+      "Uzbek State Security Service busted a criminal group in Fergana that ran 250 million dollars in illegal crypto turnover, which equals more than 3 trillion som.",
+      "Three men born in 1997, 2002 and 2003 from Quva district ran the ring. They set up operations across 10 offices and 12 residential properties in Tashkent, Fergana and Quva.",
+      "Officers seized 7,378 bank cards, 403 phones, 21 laptops and 6 tablets during searches. The raid also yielded 38,000 dollars and 57 million som in cash, alongside an air pistol, brass knuckles and a stun gun."
+    ],
+    "take": "Never hand over your bank cards or mobile banking credentials to strangers for a commission. Illicit rings rely on rented cards to wash money, exposing cardholders to direct criminal liability. Check the official NAPP registry and trade digital assets only through licensed platforms."
+  }
+}
