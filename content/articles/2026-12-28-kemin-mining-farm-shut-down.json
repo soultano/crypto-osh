@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-28-kemin-mining-farm-shut-down",
+  "date": "2026-12-28T07:52:22+05:00",
+  "tags": [
+    "mining",
+    "kyrgyzstan",
+    "regulation"
+  ],
+  "sources": [
+    {
+      "name": "24.kg",
+      "url": "https://24.kg/article/v-minenergo-zayavili-chto-majning-ferma-v-kemine-ne-rabotaet-s-nachala-dekabrya"
+    }
+  ],
+  "uz": {
+    "title": "Kemindagi mayning ferma dekabrdan buyon ishlamayapti",
+    "summary": "Qirg'izistonning Chuy viloyati Kemin shahridagi mayning ferma dekabr oyi boshidan buyon ishlamayapti. Energetika vazirligi 26-dekabrdagi tekshiruvda buni tasdiqladi.",
+    "body": [
+      "Qirg'izistonning Chuy viloyati Kemin shahrida joylashgan mayning ferma dekabr oyi boshidan buyon o'z faoliyatini to'xtatib turibdi. Bu haqda mamlakat Energetika vazirligi ma'lum qildi.",
+      "Vazirlik xodimlari 26-dekabr kuni ushbu korxonada maxsus tekshiruv o'tkazdi. Joyiga borib o'rganish natijasida mutasaddilar korxona haqiqatan ham ishlamayotganini aniqladi.",
+      "Qo'shni davlat energetiklari mayning maydonchalarini bevosita joyida nazorat qilib, uskunalarning tarmoqdan uzilganini tekshirmoqda."
+    ],
+    "take": "O'zbekistonda mayning bilan shug'ullanmoqchi bo'lganlar uchun talablar ancha qat'iy belgilangan. Bizda kriptovalyuta qazib olish faqat yuridik shaxslarga quyosh elektr stansiyalari orqali yoki NAPP ruxsati bilan maxsus tarifda ruxsat etiladi. Litsenziya shartlari va rasmiy qoidalarni agentlikning napp.uz sayti orqali tekshirishingiz mumkin."
+  },
+  "ru": {
+    "title": "В Кемине майнинг-ферма не работает с начала декабря",
+    "summary": "Майнинг-ферма в городе Кемине Чуйской области остановила работу в начале декабря. Министерство энергетики Кыргызстана подтвердило простой после проверки 26 декабря.",
+    "body": [
+      "Майнинг-ферма в городе Кемине Чуйской области Кыргызстана не работает с начала декабря. Об этом сообщили представители Министерства энергетики республики.",
+      "Сотрудники ведомства провели проверку на объекте 26 декабря. Выездная инспекция подтвердила, что предприятие полностью остановило деятельность.",
+      "Минэнерго Кыргызстана контролирует такие площадки на месте и проверяет, отключено ли оборудование от сети."
+    ],
+    "take": "Для тех, кто интересуется майнингом в Узбекистане, правила остаются гораздо более строгими. У нас добывать криптовалюту разрешено только юридическим лицам с использованием солнечных батарей либо с оплатой двойного тарифа при согласовании с НАПП. Проверить действующие требования к оборудованию и лицензиям можно на официальном сайте агентства napp.uz."
+  },
+  "en": {
+    "title": "Kemin crypto mining farm shut down in early December",
+    "summary": "A crypto mining farm in Kemin, Kyrgyzstan has been offline since early December. The Kyrgyz Ministry of Energy confirmed the shutdown after an inspection on December 26.",
+    "body": [
+      "A crypto mining farm in the town of Kemin, located in the Chuy region of Kyrgyzstan, has been offline since early December. The Kyrgyz Ministry of Energy reported the pause.",
+      "Ministry inspectors visited the facility on December 26 to check operations. They confirmed that the mining equipment was completely disconnected and inactive.",
+      "Kyrgyz energy officials continue to monitor local mining sites directly to verify that high-capacity facilities remain turned off."
+    ],
+    "take": "For crypto miners in Uzbekistan, regulations remain strictly supervised by NAPP. Local laws only permit legal entities to mine crypto assets using solar energy or by paying elevated commercial tariffs under official permits. You can review the current legal requirements for mining hardware on the official napp.uz portal."
+  }
+}
