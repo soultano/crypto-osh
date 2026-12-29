@@ -1,0 +1,58 @@
+{
+  "slug": "2026-12-29-strategy-pauses-bitcoin-buying-streak-for-stock-buyback",
+  "date": "2026-12-29T07:43:56+05:00",
+  "tags": [
+    "bitcoin",
+    "strategy",
+    "microstrategy",
+    "mstr"
+  ],
+  "sources": [
+    {
+      "name": "CryptoSlate",
+      "url": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin"
+    },
+    {
+      "name": "CryptoNews",
+      "url": "https://cryptonews.com/news/strategy-no-bitcoin-purchases-strc-buyback/"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923"
+    }
+  ],
+  "uz": {
+    "title": "Strategy bitkoin xaridini to'xtatib, 243 mln $ sarfladi",
+    "summary": "Dunyodagi eng yirik korporativ bitkoin egasi Strategy sakkiz haftalik xaridlar seriyasini to'xtatdi va mablag'ni o'z aksiyalarini qaytarib olishga yo'naltirdi.",
+    "body": [
+      "Strategy kompaniyasi o'tgan haftada birorta ham bitkoin sotib olmadi va 242,6 million dollarni o'zining imtiyozli aksiyalarini qaytarib sotib olishga sarfladi. Bu taxminan 2,96 trillion so'mni tashkil qiladi.",
+      "Kompaniyaning AQSh Qimmatli qog'ozlar komissiyasiga topshirgan hisobotiga ko'ra, ochiq bozorda 4,87 million dona MSTR oddiy aksiyasi sotilib, 300 million dollar sof tushum olingan. Tushumning qolgan 57,4 million dollari naqd pul zaxirasiga qo'shildi.",
+      "Kompaniya zaxirasidagi bitkoinlar soni o'zgarishsiz qolib, 27 dekabr holatiga ko'ra 855 000 BTC darajasida turibdi. Dollar hisobidagi erkin zaxiralar esa 4,8 milliard dollarga yaqinlashdi."
+    ],
+    "take": "Strategy kompaniyasining xaridlarni to'xtatishi bozorga qo'shimcha bosim berishi mumkin, chunki uzoq vaqt davomida uning yirik xaridlari narxni ushlab turgan edi. O'zbekistonda kripto aktivlar bilan savdo qiluvchilar bunday xabarlar paytida yuzaga keladigan tebranishlarga tayyor bo'lishi lozim. Joriy narxlarni va kotirovkalarni doimo cryptoosh.uz/kurs sahifasida tekshirib borishingiz mumkin."
+  },
+  "ru": {
+    "title": "Strategy потратила 243 млн $ на выкуп акций вместо биткоина",
+    "summary": "Крупнейший корпоративный держатель биткоина Strategy прервал восьминедельную серию покупок криптовалюты и направил средства на обратный выкуп собственных акций.",
+    "body": [
+      "Компания Strategy за прошлую неделю не купила ни одного биткоина, потратив 242,6 млн $ на обратный выкуп привилегированных акций STRC. В пересчёте по курсу ЦБ это около 2,96 трлн сумов.",
+      "Согласно отчёту для Комиссии по ценным бумагам США, фирма выручила 300 млн $ за счёт продажи 4,87 млн обыкновенных акций MSTR на бирже. Из полученных денег 57,4 млн $ отправили в долларовый резерв, остальное ушло на выкуп бумаг.",
+      "Запас криптовалюты на балансе остался на уровне 855 000 BTC по состоянию на 27 декабря. Денежные резервы компании при этом выросли почти до 4,8 млрд $."
+    ],
+    "take": "Еженедельные закупки корпорации долгое время служили поддержкой для рынка, поэтому пауза может усилить ценовые колебания. Для тех в Узбекистане, кто держит биткоин или регулярно меняет USDT, это повод не спешить с эмоциональными сделками на падении. Следить за актуальными котировками и местным курсом удобнее всего на cryptoosh.uz/kurs."
+  },
+  "en": {
+    "title": "Strategy pauses Bitcoin buying to spend $243M on stock",
+    "summary": "The largest corporate Bitcoin holder ended an eight-week buying streak to spend $242.6 million repurchasing its preferred shares.",
+    "body": [
+      "Strategy purchased no Bitcoin last week, spending 242.6 million dollars to buy back its STRC preferred shares. That sum equals roughly 2.96 trillion Uzbek som at the official central bank exchange rate.",
+      "According to an SEC filing on Monday, the company raised 300.0 million dollars in net proceeds by selling 4,870,765 Class A common shares into the market. It allocated the remaining 57.4 million dollars to its cash balance.",
+      "The company held 855,000 BTC on December 27, unchanged from the previous week. Its total dollar reserves rose to nearly 4.8 billion dollars."
+    ],
+    "take": "Strategy had been one of the biggest steady buyers keeping upward pressure on spot markets, so pausing purchases can fuel short-term volatility. Uzbek crypto holders watching their portfolio value should avoid panic selling on macro headlines. You can track real-time prices and som conversion benchmarks on cryptoosh.uz/kurs."
+  }
+}
