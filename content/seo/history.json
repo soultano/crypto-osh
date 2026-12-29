@@ -654,5 +654,24 @@
       "clicks": 20,
       "impressions": 190
     }
+  },
+  {
+    "date": "2026-12-29",
+    "changes": [
+      "override ru/news/2026-12-29-strategy-pauses-bitcoin-buying-streak-for-stock-buyback: Strategy выкупит акции вместо биткоина на $243 млн",
+      "override ru/news/2026-12-27-toshkentda-kripto-almashish-qoidalari: Обмен крипты в Ташкенте: лицензии и безопасность",
+      "override uz/news/2026-12-27-toshkentda-kripto-almashish-qoidalari: Toshkentda kripto almashish: litsenziyalar va qoidalar",
+      "override en/news/2026-11-10-north-korea-launders-binance-loot-through-memecoins: North Korea Laundered Binance Loot via Memecoins",
+      "override ru/news/2026-11-10-nyse-picks-avalanche-for-tokenized-stock-settlement: NYSE выбрала Avalanche для токенизации акций",
+      "override uz/news/2026-11-10-nyse-picks-avalanche-for-tokenized-stock-settlement: NYSE aksiyalarni tokenlash uchun Avalanche'ni tanladi",
+      "new guide 2026-12-29-paydo-wallet-ozbekistonda-qonuniymi-qoidalar for \"paydo wallet\""
+    ],
+    "articles": [
+      "2026-12-29-paydo-wallet-ozbekistonda-qonuniymi-qoidalar"
+    ],
+    "totals": {
+      "clicks": 20,
+      "impressions": 204
+    }
   }
 ]

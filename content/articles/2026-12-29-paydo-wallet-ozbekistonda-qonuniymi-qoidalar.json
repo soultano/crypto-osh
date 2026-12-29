@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-29-paydo-wallet-ozbekistonda-qonuniymi-qoidalar",
+  "date": "2026-12-29T16:13:36+05:00",
+  "tags": [
+    "qollanma",
+    "hamyon",
+    "napp",
+    "xavfsizlik"
+  ],
+  "sources": [
+    {
+      "name": "NAPP elektron litsenziyalar reestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "PayDo Personal Account",
+      "url": "https://paydo.com/personal/"
+    },
+    {
+      "name": "PayDo Documentation",
+      "url": "https://docs.paydo.com/"
+    }
+  ],
+  "uz": {
+    "title": "Paydo Wallet O‘zbekistonda: NAPP talablari va qoidalar",
+    "summary": "PayDo xalqaro to‘lov tizimi, uning hamyon imkoniyatlari, O‘zbekistonda NAPP litsenziyasi yo‘qligi va kriptovalyutani rasmiy ayirboshlash tartibi.",
+    "body": [
+      "PayDo nima va u qanday xizmat ko‘rsatadi? PayDo — bu jismoniy shaxslar uchun ko‘p valyutali hisob va to‘lov xizmatidir (paydo.com). U orqali EUR, USD va 20 dan ortiq valyutalarni saqlash, yuborish hamda ayirboshlash mumkin. Shaxsiy hisob ochish va uni yuritish bepul.",
+      "PayDo hamyoni qanday ishlaydi? Foydalanuvchilar o‘z mablag‘larini brauzer orqali veb-panelda boshqaradilar. Tizimda foydalanuvchilarning PayDo hamyonlari o‘rtasida to‘g‘ridan-to‘g‘ri pul o‘tkazish imkoniyati bor. Shuningdek, hujjatlariga (docs.paydo.com) ko‘ra API orqali kripto o‘tkazmalar (crypto transfer) funksiyasi ham ko‘zda tutilgan.",
+      "Paydo Wallet O‘zbekistonda NAPP litsenziyasiga egami? Yo‘q, PayDo O‘zbekistonda litsenziyalanmagan. NAPP elektron reestrida PayDo kripto-birja, kripto-do‘kon yoki kripto-depozitariy sifatida mavjud emas.",
+      "O‘zbekiston qonunchiligida qanday cheklovlar bor? Mamlakatimizda kripto-aktivlar bilan bog‘liq oldi-sotdi operatsiyalari faqat NAPP litsenziyasiga ega mahalliy provayderlar orqali bajarilishi shart. Tegishli qonun talablari va javobgarlik choralari bo‘yicha to‘liq ma’lumotni lex.uz portalidan tekshirish tavsiya etiladi.",
+      "PayDo hisobiga qanday qilib pul kiritish va yechish mumkin? Hisobni Visa, Mastercard, Apple Pay yoki Google Pay orqali to‘ldirish mumkin. Mablag‘larni bank orqali chiqarish uchun EUR bo‘yicha SEPA va USD bo‘yicha SWIFT xalqaro o‘tkazmalari qo‘llab-quvvatlanadi.",
+      "Kripto-aktivlarni qonuniy sotish yoki olish uchun nima qilish kerak? Kriptovalyutani so‘mga aylantirish yoki xarid qilish zarur bo‘lsa, litsenziyasiz xorijiy servislar orqali tavakkal qilmasdan, NAPP ro‘yxatidagi rasmiy provayderlarga murojaat qilish lozim. Masalan, birja xizmatlari uchun hamkorimiz Asterium yoki CoinPay, kripto-do‘konlar uchun esa Voluto, Unexpay yoki CityPay kabi litsenziyali platformalar faoliyat yuritmoqda.",
+      "Rasmiy provayderlar va kurslarni qayerdan bilib olsa bo‘ladi? Litsenziyalangan barcha ishtirokchilarning amaldagi takliflari va shartlarini cryptoosh.uz saytimizning /kurs bo‘limida muntazam kuzatib borishingiz mumkin."
+    ],
+    "take": "PayDo O‘zbekistonda NAPP litsenziyasiga ega emas. Kripto-aktivlarni so‘mga aylantirish yoki xarid qilishda qonun talablarini lex.uz orqali tekshiring va faqat /kurs sahifasidagi rasmiy provayderlardan foydalaning."
+  },
+  "ru": {
+    "title": "Paydo Wallet в Узбекистане: лицензии НАПП и правила",
+    "summary": "Что представляет собой PayDo, статус сервиса в реестре НАПП Узбекистана, риски нелицензированных операций и правила легального обмена.",
+    "body": [
+      "Что такое PayDo и какие услуги он предоставляет? PayDo — это сервис персональных мультивалютных счетов и онлайн-платежей (paydo.com). Платформа позволяет принимать, хранить, конвертировать и отправлять деньги в EUR, USD и еще более чем 20 валютах. Открытие и обслуживание персонального счета бесплатны.",
+      "Как устроен кошелек PayDo? Управление средствами осуществляется через браузер в веб-панели PayDo. Система поддерживает внутренние переводы между кошельками пользователей (transfers between PayDo wallets), а в документации API (docs.paydo.com) описаны функции криптопереводов (crypto transfer).",
+      "Есть ли у PayDo лицензия НАПП в Узбекистане? Нет, у PayDo нет лицензии в Узбекистане. В официальном электронном реестре НАПП компания не числится ни в статусе криптобиржи, ни как криптомагазин, ни как криптодепозитарий.",
+      "Каковы требования законодательства Узбекистана к криптосделкам? По действующим правилам покупка и продажа криптоактивов разрешены исключительно через участников, имеющих лицензию регулятора. Актуальные правовые нормы и меры ответственности за нарушения проверяйте на государственном портале lex.uz.",
+      "Как пополнять счет PayDo и выводить деньги? Для пополнения счета доступны банковские карты Visa и Mastercard, а также Apple Pay и Google Pay. Исходящие банковские переводы осуществляются через SEPA в EUR и через SWIFT в USD.",
+      "Как безопасно и легально обменять криптовалюту на сумы? Чтобы не нарушать требования регулятора, проводите сделки только через лицензированные узбекистанские платформы. В их числе — наш партнер криптобиржа Asterium, биржа CoinPay, а также криптомагазины Voluto, Unexpay и CityPay.",
+      "Где проверять котировки лицензированных участников рынка? Свежие предложения и условия работы всех действующих официальных провайдеров собраны в разделе cryptoosh.uz/kurs."
+    ],
+    "take": "PayDo не имеет лицензии НАПП в Узбекистане. Проверяйте правовые нормы на lex.uz, а покупку и вывод криптовалюты в сумы проводите только через лицензированных провайдеров со страницы /kurs."
+  },
+  "en": {
+    "title": "Paydo Wallet in Uzbekistan: NAPP Licences and Rules",
+    "summary": "An overview of PayDo, its regulatory status under Uzbekistan's NAPP registry, and how to safely navigate crypto transactions legally.",
+    "body": [
+      "What is PayDo and what services does it offer? PayDo is an international payment platform offering personal multicurrency accounts (paydo.com). It allows users to hold, convert, receive, and send funds in EUR, USD, and more than 20 other currencies. Account opening and ongoing maintenance are free.",
+      "How does the PayDo wallet function? Users manage their balances directly via a web browser dashboard. The platform supports peer transfers between PayDo wallets, and its technical API documentation (docs.paydo.com) includes endpoints for crypto transfers.",
+      "Is PayDo licensed by NAPP in Uzbekistan? No, PayDo holds no licence in Uzbekistan. It is not listed in the official NAPP electronic registry as a crypto exchange, crypto shop, or crypto depository.",
+      "What are the legal requirements for crypto trading in Uzbekistan? Under local regulations, buying or selling crypto-assets for fiat must be carried out exclusively through NAPP-licensed service providers. Up-to-date legal rules and compliance guidelines can be verified directly on lex.uz.",
+      "How can users deposit and withdraw fiat in PayDo? Account top-ups are supported via Visa, Mastercard, Apple Pay, and Google Pay. External bank transfers can be sent through SEPA for EUR and SWIFT for USD.",
+      "How can you convert crypto to Uzbek som legally? To stay compliant with local rules, bypass unlicensed offshore channels and use official domestic providers. Licensed options include our partner exchange Asterium, CoinPay, and authorized crypto shops such as Voluto, Unexpay, or CityPay.",
+      "Where can you check live rates and active providers? You can monitor official providers and compare current offers anytime on our dedicated page at cryptoosh.uz/kurs."
+    ],
+    "take": "PayDo does not hold a NAPP licence in Uzbekistan. Verify all legal details on lex.uz and execute your crypto purchases and withdrawals solely through licensed providers listed on /kurs."
+  }
+}

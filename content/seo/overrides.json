@@ -45,6 +45,12 @@
     "title": "How to Buy USDT in Uzbekistan Legally: Step-by-Step",
     "description": "Learn how to buy USDT legally in Uzbekistan through licensed crypto shops and exchanges. Step-by-step verification, payment methods and NAPP rules."
   },
+  "en/news/2026-11-10-north-korea-launders-binance-loot-through-memecoins": {
+    "reason": "Audit: title was 82 chars, shortened to 48 chars to fit Google SERP display.",
+    "since": "2026-12-29",
+    "title": "North Korea Laundered Binance Loot via Memecoins",
+    "description": "North Korean cyber groups laundered stolen exchange assets using memecoins and automated DEX liquidity pools. Cyber report findings."
+  },
   "en/news/2026-11-11-binance-warns-ios-flaw-exposes-wallet-seed-phrases": {
     "reason": "Audit: title was 79 chars, description 191 chars; trimmed to ensure clean search appearance.",
     "since": "2026-12-27",
@@ -296,6 +302,12 @@
     "title": "КНДР отмывает похищенную крипту через мемкоины",
     "description": "Хакеры из Северной Кореи отмывают украденные с бирж активы через мемкоины и децентрализованные пулы. Аналитический отчет о схемах отмывания."
   },
+  "ru/news/2026-11-10-nyse-picks-avalanche-for-tokenized-stock-settlement": {
+    "reason": "Audit: заголовок был 84 символа, укорочен до 44 знаков для поисковой выдачи.",
+    "since": "2026-12-29",
+    "title": "NYSE выбрала Avalanche для токенизации акций",
+    "description": "Нью-Йоркская фондовая биржа выбрала сеть Avalanche для клиринга токенизированных акций. Технические детали и влияние на рынок."
+  },
   "ru/news/2026-11-11-binance-warns-ios-flaw-exposes-wallet-seed-phrases": {
     "reason": "Audit: title was 73 chars, description 191 chars; shortened for SERP display.",
     "since": "2026-12-26",
@@ -479,6 +491,18 @@
     "title": "Bitmax продаст 551 биткоин на 301 млрд сумов",
     "description": "Bitmax выставит на продажу 551 BTC за стейблкоины USDT. Как крупная ликвидация скажется на курсе биткоина и сумовом эквиваленте."
   },
+  "ru/news/2026-12-27-toshkentda-kripto-almashish-qoidalari": {
+    "reason": "Audit: заголовок был 72 знака, сокращен до 48 знаков для предотвращения обрезки в поиске.",
+    "since": "2026-12-29",
+    "title": "Обмен крипты в Ташкенте: лицензии и безопасность",
+    "description": "Как безопасно обменять криптовалюту в Ташкенте: официальный реестр лицензированных криптомагазинов НАПП и риски P2P-сделок."
+  },
+  "ru/news/2026-12-29-strategy-pauses-bitcoin-buying-streak-for-stock-buyback": {
+    "reason": "Audit: заголовок был 72 символа, сокращен до 49 символов под сниппеты Google.",
+    "since": "2026-12-29",
+    "title": "Strategy выкупит акции вместо биткоина на $243 млн",
+    "description": "Strategy приостановила покупку биткоина ради выкупа собственных акций на 243 млн долларов. Причины решения фонда и реакция рынка."
+  },
   "ru/videos": {
     "reason": "Аудит: устранение дублирования описания раздела о нас и приведение длины к 138 символам.",
     "since": "2026-12-08",
@@ -548,6 +572,12 @@
     "since": "2026-12-26",
     "title": "KXDR o'g'irlangan kriptoni memkoinlar orqali yuvmoqda",
     "description": "Shimoliy Koreya xakerlari birjalardan o'g'irlangan kriptovalyutalarni memkoinlar orqali yuvmoqda. Kiberxavfsizlik hisoboti va sxemalar tahlili."
+  },
+  "uz/news/2026-11-10-nyse-picks-avalanche-for-tokenized-stock-settlement": {
+    "reason": "Audit: sarlavha 89 belgidan 53 belgiga, tavsif 187 belgidan 138 belgiga moslandi.",
+    "since": "2026-12-29",
+    "title": "NYSE aksiyalarni tokenlash uchun Avalanche'ni tanladi",
+    "description": "Nyu-York fond birjasi tokenlashtirilgan qimmatli qog'ozlar hisob-kitobi uchun Avalanche tarmog'ini tanladi. Moliyaviy tizim integratsiyasi."
   },
   "uz/news/2026-11-11-binance-warns-ios-flaw-exposes-wallet-seed-phrases": {
     "reason": "Audit: sarlavha 85 belgidan 40 belgiga, tavsif 212 belgidan 137 belgiga qisqartirildi.",
@@ -819,6 +849,12 @@
     "since": "2026-12-25",
     "title": "Bitkoin $49 000 ga ko'tarildi: Anthropic hisoboti",
     "description": "Anthropic shifrlash tahlilidan so'ng bitkoin 49 000 dollargacha o'sdi. Bozor tiklanishi va O'zbekiston treyderlari uchun xulosalar."
+  },
+  "uz/news/2026-12-27-toshkentda-kripto-almashish-qoidalari": {
+    "reason": "Audit: sarlavha 74 belgidan 54 belgiga qisqartirildi, qidiruv talablariga moslandi.",
+    "since": "2026-12-29",
+    "title": "Toshkentda kripto almashish: litsenziyalar va qoidalar",
+    "description": "Toshkentda kriptovalyutani qonuniy va xavfsiz ayirboshlash: NAPP litsenziyasiga ega do'konlar hamda P2P xatarlaridan himoyalanish."
   },
   "uz/people": {
     "reason": "GSC: pos 7.7 on people queries; add targeted title to capture specialist searches.",
