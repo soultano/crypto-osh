@@ -673,5 +673,41 @@
       "clicks": 20,
       "impressions": 204
     }
+  },
+  {
+    "date": "2026-12-30",
+    "changes": [
+      "override en/news/2026-12-09-binance-ozbekistonda-ishlaydimi-qonuniymi: Is Binance Legal in Uzbekistan: Status and Risks",
+      "override en/news/2026-11-10-nyse-picks-avalanche-for-tokenized-stock-settlement: NYSE Selects Avalanche for Tokenized Stocks",
+      "override ru/news/2026-11-09-bitcoin-falls-below-74000-nvidia-scandal-liquidations: Биткоин упал ниже $74 000: ликвидации и скандал Nvidia",
+      "override uz/news/2026-11-09-bitcoin-falls-below-74000-nvidia-scandal-liquidations: Bitkoin $74 000 dan tushdi: tugatishlar va Nvidia mojarosi",
+      "override en/news/2026-11-09-bitcoin-falls-below-74000-nvidia-scandal-liquidations: Bitcoin Falls Below $74,000: Nvidia Scandal Impact",
+      "override ru/news/2026-11-09-senate-probe-binance-tether-trump-crypto-firms: Сенат США проверит связь криптофирм с Трампом",
+      "new guide 2026-12-30-kripto-dokon-toshkent-litsenziyali-manzillar for \"крипто магазин ташкент\""
+    ],
+    "articles": [
+      "2026-12-30-kripto-dokon-toshkent-litsenziyali-manzillar"
+    ],
+    "totals": {
+      "clicks": 18,
+      "impressions": 206
+    },
+    "pages": {
+      "en/news/2026-12-09-binance-ozbekistonda-ishlaydimi-qonuniymi": {
+        "clicks": 0,
+        "impressions": 7,
+        "position": 8.1
+      },
+      "uz/news/2026-11-09-bitcoin-falls-below-74000-nvidia-scandal-liquidations": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 1
+      },
+      "en/news/2026-11-09-bitcoin-falls-below-74000-nvidia-scandal-liquidations": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 11
+      }
+    }
   }
 ]

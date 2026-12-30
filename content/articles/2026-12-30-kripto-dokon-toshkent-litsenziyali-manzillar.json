@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-30-kripto-dokon-toshkent-litsenziyali-manzillar",
+  "date": "2026-12-30T15:53:11+05:00",
+  "tags": [
+    "qollanma",
+    "dokonlar",
+    "toshkent",
+    "qonun"
+  ],
+  "sources": [
+    {
+      "name": "NAPP litsenziyalar reyestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "Voluto rasmiy sayti",
+      "url": "https://www.voluto.uz/"
+    },
+    {
+      "name": "Asterium Yandex Xaritalarda",
+      "url": "https://yandex.ru/maps/org/asterium/192690135648/"
+    }
+  ],
+  "uz": {
+    "title": "Toshkentda kripto-do'konlar: manzillar va xarid",
+    "summary": "Toshkentdagi litsenziyali kripto-do'konlar, ularning manzillari, NAPP litsenziyalari va naqd pulda USDT olish qoidalari.",
+    "body": [
+      "Kripto-do'kon nima va u qanday ishlaydi? Kripto-do'kon — bu NAPP litsenziyasi asosida mijozlarga o'z zaxirasidan to'g'ridan-to'g'ri kripto-aktivlarni sotadigan yoki sotib oladigan rasmiy provayder. Bu yerda birja kabi murakkab savdo oynasi yo'q: belgilangan shartlarda to'lov qilinadi va kriptovalyuta shaxsiy hamyoningizga o'tkazib beriladi.",
+      "Toshkentda qaysi kripto-do'konlar faoliyat yuritmoqda? Istiqbolli loyihalar milliy agentligi (NAPP) reyestrida bir nechta litsenziyalangan do'konlar bor. Ular orasida Paynet sho'ba korxonasi bo'lgan Voluto (Paynet Crypto, CS #0006), Asterium (CS #0017), Binance hamkori CoinPay (CS #0020), tcrypto (T-REX, CS #0010) va Unexpay (CS #0018) mavjud. Har qanday bitimdan oldin litsenziya maqomini napp.uz saytida tekshirish kerak.",
+      "Jismoniy kripto-do'konlar Toshkentning qayerida joylashgan? Rasmiy ravishda tashrif buyurish mumkin bo'lgan ofislar mavjud. Masalan, Voluto kripto-do'koni Shayxontohur tumani, Labzak ko'chasi, 2A uyda joylashgan bo'lib, har kuni 12:00 dan 23:30 gacha ishlaydi. Hamkorimiz Asterium esa Mirobod tumani, Said Baraka ko'chasi, 12-A uyda faoliyat yuritadi.",
+      "Kripto-do'kondan USDT xarid qilish qanday kechadi? Jarayon bankdagi valyuta ayirboshlashga o'xshaydi: ofisga kelasiz, shaxsni tasdiqlovchi hujjatni ko'rsatasiz, ekranda kursni ko'rasiz va naqd pul to'laysiz. Voluto do'konida operatsiyalar naqd so'm yoki AQSh dollarida, TRC-20 tarmog'idagi USDT uchun kamida 200 USDT miqdorida amalga oshiriladi va xarid cheki beriladi.",
+      "Xarid paytida qanday hujjatlar talab etiladi? Qonunchilikka muvofiq, litsenziyali do'konlarda KYC identifikatsiyasi majburiydir. O'zbekiston fuqarolaridan pasport yoki ID-karta talab qilinadi, xizmatdan 18 yoshga to'lgan shaxslar foydalanishi mumkin. Anonim savdo qilish taqiqlangan.",
+      "Qaysi do'konlarning litsenziyalari to'xtatilgan yoki bekor qilingan? NAPP ma'lumotlariga ko'ra, Cryptocorp (CS #0007), C-Cash (CS #0008), T-Firm (CS #0009) va Crypto Magnat (CS #0016) litsenziyalari vaqtincha to'xtatilgan. Crypto Express litsenziyasi esa bekor qilingan. Faol bo'lmagan litsenziyaga ega shaxslar bilan operatsiyalar o'tkazish qonunbuzarlik hisoblanadi, batafsil qoidalar bilan lex.uz orqali tanishish mumkin.",
+      "Eng qulay kursni qayerdan topsa bo'ladi? Do'konlar o'z zaxiralariga qarab mustaqil narx belgilaydi. Narxlarni solishtirish uchun saytimizning /kurs sahifasiga kiring — u yerda Voluto, Asterium, CoinPay va boshqa provayderlarning dolzarb takliflari jamlangan."
+    ],
+    "take": "Toshkentda kriptovalyutani faqat NAPP reyestridagi faol do'konlardan oling. Ofisga shaxsiy hamyon manzili va pasport bilan boring, Telegramdagi shubhali shaxslarga esa aslo pul bermang."
+  },
+  "ru": {
+    "title": "Крипто-магазины в Ташкенте: адреса и правила",
+    "summary": "Где легально купить USDT за наличные в Ташкенте: адреса Voluto и Asterium, реестр лицензий НАПП, документы и проверка курсов.",
+    "body": [
+      "Что такое крипто-магазин и чем он отличается от биржи? Крипто-магазин — это сервис с лицензией НАПП, который продает или выкупает цифровые активы из собственных резервов по фиксированной цене. Здесь нет биржевых стаканов и сложных интерфейсов: вы платите деньги, а провайдер сразу отправляет криптоактивы на ваш кошелек.",
+      "Какие крипто-магазины легально работают в Ташкенте? В реестре Национального агентства перспективных проектов зарегистрированы такие участники, как Voluto (ООО Paynet Crypto, лицензия CS #0006), наш партнер Asterium (лицензия CS #0017), партнер Binance сервис CoinPay (CS #0020), tcrypto (ООО T-REX, CS #0010) и Unexpay (CS #0018). Всегда проверяйте статус лицензии на napp.uz перед сделкой.",
+      "Где находятся физические офисы крипто-магазинов? В Ташкенте работают официальные физические точки. Офис Voluto открыт в Шайхантахурском районе по адресу: ул. Лабзак, 2А (работает ежедневно с 12:00 до 23:30). Офис компании Asterium с криптоматом расположен в Мирабадском районе по адресу: ул. Саида Барака, дом 12-А.",
+      "Как устроен процесс покупки за наличные? В магазине Voluto на Лабзаке процесс напоминает привычный банковский обмен: вы приходите в отделение, проходите верификацию, подтверждаете курс на табло и совершаете сделку. Покупка и продажа USDT в сети TRC-20 доступны за наличные сумы или доллары США (минимальная сумма — 200 USDT), а клиент получает подтверждающий документ.",
+      "Какие документы нужны для проведения операции? Закон требует обязательной идентификации каждого клиента. Гражданам Узбекистана старше 18 лет достаточно предъявить паспорт или ID-карту. Анонимные сделки запрещены, а нелегальный оборот вне лицензированных площадок преследуется по закону — актуальные требования проверяйте на lex.uz.",
+      "У кого лицензии приостановлены или аннулированы? По решениям НАПП действие лицензий крипто-магазинов Cryptocorp (CS #0007), C-Cash (CS #0008), T-Firm (CS #0009) и Crypto Magnat (CS #0016) приостановлено на шесть месяцев с осени 2026 года. Лицензия CS #0003 у Crypto Express была аннулирована. Не проводите сделки с компаниями без действующего разрешения.",
+      "Как проверить выгодный курс перед поездкой? Провайдеры формируют котировки на базе своей ликвидности. Чтобы сравнить актуальные предложения Voluto, Asterium, CoinPay и других сервисов без звонков менеджерам, откройте раздел /kurs на нашем сайте."
+    ],
+    "take": "Покупайте USDT в Ташкенте только в проверенных точках с действующей лицензией НАПП. Берите с собой паспорт, проверяйте адрес кошелька в чеке и избегайте нелегальных посредников в Telegram."
+  },
+  "en": {
+    "title": "Crypto Shops in Tashkent: Addresses and Terms",
+    "summary": "Where to buy USDT with cash in Tashkent legally: Voluto and Asterium offices, NAPP active licence roster, verification and rates.",
+    "body": [
+      "What is a crypto shop and how does it operate? A crypto shop is a provider licensed by NAPP that trades digital assets directly with retail clients from its own reserves. Unlike an exchange, it does not feature an order book: transactions execute directly at a fixed quote and settle directly to your non-custodial wallet.",
+      "Which crypto shops hold active licenses in Tashkent? The National Agency for Perspective Projects (NAPP) registry includes Voluto (Paynet Crypto LLC, CS #0006), our partner Asterium (CS #0017), Binance local partner CoinPay (CS #0020), tcrypto (T-REX LLC, CS #0010), and Unexpay (CS #0018). Users should confirm the status of any company on napp.uz prior to exchanging funds.",
+      "Where can you find walk-in crypto shops in Tashkent? Physical branch locations operate in central Tashkent. Voluto welcomes walk-in clients in the Shaykhantakhur district at 2A Labzak Street daily from 12:00 to 23:30. Meanwhile, Asterium operates its office and cryptomat in the Mirabad district at 12-A Said Baraka Street.",
+      "How does buying USDT with cash work in practice? At the Voluto crypto store, transactions resemble a standard currency desk: clients undergo KYC screening, verify the exchange rate on display, and trade cash for TRC-20 USDT. The branch accepts cash UZS or USD with a minimum deal size of 200 USDT and issues an official paper receipt.",
+      "What documents must you provide? Strict regulatory standards mandate customer identification before any transfer. Citizens of Uzbekistan aged 18 and older need to present an official national passport or ID card. Anonymous trading is strictly prohibited under local regulations, which can be reviewed on lex.uz.",
+      "Which provider licenses are suspended or annulled? Per NAPP regulatory orders, licenses for Cryptocorp (CS #0007), C-Cash (CS #0008), T-Firm (CS #0009), and Crypto Magnat (CS #0016) were suspended for six months in autumn 2026. Crypto Express had its shop licence CS #0003 annulled. Dealing with inactive licensees is unlawful.",
+      "Where can you track competitive exchange rates? Providers determine their spreads based on internal liquidity. To compare real-time pricing between Voluto, Asterium, CoinPay, and others without visiting branches blindly, consult our /kurs monitor."
+    ],
+    "take": "Only purchase digital assets at licensed providers with valid NAPP permissions. Bring your ID, specify your personal crypto wallet accurately, and steer clear of unlicensed Telegram dealers."
+  }
+}

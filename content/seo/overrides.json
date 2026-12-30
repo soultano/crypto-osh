@@ -45,11 +45,23 @@
     "title": "How to Buy USDT in Uzbekistan Legally: Step-by-Step",
     "description": "Learn how to buy USDT legally in Uzbekistan through licensed crypto shops and exchanges. Step-by-step verification, payment methods and NAPP rules."
   },
+  "en/news/2026-11-09-bitcoin-falls-below-74000-nvidia-scandal-liquidations": {
+    "reason": "Audit: shortened title from 94 to 51 characters to prevent SERP truncation.",
+    "since": "2026-12-30",
+    "title": "Bitcoin Falls Below $74,000: Nvidia Scandal Impact",
+    "description": "Bitcoin dropped below $74,000 amid heavy crypto liquidations and controversy surrounding Nvidia AI chips. Market breakdown."
+  },
   "en/news/2026-11-10-north-korea-launders-binance-loot-through-memecoins": {
     "reason": "Audit: title was 82 chars, shortened to 48 chars to fit Google SERP display.",
     "since": "2026-12-29",
     "title": "North Korea Laundered Binance Loot via Memecoins",
     "description": "North Korean cyber groups laundered stolen exchange assets using memecoins and automated DEX liquidity pools. Cyber report findings."
+  },
+  "en/news/2026-11-10-nyse-picks-avalanche-for-tokenized-stock-settlement": {
+    "reason": "Audit: shortened title from 90 to 43 characters to fit SERP limits.",
+    "since": "2026-12-30",
+    "title": "NYSE Selects Avalanche for Tokenized Stocks",
+    "description": "The New York Stock Exchange selected Avalanche blockchain for clearing tokenized shares. Financial infrastructure integration details."
   },
   "en/news/2026-11-11-binance-warns-ios-flaw-exposes-wallet-seed-phrases": {
     "reason": "Audit: title was 79 chars, description 191 chars; trimmed to ensure clean search appearance.",
@@ -209,6 +221,12 @@
     "since": "2026-12-09",
     "description": "Guide on selling USDT in Uzbekistan and withdrawing UZS to Uzcard or Humo cards through licensed providers, along with P2P safety risks."
   },
+  "en/news/2026-12-09-binance-ozbekistonda-ishlaydimi-qonuniymi": {
+    "reason": "GSC: pos 7.7 on 'is binance legal in uzbekistan' with 7 impressions and 0% CTR.",
+    "since": "2026-12-30",
+    "title": "Is Binance Legal in Uzbekistan: Status and Risks",
+    "description": "Is Binance legal in Uzbekistan: NAPP licensing rules, website blocking, P2P risks and authorized crypto exchange alternatives."
+  },
   "en/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers": {
     "reason": "Audit: title was 76 characters, trimmed to 53 chars to prevent SERP truncation.",
     "since": "2026-12-09",
@@ -295,6 +313,18 @@
     "since": "2026-12-21",
     "title": "Как купить USDT в Узбекистане законно: инструкция",
     "description": "Пошаговая инструкция по покупке USDT в Узбекистане через лицензированные крипто-магазины и биржи. Оплата картами Uzcard и Humo, комиссии и правила."
+  },
+  "ru/news/2026-11-09-bitcoin-falls-below-74000-nvidia-scandal-liquidations": {
+    "reason": "Audit: shortened title from 80 to 53 chars to prevent Google truncation.",
+    "since": "2026-12-30",
+    "title": "Биткоин упал ниже $74 000: ликвидации и скандал Nvidia",
+    "description": "Курс биткоина опустился ниже 74 000 долларов из-за ликвидаций позиций и скандала вокруг чипов Nvidia. Разбор ситуации на рынке."
+  },
+  "ru/news/2026-11-09-senate-probe-binance-tether-trump-crypto-firms": {
+    "reason": "Audit: shortened title from 85 to 45 characters to fit Google SERP limits.",
+    "since": "2026-12-30",
+    "title": "Сенат США проверит связь криптофирм с Трампом",
+    "description": "Сенат США начал проверку связей Binance, Tether и других криптовалютных компаний со структурами Дональда Трампа. Детали расследования."
   },
   "ru/news/2026-11-10-north-korea-launders-binance-loot-through-memecoins": {
     "reason": "Audit: title was 87 chars; shortened to 47 chars for clean SERP appearance.",
@@ -566,6 +596,12 @@
     "since": "2026-12-23",
     "title": "Binance buzilishi soxta ish suhbatidan boshlandi",
     "description": "Binance birjasidagi xakerlik hujumi soxta vakansiya va suhbat orqali amalga oshirildi. Kripto xavfsizligi hamda kiberxavflar."
+  },
+  "uz/news/2026-11-09-bitcoin-falls-below-74000-nvidia-scandal-liquidations": {
+    "reason": "Audit: shortened title from 101 to 57 chars and trimmed description from 177 to 113 chars.",
+    "since": "2026-12-30",
+    "title": "Bitkoin $74 000 dan tushdi: tugatishlar va Nvidia mojarosi",
+    "description": "Bitkoin kursi 74 000 dollardan pastga tushdi: bozor tugatishlari hamda Nvidia atrofidagi mojaro sabablari tahlili."
   },
   "uz/news/2026-11-10-north-korea-launders-binance-loot-through-memecoins": {
     "reason": "Audit: title was 99 chars; shortened to 54 chars for mobile and desktop SERP.",
