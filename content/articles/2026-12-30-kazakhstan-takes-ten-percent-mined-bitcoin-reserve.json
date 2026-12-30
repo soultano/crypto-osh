@@ -1,0 +1,57 @@
+{
+  "slug": "2026-12-30-kazakhstan-takes-ten-percent-mined-bitcoin-reserve",
+  "date": "2026-12-30T07:45:15+05:00",
+  "tags": [
+    "kazakhstan",
+    "mining",
+    "bitcoin"
+  ],
+  "sources": [
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve"
+    },
+    {
+      "name": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin"
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve"
+    },
+    {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve"
+    }
+  ],
+  "uz": {
+    "title": "Qozog'iston bitkoin qazib olishdan 10% ulush oladi",
+    "summary": "Qozog'iston yangi strategik dastur doirasida maynerlar topgan bitkoinlarning o'n foizini davlat kriptozaxirasiga yo'naltirishni boshladi.",
+    "body": [
+      "Qozog'iston hukumati mamlakatda qazib olingan bitkoinlarni 700 million dollarlik, ya'ni qariyb 8,58 trillion so'mlik davlat kriptovalyuta zaxirasiga kiritishni boshladi.",
+      "Bosh vazir o'rinbosari Jaslan Madiyev hukumat yig'ilishida birinchi strategik loyiha ishga tushirilganini ma'lum qildi. Yangi tartibga ko'ra, subsidiyasiz ma'lumot markazlarini qurgan kompaniyalar elektr energiyasini 10 yillik shartnomalar orqali sotib oladi. Bunga javoban ular elektr xarajatlaridan keyin qolgan sof bitkoin daromadining 10 foizini davlat zaxirasiga o'tkazib beradi.",
+      "Qozog'iston mazkur davlat kriptozaxirasini 2025-yil dekabrida tashkil qilgan edi. Hukumat prezident farmonidan so'ng sohani tartibga solish va yirik mayning quvvatlarini davlat foydasiga yo'naltirish choralarini ko'rmoqda."
+    ],
+    "take": "O'zbekistonda mayning bilan faqat yuridik shaxslar va asosan quyosh elektr stansiyalari orqali shug'ullanishi mumkin, uyda kriptovalyuta qazish esa qonunan taqiqlangan. Qo'shnilarimiz sanoat maynerlari hisobidan davlat g'aznasini to'ldirmoqda. Agar sizga O'zbekistonda mayning uskunalari yoki noqonuniy fermalarga pul tikishni taklif qilishsa, NAPP talablarini tekshiring va ruxsatsiz qurilmalarga yaqinlashmang."
+  },
+  "ru": {
+    "title": "Казахстан забирает 10% биткоинов майнеров в госрезерв",
+    "summary": "Казахстан запустил проект стратегического майнинга, по которому 10% добытых биткоинов поступают в государственный крипторезерв.",
+    "body": [
+      "Казахстан начал пополнять государственный крипторезерв объемом 700 млн долларов (около 8,58 трлн сумов) биткоинами от местных майнеров.",
+      "Вице-премьер Жаслан Мадиев заявил на заседании правительства о запуске первого проекта так называемого стратегического майнинга. Компании строят дата-центры без государственных субсидий и получают десятилетние контракты на электроэнергию. Взамен операторы отдают государству 10% намайненных биткоинов после покрытия расходов на электричество.",
+      "Национальный крипторезерв в Казахстане создали в декабре 2025 года. Власти страны решили использовать статус крупного мирового центра добычи криптовалюты напрямую для пополнения государственной казны."
+    ],
+    "take": "В Узбекистане майнинг устроен строже: добывать активы разрешено только компаниям через солнечные электростанции, а домашний майнинг на обычной сети наказывается тюремными сроками. Пока соседи привлекают крупных инвесторов долгосрочными контрактами на свет, узбекистанцам стоит помнить о законе. Если вам предлагают вложиться в оборудование или ферму внутри страны, проверьте компанию в реестре НАПП."
+  },
+  "en": {
+    "title": "Kazakhstan takes 10% of mined bitcoin for state reserve",
+    "summary": "Kazakhstan started channeling 10% of locally mined bitcoin into its national crypto reserve under a new strategic mining initiative.",
+    "body": [
+      "Kazakhstan has started depositing locally mined bitcoin into a state crypto reserve backed by 700 million dollars, which equals roughly 8.58 trillion Uzbek som.",
+      "Deputy Prime Minister Zhaslan Madiyev announced the launch of the country's first strategic mining project during a cabinet meeting on Tuesday. Under the arrangement, operators build unsubsidized data centers and secure ten-year electricity contracts. In return, miners transfer 10% of their rewards to the national reserve after covering power expenses.",
+      "Kazakhstan established the state reserve in December 2025. Following a presidential decree on digital development priorities, the government is tapping its vast mining sector to build national digital asset holdings."
+    ],
+    "take": "Uzbekistan takes a different path: only licensed firms using solar power can mine legally, and home mining carries strict criminal liability. Kazakhstan integrates industrial data centers into public reserves, but local rules in Tashkent require all operations to pass through NAPP oversight. Anyone considering hardware investments should check the NAPP provider registry before risking capital."
+  }
+}
