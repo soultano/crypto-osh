@@ -1,0 +1,67 @@
+{
+  "slug": "2026-12-31-mayning-ferma-ozbekiston-qonuniy-talablar",
+  "date": "2026-12-31T16:10:38+05:00",
+  "tags": [
+    "qollanma",
+    "mayning",
+    "napp",
+    "qonunchilik"
+  ],
+  "sources": [
+    {
+      "name": "Lex.uz — Mayning faoliyatini amalga oshirish uchun ruxsatnoma berish tartibi to'g'risidagi nizom (3461-son)",
+      "url": "https://lex.uz/docs/-6623726"
+    },
+    {
+      "name": "NAPP rasmiy portali — Litsenziyalar va ruxsatnomalar reyestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "Gazeta.uz — O'zbekistonda 10 oyda noqonuniy mayning fermalari hisoboti",
+      "url": "https://www.gazeta.uz/oz/2026/11/07/mining/"
+    },
+    {
+      "name": "Gazeta.uz — Samarqandda yirik noqonuniy mayning ferma aniqlandi",
+      "url": "https://www.gazeta.uz/oz/2024/12/05/mining/"
+    }
+  ],
+  "uz": {
+    "title": "O'zbekistonda mayning ferma ochish tartibi va qoidalari",
+    "summary": "O'zbekistonda mayning ferma faoliyati: NAPP ruxsatnomasi, elektr energiyasi uchun ikki baravar tarif va Besqala Mining Valley imtiyozlari.",
+    "body": [
+      "O'zbekistonda mayning ferma ochish qonuniymi? Ha, lekin mayning bilan faqat qonuniy asosda shug'ullanish mumkin. Soha Istiqbolli loyihalar milliy agentligi (NAPP) tomonidan 2023-yil 29-sentabrdagi 3461-sonli nizom bilan tartibga solinadi.",
+      "Mayning faoliyati uchun qanday ruxsatnoma olinadi? Kripto-aktivlarni qazib olishdan oldin NAPP tomonidan yuritiladigan mayningni amalga oshirish uchun ruxsatnomalarning elektron reyestridan o'tish shart. Ruxsatnomasiz mayning uskunasini ulash qonunbuzarlik hisoblanadi.",
+      "Maynerlar elektr energiyasiga qancha haq to'laydi? O'zenergoinspeksiya vakillari ma'lum qilishicha, mayning bilan qonuniy shug'ullanuvchi iste'molchilar elektr energiyasi uchun amaldagi tarifdan ikki baravar yuqori narxda haq to'lashi shart.",
+      "Qoraqalpog'istondagi «Besqala Mining Valley» nima beradi? Prezident qaroriga muvofiq, Qoraqalpog'iston Respublikasining butun hududida «Besqala Mining Valley» maxsus mayning zonasi tashkil etiladi. Mazkur maxsus zona rezidentlari daromadlari 2035-yilgacha soliqlar va yig'imlardan ozod qilinadi.",
+      "Noqonuniy mayning fermalari qanday fosh etiladi? O'zenergoinspeksiya ta'kidlashicha, maynerlarni oddiy elektr sarfi hajmiga qarab aniqlab bo'lmaydi, chunki uskunalar maishiy isitgich yoki muzlatkich kabi tok sarflaydi. Shu sababli huquqni muhofaza qiluvchi organlar internet-trafik va tezkor ma'lumotlarni tahlil qiladi. 2026-yilning 10 oyida 10 ta noqonuniy holat aniqlanib, davlatga qariyb 3 mlrd so'm zarar yetkazilgan. Masalan, Ishtixon tumanidagi bino yerto'lasida 89 ta qurilma noqonuniy ulanib, 28 milliard 896 million so'm zarar keltirgani fosh qilingan. Noqonuniy faoliyat uchun javobgarlik choralari bilan lex.uz orqali tanishish mumkin.",
+      "Qazib olingan kripto-aktivlarni qayerda sotish mumkin? Qazib olingan kriptovalyutalarni NAPP litsenziyasiga ega mahalliy platformalarda, masalan, CoinPay yoki hamkorimiz Asterium kriptobirjasi orqali sotish tavsiya etiladi. Joriy stavkalarni /kurs bo'limida kuzatib borishingiz mumkin."
+    ],
+    "take": "Mayning uskunalarini yerto'la yoki xonadonlarda yashirish samarasiz: internet-trafik tahlili noqonuniy ulanishlarni tezda fosh qiladi. Faoliyatni NAPP reyestri orqali qonuniylashtiring va tushumlarni faqat litsenziyali birjalar orqali chiqaring."
+  },
+  "ru": {
+    "title": "Майнинг-ферма в Узбекистане: правила и требования НАПП",
+    "summary": "Как работает майнинг-ферма в Узбекистане: разрешение в реестре НАПП, двойной тариф на электроэнергию и льготы Besqala Mining Valley.",
+    "body": [
+      "Законно ли открывать майнинг-ферму в Узбекистане? Да, майнинг в стране разрешен, однако строго регулируется государством. Порядок лицензирования и осуществления деятельности закреплен приказом НАПП от 29 сентября 2023 года № 3461.",
+      "Какое разрешение требуется для майнинг-фермы? До запуска оборудования необходимо официально получить разрешение через электронный реестр разрешений для осуществления майнинга НАПП. Работа без включения в реестр является нарушением закона.",
+      "Сколько майнеры платят за электричество? Как разъяснили в Узэнергоинспекции, легальные потребители, занимающиеся майнингом, обязаны оплачивать электроэнергию по тарифу в два раза выше стандартного действующего тарифа.",
+      "Какие преимущества дает «Besqala Mining Valley» в Каракалпакстане? По решению президента на всей территории Республики Каракалпакстан создается специальная майнинг-зона «Besqala Mining Valley». Доходы ее резидентов освобождаются от налогов и сборов до 2035 года.",
+      "Как выявляют нелегальные фермы и чем это грозит? В Узэнергоинспекции отмечают, что определить незаконные фермы исключительно по объему потребления электричества невозможно, так как техника потребляет энергию аналогично бытовым нагревателям или холодильникам. По этой причине силовые ведомства ведут контроль через анализ интернет-трафика. За 10 месяцев 2026 года выявлено 10 незаконных случаев с ущербом почти 3 млрд сумов. Ранее в подвале в Иштыханском районе обнаружили 89 аппаратов общей мощностью 244,4 кВт с ущербом 28 млрд 896 млн сумов. Санкции за несанкционированное подключение проверяйте на lex.uz.",
+      "Где продавать добытые крипто-активы? Продавать полученные монеты следует через официально лицензированных местных провайдеров, таких как CoinPay или криптобиржа нашего партнера Asterium. Актуальные котировки отслеживайте на странице /kurs."
+    ],
+    "take": "Не пытайтесь прятать асики по подвалам: проверки интернет-трафика быстро выводят инспекторов на ферму. Оформляйте разрешение через реестр НАПП и выводите средства через проверенные узбекистанские биржи."
+  },
+  "en": {
+    "title": "Mining Farm Setup in Uzbekistan: Rules and NAPP Permits",
+    "summary": "Operating a mining farm in Uzbekistan: official NAPP permits, double electricity tariffs and incentives in Besqala Mining Valley.",
+    "body": [
+      "Is setting up a crypto mining farm legal in Uzbekistan? Yes, crypto mining is legal, but it operates under strict regulatory oversight established by NAPP Regulation No. 3461 from September 29, 2023.",
+      "What permit is required to conduct mining? Before running computing equipment, enterprises must register and obtain authorization recorded in NAPP's electronic registry of mining permits. Operating without this permit violates local laws.",
+      "What rate do miners pay for electricity? According to Uzenergoinspeksiya, authorized mining enterprises must pay double the standard utility tariff for electricity consumed.",
+      "What opportunities does the Besqala Mining Valley offer? Under a presidential decree, the Besqala Mining Valley special mining zone has been established across the entire Republic of Karakalpakstan, providing resident enterprises an exemption on income taxes and duties until 2035.",
+      "How are unauthorized mining operations uncovered? Uzenergoinspeksiya reports that identifying illicit rigs solely through power consumption volume is impossible because hardware consumes energy much like domestic heaters or refrigerators. Regulators and law enforcement detect illegal setups by inspecting internet traffic data. During the first 10 months of 2026, authorities detected 10 unauthorized cases resulting in roughly 3 billion UZS in damage. For instance, in Samarkand's Ishtikhan district, an unmetered basement setup with 89 units running 244.4 kW caused over 28.896 billion UZS in losses. You can verify specific penalties on lex.uz.",
+      "Where can mined crypto-assets be sold? Miners should liquidate assets through locally licensed platforms, such as CoinPay or our partner exchange Asterium. Current market rates can be tracked on the /kurs page."
+    ],
+    "take": "Hiding rigs in residential areas is futile because network traffic analysis reveals illicit activity quickly. Register your operation through the official NAPP registry and liquidate crypto via licensed domestic platforms."
+  }
+}

@@ -51,6 +51,12 @@
     "title": "Bitcoin Falls Below $74,000: Nvidia Scandal Impact",
     "description": "Bitcoin dropped below $74,000 amid heavy crypto liquidations and controversy surrounding Nvidia AI chips. Market breakdown."
   },
+  "en/news/2026-11-09-senate-probe-binance-tether-trump-crypto-firms": {
+    "reason": "Audit: shortened title from 90 to 46 chars to prevent SERP truncation.",
+    "since": "2026-12-31",
+    "title": "US Senate Probes Binance and Tether Trump Ties",
+    "description": "The US Senate launched an inquiry into ties between crypto firms including Binance and Tether and Donald Trump businesses."
+  },
   "en/news/2026-11-10-north-korea-launders-binance-loot-through-memecoins": {
     "reason": "Audit: title was 82 chars, shortened to 48 chars to fit Google SERP display.",
     "since": "2026-12-29",
@@ -62,6 +68,12 @@
     "since": "2026-12-30",
     "title": "NYSE Selects Avalanche for Tokenized Stocks",
     "description": "The New York Stock Exchange selected Avalanche blockchain for clearing tokenized shares. Financial infrastructure integration details."
+  },
+  "en/news/2026-11-10-strategy-buys-1036-bitcoin-holdings-reach-850364": {
+    "reason": "Audit: shortened title from 80 to 52 characters to fit search snippet limits.",
+    "since": "2026-12-31",
+    "title": "Strategy Buys 1,036 Bitcoins: Holdings Reach 850,364",
+    "description": "Strategy acquired an additional 1,036 bitcoins, expanding its corporate treasury to 850,364 BTC. Balance sheet impact and market overview."
   },
   "en/news/2026-11-11-binance-warns-ios-flaw-exposes-wallet-seed-phrases": {
     "reason": "Audit: title was 79 chars, description 191 chars; trimmed to ensure clean search appearance.",
@@ -326,6 +338,12 @@
     "title": "Сенат США проверит связь криптофирм с Трампом",
     "description": "Сенат США начал проверку связей Binance, Tether и других криптовалютных компаний со структурами Дональда Трампа. Детали расследования."
   },
+  "ru/news/2026-11-09-vitalik-buterin-eth-store-of-value-not-fee": {
+    "reason": "Audit: shortened title from 89 to 50 chars for Google SERP display.",
+    "since": "2026-12-31",
+    "title": "Бутерин: ETH — средство сбережения, а не комиссии",
+    "description": "Виталик Бутерин заявил, что Ethereum должен быть надежным средством сбережения капитала, а не просто источником комиссий за транзакции."
+  },
   "ru/news/2026-11-10-north-korea-launders-binance-loot-through-memecoins": {
     "reason": "Audit: title was 87 chars; shortened to 47 chars for clean SERP appearance.",
     "since": "2026-12-26",
@@ -337,6 +355,12 @@
     "since": "2026-12-29",
     "title": "NYSE выбрала Avalanche для токенизации акций",
     "description": "Нью-Йоркская фондовая биржа выбрала сеть Avalanche для клиринга токенизированных акций. Технические детали и влияние на рынок."
+  },
+  "ru/news/2026-11-10-strategy-buys-1036-bitcoin-holdings-reach-850364": {
+    "reason": "Audit: shortened title from 76 to 54 characters for Google snippet limits.",
+    "since": "2026-12-31",
+    "title": "Strategy докупила 1036 BTC: резервы выросли до 850 364",
+    "description": "Компания Strategy приобрела еще 1036 биткоинов, доведя общий объем резервов до 850 364 BTC. Финансовые результаты и влияние на рынок."
   },
   "ru/news/2026-11-11-binance-warns-ios-flaw-exposes-wallet-seed-phrases": {
     "reason": "Audit: title was 73 chars, description 191 chars; shortened for SERP display.",
@@ -603,6 +627,12 @@
     "title": "Bitkoin $74 000 dan tushdi: tugatishlar va Nvidia mojarosi",
     "description": "Bitkoin kursi 74 000 dollardan pastga tushdi: bozor tugatishlari hamda Nvidia atrofidagi mojaro sabablari tahlili."
   },
+  "uz/news/2026-11-09-senate-probe-binance-tether-trump-crypto-firms": {
+    "reason": "Audit: shortened title from 94 to 51 chars for Google SERP display.",
+    "since": "2026-12-31",
+    "title": "AQSH Senati Binance va Trump aloqalarini tekshiradi",
+    "description": "AQSH Senati Binance, Tether va boshqa kripto kompaniyalarning Donald Tramp bilan aloqalarini tekshirishni boshladi."
+  },
   "uz/news/2026-11-10-north-korea-launders-binance-loot-through-memecoins": {
     "reason": "Audit: title was 99 chars; shortened to 54 chars for mobile and desktop SERP.",
     "since": "2026-12-26",
@@ -614,6 +644,12 @@
     "since": "2026-12-29",
     "title": "NYSE aksiyalarni tokenlash uchun Avalanche'ni tanladi",
     "description": "Nyu-York fond birjasi tokenlashtirilgan qimmatli qog'ozlar hisob-kitobi uchun Avalanche tarmog'ini tanladi. Moliyaviy tizim integratsiyasi."
+  },
+  "uz/news/2026-11-10-strategy-buys-1036-bitcoin-holdings-reach-850364": {
+    "reason": "Audit: sarlavha 82 belgidan 56 belgiga qisqartirildi, Google qirqishining oldi olindi.",
+    "since": "2026-12-31",
+    "title": "Strategy 1036 ta BTC sotib oldi: zaxira 850 364 ga yetdi",
+    "description": "Strategy kompaniyasi yana 1036 ta bitcoin xarid qildi va umumiy zaxirasini 850 364 BTC ga yetkazdi. Moliyaviy ko'rsatkichlar tahlili."
   },
   "uz/news/2026-11-11-binance-warns-ios-flaw-exposes-wallet-seed-phrases": {
     "reason": "Audit: sarlavha 85 belgidan 40 belgiga, tavsif 212 belgidan 137 belgiga qisqartirildi.",

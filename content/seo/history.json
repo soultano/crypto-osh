@@ -709,5 +709,24 @@
         "position": 11
       }
     }
+  },
+  {
+    "date": "2026-12-31",
+    "changes": [
+      "override uz/news/2026-11-09-senate-probe-binance-tether-trump-crypto-firms: AQSH Senati Binance va Trump aloqalarini tekshiradi",
+      "override en/news/2026-11-09-senate-probe-binance-tether-trump-crypto-firms: US Senate Probes Binance and Tether Trump Ties",
+      "override ru/news/2026-11-10-strategy-buys-1036-bitcoin-holdings-reach-850364: Strategy докупила 1036 BTC: резервы выросли до 850 364",
+      "override uz/news/2026-11-10-strategy-buys-1036-bitcoin-holdings-reach-850364: Strategy 1036 ta BTC sotib oldi: zaxira 850 364 ga yetdi",
+      "override en/news/2026-11-10-strategy-buys-1036-bitcoin-holdings-reach-850364: Strategy Buys 1,036 Bitcoins: Holdings Reach 850,364",
+      "override ru/news/2026-11-09-vitalik-buterin-eth-store-of-value-not-fee: Бутерин: ETH — средство сбережения, а не комиссии",
+      "new guide 2026-12-31-mayning-ferma-ozbekiston-qonuniy-talablar for \"mayning ferma o'zbekiston\""
+    ],
+    "articles": [
+      "2026-12-31-mayning-ferma-ozbekiston-qonuniy-talablar"
+    ],
+    "totals": {
+      "clicks": 18,
+      "impressions": 210
+    }
   }
 ]
