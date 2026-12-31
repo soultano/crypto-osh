@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-31-khorezm-trio-illegal-crypto-turnover",
+  "date": "2026-12-31T07:43:51+05:00",
+  "tags": [
+    "uzbekistan",
+    "kripto",
+    "napp"
+  ],
+  "sources": [
+    {
+      "name": "Gazeta.uz",
+      "url": "https://www.gazeta.uz/ru/2026/12/30/crypto/"
+    }
+  ],
+  "uz": {
+    "title": "Xorazmda 1,4 mlrd so'mlik noqonuniy kripto aniqlandi",
+    "summary": "Xorazm viloyatida uch yigit Telegram orqali qimor o'yinlarini reklama qilib, 1,4 milliard so'mlik kriptoaktivlarni noqonuniy aylantirganlikda gumonlanmoqda.",
+    "body": [
+      "Xorazm viloyatida uch nafar yigit Telegram orqali daromad topishda va 1,4 milliard so'mdan ortiq kriptoaktivlar aylanmasini amalga oshirishda gumonlanmoqda. Markaziy bank kursi bo'yicha bu taxminan 114 ming dollarga teng.",
+      "Tergov xabariga ko'ra, ular messenjerda onlayn qimor o'yinlarini reklama qilishgan. Topilgan mablag'larni yashirish uchun O'zbekistonda ro'yxatdan o'tmagan Trust Wallet kriptohamyonidan foydalanishgan.",
+      "O'zbekistonda qimor o'yinlarini targ'ib qilish taqiqlangan, har qanday kripto operatsiyalarini esa faqat IAPIdan litsenziya olgan xizmat ko'rsatuvchi provayderlar orqali amalga oshirishga ruxsat berilgan."
+    ],
+    "take": "Telegram orqali qimor xizmatlarini yurgizish yoki noqonuniy tushumlarni xorijiy hamyonlarda yashirish javobgarlikka olib keladi. Kriptovalyuta oldi-sotdisida muammoga duch kelmaslik uchun faqat IAPI reyestridagi litsenziyalangan kripto-do'kon va birjalardan foydalaning."
+  },
+  "ru": {
+    "title": "В Хорезме выявили оборот крипты на 1,4 млрд сумов",
+    "summary": "В Хорезмской области троих подозревают в рекламе азартных онлайн-игр в Telegram и незаконном обороте крипты на 1,4 млрд сумов.",
+    "body": [
+      "В Хорезмской области троих молодых людей заподозрили в незаконном обороте криптоактивов на сумму свыше 1,4 млрд сумов. По курсу Центрального банка это около 114 тысяч долларов.",
+      "По версии следствия, участники группы рекламировали азартные онлайн-игры в Telegram. Для сокрытия доходов они использовали кошелёк Trust Wallet, который не зарегистрирован в Узбекистане.",
+      "Законодательство республики запрещает рекламу азартных игр, а сделки с криптоактивами разрешает проводить только через организации с лицензией НАПП."
+    ],
+    "take": "Попытка спрятать доходы от нелегальных услуг в криптокошельках привлекает внимание следствия так же быстро, как и банковские переводы. Чтобы не нарушать закон, проводите любые операции с цифровыми активами исключительно через компании из официального реестра НАПП."
+  },
+  "en": {
+    "title": "Khorezm trio ran 1.4B som in illegal crypto deals",
+    "summary": "Authorities in Uzbekistan's Khorezm region uncovered over 1.4 billion som in illegal crypto transactions linked to online gambling promotions.",
+    "body": [
+      "Police in the Khorezm region uncovered an illegal crypto turnover exceeding 1.4 billion som, or roughly $114,000, operated by three young men.",
+      "According to investigators, the suspects promoted online gambling games on Telegram. They routed the illicit proceeds through Trust Wallet, a non-custodial crypto wallet not registered in Uzbekistan, to hide the money.",
+      "Uzbek law prohibits advertising gambling and requires all crypto trading to take place through entities licensed by NAPP."
+    ],
+    "take": "Using foreign wallets to obscure money from illegal activities exposes users to serious legal risks in Uzbekistan. Anyone dealing with digital assets should verify their counterparty against the official NAPP provider registry."
+  }
+}
