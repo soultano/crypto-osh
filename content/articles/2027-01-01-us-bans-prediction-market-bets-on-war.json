@@ -1,0 +1,53 @@
+{
+  "slug": "2027-01-01-us-bans-prediction-market-bets-on-war",
+  "date": "2027-01-01T07:43:29+05:00",
+  "tags": [
+    "polymarket",
+    "regulation",
+    "usa"
+  ],
+  "sources": [
+    {
+      "name": "The Defiant",
+      "url": "https://thedefiant.io/frontier/technology/trump-signs-nasa-law-directing-work-on-a-moon-base"
+    },
+    {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+    }
+  ],
+  "uz": {
+    "title": "AQSHda urush va suiqasdlarga garov boylash taqiqlandi",
+    "summary": "AQSH prezidenti Donald Tramp bashorat bozorlarida harbiy harakatlar va o'limga pul tikishni taqiqlovchi qonunni imzoladi.",
+    "body": [
+      "Donald Tramp bashorat bozorlarida urush va suiqasdlarga garov boylashni taqiqlovchi DEATH BETS qonunini imzoladi. Qonun loyihasi mualliflaridan biri, senator Adam Shiff bu hujjatni joriy Kongress qabul qilgan bashorat bozorlarini tartibga soluvchi birinchi qonun deb atadi.",
+      "Ushbu cheklovlar AQSHning Kubaga bergan zarbalari oldidan Polymarket platformasida shubhali garovlar ochilganidan keyin qabul qilindi. O'shanda insayderlar oldindan ma'lumotga ega bo'lib yirik summalar ishlab olgani haqida xavotirlar paydo bo'ldi.",
+      "Yangi qonun AQSH yurisdiksiyasidagi platformalarga tegishli bo'lib, Polymarket kabi xorijiy va markazlashmagan xizmatlarning barchasini to'liq to'xtatib qolish qiyinligi ta'kidlanmoqda."
+    ],
+    "take": "O'zbekistonda xorijiy bashorat bozorlari yoki noqonuniy platformalardan foydalanish qonunchilikka to'g'ri kelmaydi. Bizda kripto aktivlarni faqat NAPPdan litsenziya olgan provayderlar orqali oldi-sotdi qilishga ruxsat berilgan. Har qanday xizmatga pul kiritishdan oldin uning litsenziyasini napp.uz saytidagi rasmiy reyestrdan tekshiring."
+  },
+  "ru": {
+    "title": "В США запретили криптоставки на войны и покушения",
+    "summary": "Дональд Трамп подписал закон DEATH BETS Act, который запрещает рынкам предсказаний принимать ставки на военные действия и гибель людей.",
+    "body": [
+      "Дональд Трамп подписал закон DEATH BETS Act о запрете ставок на войну и убийства на рынках предсказаний. Сенатор Адам Шифф назвал его первым законом о регулировании рынков предсказаний, который прошел через текущий состав Конгресса США.",
+      "Поводом для принятия закона стали крупные ставки на платформе Polymarket перед ударами США по Кубе. Эти сделки возобновили подозрения в использовании инсайдерской информации.",
+      "Закон распространяется на американские платформы, но профильные издания отмечают ограниченность его действия против зарубежных и децентрализованных сервисов."
+    ],
+    "take": "В Узбекистане платформы предсказаний не имеют правового статуса, а любые сделки с криптовалютой разрешены исключительно через провайдеров с лицензией НАПП. Не рискуйте депозитами на иностранных сайтах вне местного закона. Проверить статус любой криптоплатформы можно в реестре на napp.uz."
+  },
+  "en": {
+    "title": "US bans prediction market bets on war and assassinations",
+    "summary": "Donald Trump signed the DEATH BETS Act, prohibiting US prediction markets from listing contracts on military strikes and deaths.",
+    "body": [
+      "Donald Trump signed the DEATH BETS Act into law, prohibiting prediction markets from hosting bets on wars and assassinations. Senator Adam Schiff, a sponsor of the bill, called it the first prediction market regulation passed by this Congress.",
+      "The legislation followed heavy trading on Polymarket shortly before US military strikes on Cuba. Those trades renewed concerns about government or military insiders profiting from confidential information.",
+      "While the statute sets clear rules for US platforms, commentators point out that federal authorities face practical limits in enforcing it against offshore and decentralized services."
+    ],
+    "take": "For crypto users in Uzbekistan, offshore prediction platforms operate entirely outside local law. Uzbek regulations permit cryptocurrency transactions only through service providers holding an official NAPP license. Before moving money into any platform, verify its authorization in the registry at napp.uz."
+  }
+}
