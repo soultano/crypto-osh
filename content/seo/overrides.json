@@ -45,6 +45,12 @@
     "title": "How to Buy USDT in Uzbekistan Legally: Step-by-Step",
     "description": "Learn how to buy USDT legally in Uzbekistan through licensed crypto shops and exchanges. Step-by-step verification, payment methods and NAPP rules."
   },
+  "en/news/2026-11-08-gnosis-pay-breach-exposes-card-and-wallet-data": {
+    "reason": "Audit: shortened title from 86 to 46 characters to fit SERP limits.",
+    "since": "2027-01-01",
+    "title": "Gnosis Pay Breach Exposes Card and Wallet Data",
+    "description": "A security breach at crypto card provider Gnosis Pay compromised customer card details and wallet addresses. Incident analysis and precautions."
+  },
   "en/news/2026-11-09-bitcoin-falls-below-74000-nvidia-scandal-liquidations": {
     "reason": "Audit: shortened title from 94 to 51 characters to prevent SERP truncation.",
     "since": "2026-12-30",
@@ -56,6 +62,12 @@
     "since": "2026-12-31",
     "title": "US Senate Probes Binance and Tether Trump Ties",
     "description": "The US Senate launched an inquiry into ties between crypto firms including Binance and Tether and Donald Trump businesses."
+  },
+  "en/news/2026-11-09-vitalik-buterin-eth-store-of-value-not-fee": {
+    "reason": "Audit: shortened title from 82 to 48 chars to prevent SERP truncation.",
+    "since": "2027-01-01",
+    "title": "Buterin: ETH Is a Store of Value, Not Just Fees",
+    "description": "Vitalik Buterin stated Ethereum must serve as a secure store of value rather than merely generating transaction revenue. Market perspective."
   },
   "en/news/2026-11-10-north-korea-launders-binance-loot-through-memecoins": {
     "reason": "Audit: title was 82 chars, shortened to 48 chars to fit Google SERP display.",
@@ -325,6 +337,18 @@
     "since": "2026-12-21",
     "title": "Как купить USDT в Узбекистане законно: инструкция",
     "description": "Пошаговая инструкция по покупке USDT в Узбекистане через лицензированные крипто-магазины и биржи. Оплата картами Uzcard и Humo, комиссии и правила."
+  },
+  "ru/news/2026-11-08-gnosis-pay-breach-exposes-card-and-wallet-data": {
+    "reason": "Audit: заголовок сокращен с 79 до 53 знаков под стандарты поисковых сниппетов.",
+    "since": "2027-01-01",
+    "title": "Утечка в Gnosis Pay: раскрыты данные карт и кошельков",
+    "description": "В сервисе криптокарт Gnosis Pay произошла утечка данных пользователей. Раскрыты номера карт и адреса кошельков, риски для клиентов."
+  },
+  "ru/news/2026-11-08-thailand-to-block-bitget-december-5": {
+    "reason": "Audit: заголовок сокращен с 78 до 44 знаков для предотвращения обрезки в SERP.",
+    "since": "2027-01-01",
+    "title": "Таиланд заблокирует биржу Bitget с 5 декабря",
+    "description": "Комиссия по ценным бумагам Таиланда заблокирует криптобиржу Bitget за работу без местной лицензии. Причины решения и регуляторные тренды."
   },
   "ru/news/2026-11-09-bitcoin-falls-below-74000-nvidia-scandal-liquidations": {
     "reason": "Audit: shortened title from 80 to 53 chars to prevent Google truncation.",
@@ -621,6 +645,12 @@
     "title": "Binance buzilishi soxta ish suhbatidan boshlandi",
     "description": "Binance birjasidagi xakerlik hujumi soxta vakansiya va suhbat orqali amalga oshirildi. Kripto xavfsizligi hamda kiberxavflar."
   },
+  "uz/news/2026-11-08-gnosis-pay-breach-exposes-card-and-wallet-data": {
+    "reason": "Audit: sarlavha 97 belgidan 54 belgiga qisqartirildi, qidiruv tizimlari kesmaydi.",
+    "since": "2027-01-01",
+    "title": "Gnosis Pay tizimida karta va hamyon ma'lumotlari sizdi",
+    "description": "Gnosis Pay kripto-karta servisi xakerlik oqibatida mijozlar karta va hamyon ma'lumotlari sizib chiqqanini bildirdi. Xavfsizlik choralari."
+  },
   "uz/news/2026-11-09-bitcoin-falls-below-74000-nvidia-scandal-liquidations": {
     "reason": "Audit: shortened title from 101 to 57 chars and trimmed description from 177 to 113 chars.",
     "since": "2026-12-30",
@@ -632,6 +662,12 @@
     "since": "2026-12-31",
     "title": "AQSH Senati Binance va Trump aloqalarini tekshiradi",
     "description": "AQSH Senati Binance, Tether va boshqa kripto kompaniyalarning Donald Tramp bilan aloqalarini tekshirishni boshladi."
+  },
+  "uz/news/2026-11-09-vitalik-buterin-eth-store-of-value-not-fee": {
+    "reason": "Audit: sarlavha 89 va tavsif 202 belgidan Google qidiruv standartlariga moslandi.",
+    "since": "2027-01-01",
+    "title": "Buterin: ETH komissiya emas, jamg'arish vositasi",
+    "description": "Vitalik Buterin Ethereum shunchaki tranzaksiya komissiyalari manbai emas, ishonchli qiymat saqlash vositasi bo'lishi kerakligini ta'kidladi."
   },
   "uz/news/2026-11-10-north-korea-launders-binance-loot-through-memecoins": {
     "reason": "Audit: title was 99 chars; shortened to 54 chars for mobile and desktop SERP.",

@@ -728,5 +728,24 @@
       "clicks": 18,
       "impressions": 210
     }
+  },
+  {
+    "date": "2027-01-01",
+    "changes": [
+      "override uz/news/2026-11-09-vitalik-buterin-eth-store-of-value-not-fee: Buterin: ETH komissiya emas, jamg'arish vositasi",
+      "override en/news/2026-11-09-vitalik-buterin-eth-store-of-value-not-fee: Buterin: ETH Is a Store of Value, Not Just Fees",
+      "override ru/news/2026-11-08-gnosis-pay-breach-exposes-card-and-wallet-data: Утечка в Gnosis Pay: раскрыты данные карт и кошельков",
+      "override uz/news/2026-11-08-gnosis-pay-breach-exposes-card-and-wallet-data: Gnosis Pay tizimida karta va hamyon ma'lumotlari sizdi",
+      "override en/news/2026-11-08-gnosis-pay-breach-exposes-card-and-wallet-data: Gnosis Pay Breach Exposes Card and Wallet Data",
+      "override ru/news/2026-11-08-thailand-to-block-bitget-december-5: Таиланд заблокирует биржу Bitget с 5 декабря",
+      "new guide 2027-01-01-rasmiy-kriptobirjalar-ozbekistonda for \"rasmiy kriptobirja o'zbekiston\""
+    ],
+    "articles": [
+      "2027-01-01-rasmiy-kriptobirjalar-ozbekistonda"
+    ],
+    "totals": {
+      "clicks": 18,
+      "impressions": 211
+    }
   }
 ]

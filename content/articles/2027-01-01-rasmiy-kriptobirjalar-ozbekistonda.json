@@ -1,0 +1,62 @@
+{
+  "slug": "2027-01-01-rasmiy-kriptobirjalar-ozbekistonda",
+  "date": "2027-01-01T16:16:40+05:00",
+  "tags": [
+    "qollanma",
+    "kriptobirja",
+    "napp",
+    "litsenziya"
+  ],
+  "sources": [
+    {
+      "name": "NAPP litsenziyalar reestri",
+      "url": "https://napp.uz/ru/pages/erlsp"
+    },
+    {
+      "name": "Gazeta.uz: UzNEX litsenziyasi bekor qilindi",
+      "url": "https://www.gazeta.uz/oz/2026/05/27/uznex/"
+    }
+  ],
+  "uz": {
+    "title": "O'zbekistonda rasmiy kriptobirjalar: NAPP reestri",
+    "summary": "O'zbekistonda NAPP litsenziyasiga ega rasmiy kriptobirjalar ro'yxati, Asterium, CoinPay, T-FIRM maqomi va UzNEX taqdiri.",
+    "body": [
+      "O'zbekistonda kriptobirjalar faoliyatini kim tartibga soladi? Mamlakatda kripto-aktivlar aylanmasi sohasini Istiqbolli loyihalar milliy agentligi (NAPP) tartibga soladi va litsenziyalaydi. Faqat agentlikning rasmiy ochiq reestriga kiritilgan yuridik shaxslar qonuniy xizmat ko'rsatish huquqiga ega.",
+      "NAPP reestrida qaysi rasmiy kriptobirjalar bor? Rasmiy elektron reestrga ko'ra, O'zbekistonda uchta tashkilot kriptobirja (crypto exchange) litsenziyasiga ega: Asterium, Binance'ning mahalliy hamkori CoinPay hamda T-FIRM kompaniyasi.",
+      "Asterium birjasi qanday litsenziyalarga ega? Asterium (AJ Asterium) NAPP reestridan 2026-yil 2-aprelda CE #0006 raqamli kriptobirja litsenziyasini olgan. Shuningdek, kompaniya kripto-depozitariy (CD #0007) va kripto-do'kon (CS #0017) litsenziyalariga ham ega.",
+      "CoinPay birjasi qanday maqomga ega? CoinPay (MChJ CoinPay) Binance platformasining O'zbekistondagi mahalliy hamkori hisoblanadi. Tashkilot 2026-yil 12-oktabrda CE #0007 raqamli kriptobirja hamda CS #0020 raqamli kripto-do'kon litsenziyalarini qayta rasmiylashtirgan.",
+      "T-FIRM birjasi faoliyat boshlaganmi? MChJ T-FIRM kompaniyasiga NAPP tomonidan 2026-yil 16-dekabrda CE #0008 raqamli kriptobirja litsenziyasi berilgan. Biroq uning birja savdo platformasi hali ishga tushmagan, kompaniyaning avvalgi kripto-do'kon litsenziyasi (CS #0009) esa 2026-yil 1-oktabrdan olti oyga to'xtatilgan.",
+      "O'zbekistonning birinchi birjasi UzNEX nima bo'ldi? Kobea Group tomonidan ochilgan UzNEX mintaqadagi birinchi kriptobirja edi. 2026-yil 27-may kuni NAPP kompaniyaning o'z murojaatiga asosan uning kriptobirja litsenziyasini bekor qildi va platforma o'z faoliyatini to'xtatdi.",
+      "Kriptovalyuta kurslarini qayerdan kuzatish mumkin? Litsenziyalangan mahalliy provayderlar xizmatlari va kotirovkalarini kuzatish uchun /kurs sahifasiga qarang."
+    ],
+    "take": "Mablag'ingiz xavfsizligi uchun har doim operatsiyadan oldin birja litsenziyasi holatini NAPP elektron reestridan tekshiring."
+  },
+  "ru": {
+    "title": "Официальные криптобиржи в Узбекистане: реестр НАПП",
+    "summary": "Список лицензированных криптобирж Узбекистана по реестру НАПП: Asterium, CoinPay, статус T-FIRM и закрытие биржи UzNEX.",
+    "body": [
+      "Кто регулирует криптобиржи в Узбекистане? Оборот криптоактивов в стране регулирует и лицензирует Национальное агентство перспективных проектов (НАПП). Легальными считаются только те провайдеры, которые внесены в электронный реестр агентства.",
+      "Какие биржи имеют лицензию НАПП? По данным официального реестра статус криптобиржи (crypto exchange) получили три организации: Asterium, местный партнер Binance компания CoinPay и компания T-FIRM.",
+      "Какими лицензиями обладает Asterium? АО ASTERIUM владеет лицензией криптобиржи CE #0006 от 2 апреля 2026 года. Кроме того, у компании оформлены лицензии криптодепозитария (CD #0007) и криптомагазина (CS #0017).",
+      "Что представляет собой CoinPay? ООО COINPAY является местным партнером Binance в Узбекистане. Компания переоформила лицензию криптобиржи CE #0007 от 12 октября 2026 года, а также имеет лицензию криптомагазина CS #0020.",
+      "Запустилась ли криптобиржа T-FIRM? ООО T-FIRM получило лицензию криптобиржи CE #0008 от 16 декабря 2026 года, однако биржевая торговая площадка пока не запущена. При этом лицензия криптомагазина компании (CS #0009) была приостановлена НАПП с 1 октября 2026 года на шесть месяцев.",
+      "Что произошло с первой криптобиржей UzNEX? Биржа UzNEX компании Kobea Group была первой в республике. 27 мая 2026 года НАПП аннулировало ее лицензию по собственному заявлению организации, после чего площадка закрылась.",
+      "Где проверять актуальные котировки? Следить за сервисами и актуальными предложениями лицензированных провайдеров можно в разделе /kurs."
+    ],
+    "take": "Перед торговлей всегда проверяйте действующий статус лицензии криптопровайдера в официальном реестре НАПП."
+  },
+  "en": {
+    "title": "Official Crypto Exchanges in Uzbekistan: NAPP Registry",
+    "summary": "Registry of licensed crypto exchanges in Uzbekistan by NAPP: Asterium, CoinPay, T-FIRM regulatory status, and UzNEX closure.",
+    "body": [
+      "Who regulates crypto exchanges in Uzbekistan? The crypto asset sphere is regulated and licensed by the National Agency for Prospective Projects (NAPP). Only entities listed in the agency's official public register operate legally.",
+      "Which exchanges hold a valid NAPP license? According to the official registry, three entities hold a crypto exchange license: Asterium, Binance's local partner CoinPay, and T-FIRM LLC.",
+      "What licenses does Asterium hold? JSC ASTERIUM holds crypto exchange license CE #0006 issued on April 2, 2026. The entity also holds licenses for a crypto depository (CD #0007) and a crypto shop (CS #0017).",
+      "What is the status of CoinPay? CoinPay LLC is Binance's local partner in Uzbekistan. The firm reissued its crypto exchange license CE #0007 on October 12, 2026, alongside crypto shop license CS #0020.",
+      "Has T-FIRM launched its exchange platform? T-FIRM LLC received crypto exchange license CE #0008 on December 16, 2026, but its exchange platform has not yet launched. Additionally, its crypto shop license (CS #0009) was suspended for six months starting October 1, 2026.",
+      "What happened to the first exchange UzNEX? UzNEX, operated by Kobea Group, was the country's first licensed crypto exchange. On May 27, 2026, NAPP annulled its license upon the company's own request, leading to its closure.",
+      "Where can you check live market prices? To track licensed platforms and monitor quotes, check the /kurs page."
+    ],
+    "take": "Always verify that a crypto exchange holds an active license directly in NAPP's official register before executing trades."
+  }
+}
