@@ -747,5 +747,31 @@
       "clicks": 18,
       "impressions": 211
     }
+  },
+  {
+    "date": "2027-01-02",
+    "changes": [
+      "override uz/news/2026-11-08-thailand-to-block-bitget-december-5: Tailand 5-dekabrdan Bitget birjasini bloklaydi",
+      "override en/news/2026-11-08-thailand-to-block-bitget-december-5: Thailand to Block Crypto Exchange Bitget on Dec 5",
+      "override ru/news/2026-11-08-us-sanctions-canadian-money-firms-iran-crypto: США ввели санкции против канадских криптосервисов",
+      "override uz/news/2026-11-08-us-sanctions-canadian-money-firms-iran-crypto: AQSH Kanada kripto firmalariga sanksiya kiritdi",
+      "override en/news/2026-11-08-us-sanctions-canadian-money-firms-iran-crypto: US Sanctions Canadian Firms Over Iran Crypto Flow",
+      "override ru/news/2026-11-07-greece-approves-crypto-gains-tax-staking-defi: Греция ввела налог на доход от крипты и стейкинга",
+      "new guide 2027-01-02-kriptovalyuta-ozbekistonda-taqiqlanganmi-cheklovlar for \"kriptovalyuta o'zbekistonda taqiqlanganmi\""
+    ],
+    "articles": [
+      "2027-01-02-kriptovalyuta-ozbekistonda-taqiqlanganmi-cheklovlar"
+    ],
+    "totals": {
+      "clicks": 18,
+      "impressions": 212
+    },
+    "pages": {
+      "en/news/2026-11-08-thailand-to-block-bitget-december-5": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 6
+      }
+    }
   }
 ]

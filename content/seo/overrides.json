@@ -51,6 +51,18 @@
     "title": "Gnosis Pay Breach Exposes Card and Wallet Data",
     "description": "A security breach at crypto card provider Gnosis Pay compromised customer card details and wallet addresses. Incident analysis and precautions."
   },
+  "en/news/2026-11-08-thailand-to-block-bitget-december-5": {
+    "reason": "Audit: title shortened from 82 to 49 chars to fit SERP snippet limits.",
+    "since": "2027-01-02",
+    "title": "Thailand to Block Crypto Exchange Bitget on Dec 5",
+    "description": "Thailand's SEC is set to block access to crypto exchange Bitget for operating without a local license. Key regulatory details and trader impacts."
+  },
+  "en/news/2026-11-08-us-sanctions-canadian-money-firms-iran-crypto": {
+    "reason": "Audit: title shortened from 83 to 49 characters to fit SERP display limits.",
+    "since": "2027-01-02",
+    "title": "US Sanctions Canadian Firms Over Iran Crypto Flow",
+    "description": "The US Treasury sanctioned Canadian money service businesses for processing cryptocurrency transactions linked to Iran. Case facts and insights."
+  },
   "en/news/2026-11-09-bitcoin-falls-below-74000-nvidia-scandal-liquidations": {
     "reason": "Audit: shortened title from 94 to 51 characters to prevent SERP truncation.",
     "since": "2026-12-30",
@@ -338,6 +350,12 @@
     "title": "Как купить USDT в Узбекистане законно: инструкция",
     "description": "Пошаговая инструкция по покупке USDT в Узбекистане через лицензированные крипто-магазины и биржи. Оплата картами Uzcard и Humo, комиссии и правила."
   },
+  "ru/news/2026-11-07-greece-approves-crypto-gains-tax-staking-defi": {
+    "reason": "Audit: заголовок сокращен с 81 до 49 знаков для корректного отображения в выдаче.",
+    "since": "2027-01-02",
+    "title": "Греция ввела налог на доход от крипты и стейкинга",
+    "description": "Правительство Греции утвердило правила налогообложения прибыли от торговли криптовалютой, стейкинга и DeFi. Ставки и порядок декларирования."
+  },
   "ru/news/2026-11-08-gnosis-pay-breach-exposes-card-and-wallet-data": {
     "reason": "Audit: заголовок сокращен с 79 до 53 знаков под стандарты поисковых сниппетов.",
     "since": "2027-01-01",
@@ -349,6 +367,12 @@
     "since": "2027-01-01",
     "title": "Таиланд заблокирует биржу Bitget с 5 декабря",
     "description": "Комиссия по ценным бумагам Таиланда заблокирует криптобиржу Bitget за работу без местной лицензии. Причины решения и регуляторные тренды."
+  },
+  "ru/news/2026-11-08-us-sanctions-canadian-money-firms-iran-crypto": {
+    "reason": "Audit: заголовок сокращен с 85 до 49 знаков, описание — со 173 до 135 символов.",
+    "since": "2027-01-02",
+    "title": "США ввели санкции против канадских криптосервисов",
+    "description": "Минфин США ввел санкции против канадских платежных компаний за транзакции в криптовалюте в пользу Ирана. Подробности решения и выводы."
   },
   "ru/news/2026-11-09-bitcoin-falls-below-74000-nvidia-scandal-liquidations": {
     "reason": "Audit: shortened title from 80 to 53 chars to prevent Google truncation.",
@@ -650,6 +674,18 @@
     "since": "2027-01-01",
     "title": "Gnosis Pay tizimida karta va hamyon ma'lumotlari sizdi",
     "description": "Gnosis Pay kripto-karta servisi xakerlik oqibatida mijozlar karta va hamyon ma'lumotlari sizib chiqqanini bildirdi. Xavfsizlik choralari."
+  },
+  "uz/news/2026-11-08-thailand-to-block-bitget-december-5": {
+    "reason": "Audit: sarlavha 90 belgidan 46 belgiga qisqartirildi, qidiruv tizimlari kesib tashlamaydi.",
+    "since": "2027-01-02",
+    "title": "Tailand 5-dekabrdan Bitget birjasini bloklaydi",
+    "description": "Tailand qimmatli qog'ozlar komissiyasi mahalliy litsenziyasiz ishlagani sababli Bitget birjasiga kirishni to'sib qo'yadi. Tafsilotlar."
+  },
+  "uz/news/2026-11-08-us-sanctions-canadian-money-firms-iran-crypto": {
+    "reason": "Audit: sarlavha 99 dan 47 belgiga, tavsif 218 dan 132 belgiga qisqartirildi.",
+    "since": "2027-01-02",
+    "title": "AQSH Kanada kripto firmalariga sanksiya kiritdi",
+    "description": "AQSH moliya vazirligi Eron foydasiga kripto operatsiyalar o'tkazgan Kanada to'lov kompaniyalariga nisbatan sanksiyalar joriy qildi."
   },
   "uz/news/2026-11-09-bitcoin-falls-below-74000-nvidia-scandal-liquidations": {
     "reason": "Audit: shortened title from 101 to 57 chars and trimmed description from 177 to 113 chars.",
