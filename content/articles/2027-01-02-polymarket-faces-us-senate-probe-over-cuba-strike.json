@@ -1,0 +1,60 @@
+{
+  "slug": "2027-01-02-polymarket-faces-us-senate-probe-over-cuba-strike",
+  "date": "2027-01-02T07:44:22+05:00",
+  "tags": [
+    "polymarket",
+    "regulation",
+    "usa"
+  ],
+  "sources": [
+    {
+      "name": "CryptoNews",
+      "url": "https://cryptonews.com/news/blumenthal-polymarket-cuba-bets/"
+    },
+    {
+      "name": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/regulation-and-legal/sen-blumenthal-probes-polymarket-over-cuba-strike-bets/"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102"
+    },
+    {
+      "name": "The Defiant",
+      "url": "https://thedefiant.io/news/regulation/blumenthal-presses-polymarket-over-cuba-strike-bets"
+    }
+  ],
+  "uz": {
+    "title": "Polymarket Kubaga zarba stavkalari sabab tekshirilmoqda",
+    "summary": "AQSh senatori Richard Blyumental Polymarket rahbaridan Kubaga qilingan harbiy zarbalardan oldingi shubhali stavkalar bo'yicha hisobot talab qildi.",
+    "body": [
+      "AQSh senatori Richard Blyumental 28-dekabr kungi Kubaga berilgan harbiy zarbalar oldidan qo'yilgan shubhali stavkalar sabab Polymarket kripto platformasi ustidan tekshiruv boshladi. U kompaniya rahbari Sheyn Koplenga xat yo'llab, platformani insayderlik savdosi makoni deb atadi.",
+      "Senator Koplenga 2027-yil 15-yanvargacha beshta savolga javob berish muddatini qo'ydi. Hujjatda shubhali yutuqlar muzlatilgani, savdolar tarixi saqlangani va bu ma'lumotlar huquq-tartibot idoralariga berilgani haqida so'ralgan.",
+      "Blyumental platforma foydalanuvchilar shaxsini tekshirish tizimini ham aniqlashtirishni talab qildi. Senator asosiy saytda yirik garovlar tikkan odamlarning shaxsi qanday tasdiqlanishini bilmoqchi.",
+      "Ushbu surishtiruv AQSh Kongressi ustidan nazorat demokratlar qo'liga o'tayotgan vaqtda boshlandi."
+    ],
+    "take": "O'zbekistonda xorijiy kripto stavka platformalari orqali pul tikish qonuniy emas, raqamli aktivlar bilan savdo qilish esa faqat NAPM litsenziyasiga ega servislar orqali amalga oshiriladi. Bunday xalqaro saytlarda mablag' saqlash hisobning ogohlantirishsiz muzlatilishiga olib kelishi mumkin. O'zbekistonda qonuniy ishlaydigan do'kon va birjalar ro'yxatini doimo napp.uz saytidagi rasmiy reyestrdan tekshirish mumkin."
+  },
+  "ru": {
+    "title": "Polymarket проверяют в США из-за ставок на удары по Кубе",
+    "summary": "Сенатор Ричард Блюменталь потребовал от главы Polymarket отчитаться о ставках, сделанных перед ударами США по Кубе.",
+    "body": [
+      "Американский сенатор Ричард Блюменталь начал проверку криптоплатформы Polymarket из-за подозрительных ставок перед ударами США по Кубе 28 декабря. В письме главе площадки Шейну Коплану законодатель назвал сервис убежищем для инсайдерской торговли.",
+      "Политик дал Коплану срок до 15 января 2027 года, чтобы ответить на пять вопросов. Сенатора интересует, заморозила ли площадка выплаты по подозрительным сделкам, хранит ли историю торгов и передала ли данные спецслужбам.",
+      "Отдельно в запросе поднят вопрос верификации пользователей. Блюменталь требует раскрыть, как именно платформа проверяет личности людей, совершающих крупные ставки на основном сайте.",
+      "Расследование началось прямо перед переходом контроля над Конгрессом США к демократам, которые планируют усилить надзор за рынками предсказаний."
+    ],
+    "take": "В Узбекистане ставки на любые события через зарубежные сервисы не имеют правового статуса, а операции с криптовалютой разрешены только через лицензированные НАПП платформы. Работа на таких площадках несет риск внезапной блокировки депозитов без права на защиту. Проверить легальный статус местного криптопровайдера можно в официальном реестре на сайте napp.uz."
+  },
+  "en": {
+    "title": "Polymarket faces US Senate probe over Cuba strike bets",
+    "summary": "Senator Richard Blumenthal demanded answers from Polymarket CEO Shayne Coplan over suspected insider bets placed before US strikes on Cuba.",
+    "body": [
+      "US Senator Richard Blumenthal launched an inquiry into Polymarket after suspiciously timed bets appeared on the platform before the December 28 military strikes on Cuba. In a letter to CEO Shayne Coplan, the senator described the prediction market as a notorious haven for insider trading.",
+      "Blumenthal set a January 15, 2027 deadline for Coplan to answer five questions. The inquiry asks whether Polymarket froze suspicious payouts, preserved complete trading records, and shared that data with law enforcement.",
+      "The senator also pressed the company on user verification. Blumenthal wants detailed explanations of the identity checks Polymarket runs on individuals placing bets on its main site.",
+      "The probe arrives just as Democrats prepare to take control of Congress, signaling tighter scrutiny for crypto prediction markets."
+    ],
+    "take": "In Uzbekistan, betting through foreign crypto platforms has no legal standing, and residents can only buy or sell digital assets through entities licensed by NAPP. Placing funds on offshore prediction sites carries a real risk of sudden account freezes with no legal recourse. You can verify whether a platform is legally authorized by checking the public register on napp.uz."
+  }
+}
